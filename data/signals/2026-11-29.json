@@ -1,0 +1,298 @@
+{
+ "compared_against": "2026-11-28",
+ "counted": 219,
+ "date": "2026-11-29",
+ "days_of_history": 13,
+ "note": "noticed_rate 는 그 태그로 최근 출시된 게임 중 리뷰 50개를 넘긴 비율이다. 낮을수록 들어가기 어려운 시장이다. store_total 은 유저가 단 태그라 스팸이 섞여 있으니 분모로 쓰지 마라.",
+ "settled_giants": [
+  {
+   "name": "Dota 2",
+   "pct_change": null,
+   "reviews": 2838077
+  },
+  {
+   "name": "The Binding of Isaac: Rebirth",
+   "pct_change": null,
+   "reviews": 430856
+  },
+  {
+   "name": "Lethal Company",
+   "pct_change": null,
+   "reviews": 412493
+  },
+  {
+   "name": "R.E.P.O.",
+   "pct_change": 0.2,
+   "reviews": 357576
+  },
+  {
+   "name": "Bloons TD 6",
+   "pct_change": 0.1,
+   "reviews": 354927
+  },
+  {
+   "name": "Hades",
+   "pct_change": null,
+   "reviews": 288391
+  },
+  {
+   "name": "7 Days to Die",
+   "pct_change": 0.0,
+   "reviews": 276453
+  },
+  {
+   "name": "Vampire Survivors",
+   "pct_change": null,
+   "reviews": 254277
+  }
+ ],
+ "surging": [],
+ "tag_health": [
+  {
+   "alive": 80,
+   "alive_rate": 76.9,
+   "free_share": 4.3,
+   "median_playtime_minutes": 496,
+   "median_price_cents": 999,
+   "noticed": 70,
+   "noticed_rate": 67.3,
+   "recent_measured": 104,
+   "store_total": 7034,
+   "tag": "Action Roguelike",
+   "top": [
+    {
+     "median_minutes": 2189,
+     "name": "The Binding of Isaac: Rebirth",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 430856
+    },
+    {
+     "median_minutes": 648,
+     "name": "R.E.P.O.",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 357576
+    },
+    {
+     "median_minutes": 1100,
+     "name": "Hades",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 288391
+    },
+    {
+     "median_minutes": 1169,
+     "name": "Vampire Survivors",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 254277
+    },
+    {
+     "median_minutes": 1130,
+     "name": "Risk of Rain 2",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 243422
+    }
+   ]
+  },
+  {
+   "alive": 51,
+   "alive_rate": 73.9,
+   "free_share": 14.0,
+   "median_playtime_minutes": 519,
+   "median_price_cents": 999,
+   "noticed": 43,
+   "noticed_rate": 62.3,
+   "recent_measured": 69,
+   "store_total": 3575,
+   "tag": "Tower Defense",
+   "top": [
+    {
+     "median_minutes": 2607,
+     "name": "Dota 2",
+     "owners": "200,000,000 .. 500,000,000",
+     "reviews": 2838077
+    },
+    {
+     "median_minutes": 1690,
+     "name": "Bloons TD 6",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 354927
+    },
+    {
+     "median_minutes": 1790,
+     "name": "7 Days to Die",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 276453
+    },
+    {
+     "median_minutes": 3498,
+     "name": "Factorio",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 194485
+    },
+    {
+     "median_minutes": 176,
+     "name": "Counter-Strike",
+     "owners": "20,000,000 .. 50,000,000",
+     "reviews": 171159
+    }
+   ]
+  },
+  {
+   "alive": 80,
+   "alive_rate": 76.2,
+   "free_share": 7.9,
+   "median_playtime_minutes": 761,
+   "median_price_cents": 1399,
+   "noticed": 63,
+   "noticed_rate": 60.0,
+   "recent_measured": 105,
+   "store_total": 6156,
+   "tag": "Turn-Based Tactics",
+   "top": [
+    {
+     "median_minutes": 1870,
+     "name": "Divinity: Original Sin 2 - Definitive Edition",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 182337
+    },
+    {
+     "median_minutes": 372,
+     "name": "Dota Underlords",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 90972
+    },
+    {
+     "median_minutes": 1233,
+     "name": "XCOM 2",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 80674
+    },
+    {
+     "median_minutes": 982,
+     "name": "Mewgenics",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 64933
+    },
+    {
+     "median_minutes": 2990,
+     "name": "Total War: ROME II - Emperor Edition",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 55171
+    }
+   ]
+  },
+  {
+   "alive": 44,
+   "alive_rate": 65.7,
+   "free_share": 5.7,
+   "median_playtime_minutes": 514,
+   "median_price_cents": 599,
+   "noticed": 35,
+   "noticed_rate": 52.2,
+   "recent_measured": 67,
+   "store_total": 4004,
+   "tag": "Time Management",
+   "top": [
+    {
+     "median_minutes": 645,
+     "name": "Lethal Company",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 412493
+    },
+    {
+     "median_minutes": 184,
+     "name": "Content Warning",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 73576
+    },
+    {
+     "median_minutes": 781,
+     "name": "Volcano Princess",
+     "owners": "1,000,000 .. 2,000,000",
+     "reviews": 45549
+    },
+    {
+     "median_minutes": 2970,
+     "name": "Farming Simulator 25",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 42582
+    },
+    {
+     "median_minutes": 670,
+     "name": "Loop Hero",
+     "owners": "1,000,000 .. 2,000,000",
+     "reviews": 33950
+    }
+   ]
+  }
+ ],
+ "thresholds": {
+  "alive_reviews": 10,
+  "min_reviews": 20,
+  "noticed_reviews": 50,
+  "surge_pct": 25.0
+ },
+ "upcoming_watch": [
+  {
+   "name": "4314170",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4314170/"
+  },
+  {
+   "name": "5535320",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5535320/"
+  },
+  {
+   "name": "4285140",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4285140/"
+  },
+  {
+   "name": "5138990",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5138990/"
+  },
+  {
+   "name": "4461460",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4461460/"
+  },
+  {
+   "name": "4150720",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4150720/"
+  },
+  {
+   "name": "4110770",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4110770/"
+  },
+  {
+   "name": "3161310",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/3161310/"
+  },
+  {
+   "name": "5246700",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5246700/"
+  },
+  {
+   "name": "4738100",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4738100/"
+  },
+  {
+   "name": "1209970",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/1209970/"
+  },
+  {
+   "name": "4824220",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4824220/"
+  }
+ ],
+ "window": "2026-11-17 ~ 2026-11-29",
+ "young_and_noticed": []
+}
