@@ -1,0 +1,298 @@
+{
+ "compared_against": "2026-11-30",
+ "counted": 198,
+ "date": "2026-12-01",
+ "days_of_history": 15,
+ "note": "noticed_rate 는 그 태그로 최근 출시된 게임 중 리뷰 50개를 넘긴 비율이다. 낮을수록 들어가기 어려운 시장이다. store_total 은 유저가 단 태그라 스팸이 섞여 있으니 분모로 쓰지 마라.",
+ "settled_giants": [
+  {
+   "name": "The Binding of Isaac: Rebirth",
+   "pct_change": null,
+   "reviews": 431300
+  },
+  {
+   "name": "Lethal Company",
+   "pct_change": null,
+   "reviews": 412525
+  },
+  {
+   "name": "Hades",
+   "pct_change": null,
+   "reviews": 288547
+  },
+  {
+   "name": "Path of Exile",
+   "pct_change": null,
+   "reviews": 251702
+  },
+  {
+   "name": "Slay the Spire",
+   "pct_change": 0.0,
+   "reviews": 193883
+  },
+  {
+   "name": "Balatro",
+   "pct_change": 0.0,
+   "reviews": 163761
+  },
+  {
+   "name": "Darkest Dungeon",
+   "pct_change": null,
+   "reviews": 142909
+  },
+  {
+   "name": "Escape the Backrooms",
+   "pct_change": null,
+   "reviews": 142607
+  }
+ ],
+ "surging": [],
+ "tag_health": [
+  {
+   "alive": 80,
+   "alive_rate": 87.9,
+   "free_share": 14.8,
+   "median_playtime_minutes": 427,
+   "median_price_cents": 1874,
+   "noticed": 61,
+   "noticed_rate": 67.0,
+   "recent_measured": 91,
+   "store_total": 4800,
+   "tag": "Dungeon Crawler",
+   "top": [
+    {
+     "median_minutes": 2002,
+     "name": "The Binding of Isaac: Rebirth",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 431300
+    },
+    {
+     "median_minutes": 640,
+     "name": "Lethal Company",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 412525
+    },
+    {
+     "median_minutes": 1162,
+     "name": "Hades",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 288547
+    },
+    {
+     "median_minutes": 520,
+     "name": "Path of Exile",
+     "owners": "20,000,000 .. 50,000,000",
+     "reviews": 251702
+    },
+    {
+     "median_minutes": 1527,
+     "name": "Slay the Spire",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 193883
+    }
+   ]
+  },
+  {
+   "alive": 47,
+   "alive_rate": 69.1,
+   "free_share": 21.2,
+   "median_playtime_minutes": 611,
+   "median_price_cents": 1499,
+   "noticed": 33,
+   "noticed_rate": 48.5,
+   "recent_measured": 68,
+   "store_total": 3387,
+   "tag": "Deckbuilding",
+   "top": [
+    {
+     "median_minutes": 1527,
+     "name": "Slay the Spire",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 193883
+    },
+    {
+     "median_minutes": 1174,
+     "name": "Balatro",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 163761
+    },
+    {
+     "median_minutes": 611,
+     "name": "Inscryption",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 136832
+    },
+    {
+     "median_minutes": 393,
+     "name": "Dota Underlords",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 90972
+    },
+    {
+     "median_minutes": 178,
+     "name": "Minion Masters",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 65376
+    }
+   ]
+  },
+  {
+   "alive": 100,
+   "alive_rate": 64.5,
+   "free_share": 38.6,
+   "median_playtime_minutes": 471,
+   "median_price_cents": 599,
+   "noticed": 57,
+   "noticed_rate": 36.8,
+   "recent_measured": 155,
+   "store_total": 5101,
+   "tag": "Idler",
+   "top": [
+    {
+     "median_minutes": 4235,
+     "name": "Cookie Clicker",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 89528
+    },
+    {
+     "median_minutes": 560,
+     "name": "WEBFISHING",
+     "owners": "1,000,000 .. 2,000,000",
+     "reviews": 57442
+    },
+    {
+     "median_minutes": 697,
+     "name": "WorldBox - God Simulator",
+     "owners": "1,000,000 .. 2,000,000",
+     "reviews": 52432
+    },
+    {
+     "median_minutes": 178,
+     "name": "Legends of IdleOn - Idle MMO",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 30503
+    },
+    {
+     "median_minutes": 312,
+     "name": "Cell to Singularity - Evolution Never Ends",
+     "owners": "1,000,000 .. 2,000,000",
+     "reviews": 29026
+    }
+   ]
+  },
+  {
+   "alive": 116,
+   "alive_rate": 65.9,
+   "free_share": 30.5,
+   "median_playtime_minutes": 402,
+   "median_price_cents": 599,
+   "noticed": 59,
+   "noticed_rate": 33.5,
+   "recent_measured": 176,
+   "store_total": 6445,
+   "tag": "Incremental",
+   "top": [
+    {
+     "median_minutes": 4235,
+     "name": "Cookie Clicker",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 89528
+    },
+    {
+     "median_minutes": 558,
+     "name": "Shakes and Fidget",
+     "owners": "1,000,000 .. 2,000,000",
+     "reviews": 36990
+    },
+    {
+     "median_minutes": 178,
+     "name": "Legends of IdleOn - Idle MMO",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 30503
+    },
+    {
+     "median_minutes": 402,
+     "name": "Touhou Mystia's Izakaya",
+     "owners": "500,000 .. 1,000,000",
+     "reviews": 29979
+    },
+    {
+     "median_minutes": 312,
+     "name": "Cell to Singularity - Evolution Never Ends",
+     "owners": "1,000,000 .. 2,000,000",
+     "reviews": 29026
+    }
+   ]
+  }
+ ],
+ "thresholds": {
+  "alive_reviews": 10,
+  "min_reviews": 20,
+  "noticed_reviews": 50,
+  "surge_pct": 25.0
+ },
+ "upcoming_watch": [
+  {
+   "name": "4150720",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4150720/"
+  },
+  {
+   "name": "5246700",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5246700/"
+  },
+  {
+   "name": "2828020",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/2828020/"
+  },
+  {
+   "name": "5152560",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5152560/"
+  },
+  {
+   "name": "Warhammer 40,000: Dawn of War IV",
+   "release_date": "2026년 12월 3일",
+   "store_url": "https://store.steampowered.com/app/2272360/"
+  },
+  {
+   "name": "4461460",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4461460/"
+  },
+  {
+   "name": "4738100",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4738100/"
+  },
+  {
+   "name": "5272700",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5272700/"
+  },
+  {
+   "name": "4452700",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4452700/"
+  },
+  {
+   "name": "3788110",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/3788110/"
+  },
+  {
+   "name": "2916700",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/2916700/"
+  },
+  {
+   "name": "4018610",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4018610/"
+  }
+ ],
+ "window": "2026-11-17 ~ 2026-12-01",
+ "young_and_noticed": []
+}
