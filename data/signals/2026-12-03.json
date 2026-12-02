@@ -1,0 +1,298 @@
+{
+ "compared_against": "2026-12-01",
+ "counted": 218,
+ "date": "2026-12-03",
+ "days_of_history": 16,
+ "note": "noticed_rate 는 그 태그로 최근 출시된 게임 중 리뷰 50개를 넘긴 비율이다. 낮을수록 들어가기 어려운 시장이다. store_total 은 유저가 단 태그라 스팸이 섞여 있으니 분모로 쓰지 마라.",
+ "settled_giants": [
+  {
+   "name": "Dota 2",
+   "pct_change": null,
+   "reviews": 2842473
+  },
+  {
+   "name": "R.E.P.O.",
+   "pct_change": null,
+   "reviews": 358939
+  },
+  {
+   "name": "Bloons TD 6",
+   "pct_change": null,
+   "reviews": 355525
+  },
+  {
+   "name": "Deep Rock Galactic",
+   "pct_change": null,
+   "reviews": 307394
+  },
+  {
+   "name": "Hades",
+   "pct_change": 0.0,
+   "reviews": 288614
+  },
+  {
+   "name": "Vampire Survivors",
+   "pct_change": null,
+   "reviews": 254558
+  },
+  {
+   "name": "Risk of Rain 2",
+   "pct_change": null,
+   "reviews": 243559
+  },
+  {
+   "name": "Factorio",
+   "pct_change": null,
+   "reviews": 194571
+  }
+ ],
+ "surging": [],
+ "tag_health": [
+  {
+   "alive": 50,
+   "alive_rate": 78.1,
+   "free_share": 11.1,
+   "median_playtime_minutes": 432,
+   "median_price_cents": 1199,
+   "noticed": 45,
+   "noticed_rate": 70.3,
+   "recent_measured": 64,
+   "store_total": 3608,
+   "tag": "Tower Defense",
+   "top": [
+    {
+     "median_minutes": 2800,
+     "name": "Dota 2",
+     "owners": "200,000,000 .. 500,000,000",
+     "reviews": 2842473
+    },
+    {
+     "median_minutes": 1266,
+     "name": "Bloons TD 6",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 355525
+    },
+    {
+     "median_minutes": 3759,
+     "name": "Factorio",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 194571
+    },
+    {
+     "median_minutes": 197,
+     "name": "Counter-Strike",
+     "owners": "20,000,000 .. 50,000,000",
+     "reviews": 171248
+    },
+    {
+     "median_minutes": 619,
+     "name": "Plants vs. Zombies GOTY Edition",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 145329
+    }
+   ]
+  },
+  {
+   "alive": 92,
+   "alive_rate": 82.1,
+   "free_share": 7.2,
+   "median_playtime_minutes": 595,
+   "median_price_cents": 1999,
+   "noticed": 69,
+   "noticed_rate": 61.6,
+   "recent_measured": 112,
+   "store_total": 6190,
+   "tag": "Turn-Based Tactics",
+   "top": [
+    {
+     "median_minutes": 2399,
+     "name": "Divinity: Original Sin 2 - Definitive Edition",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 182414
+    },
+    {
+     "median_minutes": 433,
+     "name": "Dota Underlords",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 90976
+    },
+    {
+     "median_minutes": 1013,
+     "name": "Mewgenics",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 66149
+    },
+    {
+     "median_minutes": 156,
+     "name": "Minion Masters",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 65377
+    },
+    {
+     "median_minutes": 1796,
+     "name": "Total War: ROME II - Emperor Edition",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 55217
+    }
+   ]
+  },
+  {
+   "alive": 110,
+   "alive_rate": 79.1,
+   "free_share": 2.4,
+   "median_playtime_minutes": 495,
+   "median_price_cents": 1039,
+   "noticed": 85,
+   "noticed_rate": 61.2,
+   "recent_measured": 139,
+   "store_total": 7099,
+   "tag": "Action Roguelike",
+   "top": [
+    {
+     "median_minutes": 626,
+     "name": "R.E.P.O.",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 358939
+    },
+    {
+     "median_minutes": 732,
+     "name": "Deep Rock Galactic",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 307394
+    },
+    {
+     "median_minutes": 1131,
+     "name": "Hades",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 288614
+    },
+    {
+     "median_minutes": 1177,
+     "name": "Vampire Survivors",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 254558
+    },
+    {
+     "median_minutes": 952,
+     "name": "Risk of Rain 2",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 243559
+    }
+   ]
+  },
+  {
+   "alive": 32,
+   "alive_rate": 71.1,
+   "free_share": 11.8,
+   "median_playtime_minutes": 433,
+   "median_price_cents": 1479,
+   "noticed": 17,
+   "noticed_rate": 37.8,
+   "recent_measured": 45,
+   "store_total": 2008,
+   "tag": "Auto Battler",
+   "top": [
+    {
+     "median_minutes": 1177,
+     "name": "Vampire Survivors",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 254558
+    },
+    {
+     "median_minutes": 433,
+     "name": "Dota Underlords",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 90976
+    },
+    {
+     "median_minutes": 5108,
+     "name": "Microsoft Flight Simulator (2020) 40th Anniversary Edition",
+     "owners": "1,000,000 .. 2,000,000",
+     "reviews": 70735
+    },
+    {
+     "median_minutes": 156,
+     "name": "Minion Masters",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 65377
+    },
+    {
+     "median_minutes": 386,
+     "name": "9 Kings",
+     "owners": "500,000 .. 1,000,000",
+     "reviews": 24953
+    }
+   ]
+  }
+ ],
+ "thresholds": {
+  "alive_reviews": 10,
+  "min_reviews": 20,
+  "noticed_reviews": 50,
+  "surge_pct": 25.0
+ },
+ "upcoming_watch": [
+  {
+   "name": "3681610",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/3681610/"
+  },
+  {
+   "name": "2828020",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/2828020/"
+  },
+  {
+   "name": "5117550",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5117550/"
+  },
+  {
+   "name": "4542740",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4542740/"
+  },
+  {
+   "name": "3419080",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/3419080/"
+  },
+  {
+   "name": "4504970",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4504970/"
+  },
+  {
+   "name": "3193990",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/3193990/"
+  },
+  {
+   "name": "5156290",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5156290/"
+  },
+  {
+   "name": "2262630",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/2262630/"
+  },
+  {
+   "name": "1752080",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/1752080/"
+  },
+  {
+   "name": "4071450",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4071450/"
+  },
+  {
+   "name": "2870790",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/2870790/"
+  }
+ ],
+ "window": "2026-11-17 ~ 2026-12-03",
+ "young_and_noticed": []
+}
