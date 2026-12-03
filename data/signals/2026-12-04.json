@@ -1,0 +1,298 @@
+{
+ "compared_against": "2026-12-03",
+ "counted": 186,
+ "date": "2026-12-04",
+ "days_of_history": 17,
+ "note": "noticed_rate 는 그 태그로 최근 출시된 게임 중 리뷰 50개를 넘긴 비율이다. 낮을수록 들어가기 어려운 시장이다. store_total 은 유저가 단 태그라 스팸이 섞여 있으니 분모로 쓰지 마라.",
+ "settled_giants": [
+  {
+   "name": "Palworld",
+   "pct_change": null,
+   "reviews": 431524
+  },
+  {
+   "name": "Undertale",
+   "pct_change": null,
+   "reviews": 315035
+  },
+  {
+   "name": "Schedule I",
+   "pct_change": null,
+   "reviews": 296310
+  },
+  {
+   "name": "Vampire Survivors",
+   "pct_change": 0.0,
+   "reviews": 254577
+  },
+  {
+   "name": "Risk of Rain 2",
+   "pct_change": 0.0,
+   "reviews": 243610
+  },
+  {
+   "name": "Satisfactory",
+   "pct_change": null,
+   "reviews": 240018
+  },
+  {
+   "name": "Cuphead",
+   "pct_change": null,
+   "reviews": 202183
+  },
+  {
+   "name": "Factorio",
+   "pct_change": 0.0,
+   "reviews": 194602
+  }
+ ],
+ "surging": [],
+ "tag_health": [
+  {
+   "alive": 62,
+   "alive_rate": 81.6,
+   "free_share": 6.4,
+   "median_playtime_minutes": 477,
+   "median_price_cents": 999,
+   "noticed": 47,
+   "noticed_rate": 61.8,
+   "recent_measured": 76,
+   "store_total": 6251,
+   "tag": "Bullet Hell",
+   "top": [
+    {
+     "median_minutes": 321,
+     "name": "Undertale",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 315035
+    },
+    {
+     "median_minutes": 1102,
+     "name": "Vampire Survivors",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 254577
+    },
+    {
+     "median_minutes": 1042,
+     "name": "Risk of Rain 2",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 243610
+    },
+    {
+     "median_minutes": 390,
+     "name": "Cuphead",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 202183
+    },
+    {
+     "median_minutes": 744,
+     "name": "NieR:Automata",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 116986
+    }
+   ]
+  },
+  {
+   "alive": 76,
+   "alive_rate": 73.8,
+   "free_share": 27.3,
+   "median_playtime_minutes": 567,
+   "median_price_cents": 1499,
+   "noticed": 55,
+   "noticed_rate": 53.4,
+   "recent_measured": 103,
+   "store_total": 4812,
+   "tag": "Card Game",
+   "top": [
+    {
+     "median_minutes": 1523,
+     "name": "Slay the Spire",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 193943
+    },
+    {
+     "median_minutes": 1273,
+     "name": "Balatro",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 163827
+    },
+    {
+     "median_minutes": 679,
+     "name": "Inscryption",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 136865
+    },
+    {
+     "median_minutes": 395,
+     "name": "Dota Underlords",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 90974
+    },
+    {
+     "median_minutes": 125,
+     "name": "Minion Masters",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 65377
+    }
+   ]
+  },
+  {
+   "alive": 56,
+   "alive_rate": 71.8,
+   "free_share": 25.6,
+   "median_playtime_minutes": 529,
+   "median_price_cents": 1499,
+   "noticed": 39,
+   "noticed_rate": 50.0,
+   "recent_measured": 78,
+   "store_total": 3417,
+   "tag": "Deckbuilding",
+   "top": [
+    {
+     "median_minutes": 1523,
+     "name": "Slay the Spire",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 193943
+    },
+    {
+     "median_minutes": 1273,
+     "name": "Balatro",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 163827
+    },
+    {
+     "median_minutes": 679,
+     "name": "Inscryption",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 136865
+    },
+    {
+     "median_minutes": 395,
+     "name": "Dota Underlords",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 90974
+    },
+    {
+     "median_minutes": 125,
+     "name": "Minion Masters",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 65377
+    }
+   ]
+  },
+  {
+   "alive": 74,
+   "alive_rate": 72.5,
+   "free_share": 6.5,
+   "median_playtime_minutes": 924,
+   "median_price_cents": 1499,
+   "noticed": 46,
+   "noticed_rate": 45.1,
+   "recent_measured": 102,
+   "store_total": 2713,
+   "tag": "Automation",
+   "top": [
+    {
+     "median_minutes": 2867,
+     "name": "Palworld",
+     "owners": "50,000,000 .. 100,000,000",
+     "reviews": 431524
+    },
+    {
+     "median_minutes": 1131,
+     "name": "Schedule I",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 296310
+    },
+    {
+     "median_minutes": 2504,
+     "name": "Satisfactory",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 240018
+    },
+    {
+     "median_minutes": 3864,
+     "name": "Factorio",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 194602
+    },
+    {
+     "median_minutes": 771,
+     "name": "ASTRONEER",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 119700
+    }
+   ]
+  }
+ ],
+ "thresholds": {
+  "alive_reviews": 10,
+  "min_reviews": 20,
+  "noticed_reviews": 50,
+  "surge_pct": 25.0
+ },
+ "upcoming_watch": [
+  {
+   "name": "5117550",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5117550/"
+  },
+  {
+   "name": "3419080",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/3419080/"
+  },
+  {
+   "name": "5427110",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5427110/"
+  },
+  {
+   "name": "4929280",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4929280/"
+  },
+  {
+   "name": "2547010",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/2547010/"
+  },
+  {
+   "name": "4168190",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4168190/"
+  },
+  {
+   "name": "5138990",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5138990/"
+  },
+  {
+   "name": "4534960",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4534960/"
+  },
+  {
+   "name": "3585490",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/3585490/"
+  },
+  {
+   "name": "2916700",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/2916700/"
+  },
+  {
+   "name": "4139890",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4139890/"
+  },
+  {
+   "name": "5246700",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5246700/"
+  }
+ ],
+ "window": "2026-11-17 ~ 2026-12-04",
+ "young_and_noticed": []
+}
