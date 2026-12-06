@@ -1,0 +1,373 @@
+{
+ "compared_against": "2026-12-05",
+ "counted": 474,
+ "date": "2026-12-06",
+ "days_of_history": 19,
+ "note": "noticed_rate 는 그 태그로 최근 출시된 게임 중 리뷰 50개를 넘긴 비율이다. 낮을수록 들어가기 어려운 시장이다. store_total 은 유저가 단 태그라 스팸이 섞여 있으니 분모로 쓰지 마라.",
+ "settled_giants": [
+  {
+   "name": "Dota 2",
+   "pct_change": null,
+   "reviews": 2844911
+  },
+  {
+   "name": "PUBG: BATTLEGROUNDS",
+   "pct_change": null,
+   "reviews": 2741215
+  },
+  {
+   "name": "Terraria",
+   "pct_change": null,
+   "reviews": 1254024
+  },
+  {
+   "name": "Rust",
+   "pct_change": null,
+   "reviews": 1187798
+  },
+  {
+   "name": "Apex Legends",
+   "pct_change": null,
+   "reviews": 1084042
+  },
+  {
+   "name": "Wallpaper Engine",
+   "pct_change": null,
+   "reviews": 960010
+  },
+  {
+   "name": "Left 4 Dead 2",
+   "pct_change": null,
+   "reviews": 828803
+  },
+  {
+   "name": "Dead by Daylight",
+   "pct_change": null,
+   "reviews": 683611
+  }
+ ],
+ "surging": [],
+ "tag_health": [
+  {
+   "alive": 414,
+   "alive_rate": 95.8,
+   "free_share": 17.7,
+   "median_playtime_minutes": 452,
+   "median_price_cents": 1799,
+   "noticed": 378,
+   "noticed_rate": 87.5,
+   "recent_measured": 432,
+   "store_total": 10182,
+   "tag": "Survival",
+   "top": [
+    {
+     "median_minutes": 5791,
+     "name": "PUBG: BATTLEGROUNDS",
+     "owners": "100,000,000 .. 200,000,000",
+     "reviews": 2741215
+    },
+    {
+     "median_minutes": 2101,
+     "name": "Terraria",
+     "owners": "20,000,000 .. 50,000,000",
+     "reviews": 1254024
+    },
+    {
+     "median_minutes": 3369,
+     "name": "Rust",
+     "owners": "50,000,000 .. 100,000,000",
+     "reviews": 1187798
+    },
+    {
+     "median_minutes": 959,
+     "name": "Apex Legends",
+     "owners": "100,000,000 .. 200,000,000",
+     "reviews": 1084042
+    },
+    {
+     "median_minutes": 1080,
+     "name": "Wallpaper Engine",
+     "owners": "20,000,000 .. 50,000,000",
+     "reviews": 960010
+    }
+   ]
+  },
+  {
+   "alive": 4,
+   "alive_rate": 100.0,
+   "free_share": 0.0,
+   "median_playtime_minutes": 512,
+   "median_price_cents": 1499,
+   "noticed": 3,
+   "noticed_rate": 75.0,
+   "recent_measured": 4,
+   "store_total": 9734,
+   "tag": "Roguelite",
+   "top": [
+    {
+     "median_minutes": 512,
+     "name": "Grand Theft Auto IV: The Complete Edition",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 188658
+    },
+    {
+     "median_minutes": 140,
+     "name": "FlatOut 2",
+     "owners": "1,000,000 .. 2,000,000",
+     "reviews": 19843
+    },
+    {
+     "median_minutes": 0,
+     "name": "PBA Pro Bowling",
+     "owners": "20,000 .. 50,000",
+     "reviews": 180
+    }
+   ]
+  },
+  {
+   "alive": 66,
+   "alive_rate": 83.5,
+   "free_share": 17.9,
+   "median_playtime_minutes": 538,
+   "median_price_cents": 1499,
+   "noticed": 56,
+   "noticed_rate": 70.9,
+   "recent_measured": 79,
+   "store_total": 3635,
+   "tag": "Tower Defense",
+   "top": [
+    {
+     "median_minutes": 1890,
+     "name": "Dota 2",
+     "owners": "200,000,000 .. 500,000,000",
+     "reviews": 2844911
+    },
+    {
+     "median_minutes": 1025,
+     "name": "Bloons TD 6",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 356323
+    },
+    {
+     "median_minutes": 1416,
+     "name": "7 Days to Die",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 276716
+    },
+    {
+     "median_minutes": 3619,
+     "name": "Factorio",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 194661
+    },
+    {
+     "median_minutes": 157,
+     "name": "Counter-Strike",
+     "owners": "20,000,000 .. 50,000,000",
+     "reviews": 171301
+    }
+   ]
+  },
+  {
+   "alive": 49,
+   "alive_rate": 77.8,
+   "free_share": 3.1,
+   "median_playtime_minutes": 663,
+   "median_price_cents": 1499,
+   "noticed": 32,
+   "noticed_rate": 50.8,
+   "recent_measured": 63,
+   "store_total": 4063,
+   "tag": "Time Management",
+   "top": [
+    {
+     "median_minutes": 189,
+     "name": "Content Warning",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 73718
+    },
+    {
+     "median_minutes": 4367,
+     "name": "Farming Simulator 25",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 42860
+    },
+    {
+     "median_minutes": 866,
+     "name": "Loop Hero",
+     "owners": "1,000,000 .. 2,000,000",
+     "reviews": 33977
+    },
+    {
+     "median_minutes": 132,
+     "name": "Pacify",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 33010
+    },
+    {
+     "median_minutes": 298,
+     "name": "Draw & Guess",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 31738
+    }
+   ]
+  }
+ ],
+ "thresholds": {
+  "alive_reviews": 10,
+  "min_reviews": 20,
+  "noticed_reviews": 50,
+  "surge_pct": 25.0
+ },
+ "upcoming_watch": [
+  {
+   "name": "1635500",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/1635500/"
+  },
+  {
+   "name": "5306870",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5306870/"
+  },
+  {
+   "name": "4452700",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4452700/"
+  },
+  {
+   "name": "3585490",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/3585490/"
+  },
+  {
+   "name": "4738100",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4738100/"
+  },
+  {
+   "name": "4943260",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4943260/"
+  },
+  {
+   "name": "2799050",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/2799050/"
+  },
+  {
+   "name": "3797790",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/3797790/"
+  },
+  {
+   "name": "2916700",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/2916700/"
+  },
+  {
+   "name": "2547010",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/2547010/"
+  },
+  {
+   "name": "5208540",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5208540/"
+  },
+  {
+   "name": "4929280",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4929280/"
+  }
+ ],
+ "window": "2026-11-17 ~ 2026-12-06",
+ "young_and_noticed": [
+  {
+   "appid": "4262460",
+   "days_since_release": 32,
+   "genres": [
+    "액션",
+    "대규모 멀티플레이어",
+    "RPG",
+    "시뮬레이션",
+    "무료 플레이",
+    "앞서 해보기"
+   ],
+   "is_free": true,
+   "is_new_release": false,
+   "median_minutes": 338,
+   "name": "ROB RUN",
+   "owners": "10,000,000 .. 20,000,000",
+   "pct_change": null,
+   "players": 197320,
+   "positive_rate": 50.3,
+   "price": "",
+   "reviews": 161582,
+   "reviews_gained": null,
+   "store_url": "https://store.steampowered.com/app/4262460/"
+  },
+  {
+   "appid": "1203620",
+   "days_since_release": 52,
+   "genres": [
+    "액션",
+    "어드벤처",
+    "인디",
+    "RPG"
+   ],
+   "is_free": false,
+   "is_new_release": false,
+   "median_minutes": 1375,
+   "name": "Enshrouded",
+   "owners": "2,000,000 .. 5,000,000",
+   "pct_change": null,
+   "players": 19671,
+   "positive_rate": 86.8,
+   "price": "₩ 42,900",
+   "reviews": 107773,
+   "reviews_gained": null,
+   "store_url": "https://store.steampowered.com/app/1203620/"
+  },
+  {
+   "appid": "4459590",
+   "days_since_release": 24,
+   "genres": [
+    "인디",
+    "전략"
+   ],
+   "is_free": false,
+   "is_new_release": false,
+   "median_minutes": 512,
+   "name": "Slotbound",
+   "owners": "500,000 .. 1,000,000",
+   "pct_change": null,
+   "players": 7921,
+   "positive_rate": 82.8,
+   "price": "₩ 10,800",
+   "reviews": 3368,
+   "reviews_gained": null,
+   "store_url": "https://store.steampowered.com/app/4459590/"
+  },
+  {
+   "appid": "1866300",
+   "days_since_release": 18,
+   "genres": [
+    "시뮬레이션",
+    "전략"
+   ],
+   "is_free": false,
+   "is_new_release": false,
+   "median_minutes": 0,
+   "name": "Dawn Apart",
+   "owners": "0 .. 20,000",
+   "pct_change": null,
+   "players": null,
+   "positive_rate": 65.7,
+   "price": "₩ 21,500",
+   "reviews": 274,
+   "reviews_gained": null,
+   "store_url": "https://store.steampowered.com/app/1866300/"
+  }
+ ]
+}
