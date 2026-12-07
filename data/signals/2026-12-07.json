@@ -1,0 +1,360 @@
+{
+ "compared_against": "2026-12-06",
+ "counted": 245,
+ "date": "2026-12-07",
+ "days_of_history": 20,
+ "note": "noticed_rate 는 그 태그로 최근 출시된 게임 중 리뷰 50개를 넘긴 비율이다. 낮을수록 들어가기 어려운 시장이다. store_total 은 유저가 단 태그라 스팸이 섞여 있으니 분모로 쓰지 마라.",
+ "settled_giants": [
+  {
+   "name": "The Binding of Isaac: Rebirth",
+   "pct_change": null,
+   "reviews": 431976
+  },
+  {
+   "name": "Palworld",
+   "pct_change": null,
+   "reviews": 431874
+  },
+  {
+   "name": "R.E.P.O.",
+   "pct_change": 0.0,
+   "reviews": 359382
+  },
+  {
+   "name": "Deep Rock Galactic",
+   "pct_change": 0.0,
+   "reviews": 307655
+  },
+  {
+   "name": "Schedule I",
+   "pct_change": null,
+   "reviews": 296458
+  },
+  {
+   "name": "Hades",
+   "pct_change": null,
+   "reviews": 288855
+  },
+  {
+   "name": "Vampire Survivors",
+   "pct_change": null,
+   "reviews": 254601
+  },
+  {
+   "name": "Risk of Rain 2",
+   "pct_change": 0.0,
+   "reviews": 243774
+  }
+ ],
+ "surging": [],
+ "tag_health": [
+  {
+   "alive": 105,
+   "alive_rate": 83.3,
+   "free_share": 3.8,
+   "median_playtime_minutes": 423,
+   "median_price_cents": 1199,
+   "noticed": 80,
+   "noticed_rate": 63.5,
+   "recent_measured": 126,
+   "store_total": 7154,
+   "tag": "Action Roguelike",
+   "top": [
+    {
+     "median_minutes": 3139,
+     "name": "The Binding of Isaac: Rebirth",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 431976
+    },
+    {
+     "median_minutes": 631,
+     "name": "R.E.P.O.",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 359382
+    },
+    {
+     "median_minutes": 693,
+     "name": "Deep Rock Galactic",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 307655
+    },
+    {
+     "median_minutes": 1132,
+     "name": "Hades",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 288855
+    },
+    {
+     "median_minutes": 1330,
+     "name": "Vampire Survivors",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 254601
+    }
+   ]
+  },
+  {
+   "alive": 94,
+   "alive_rate": 80.3,
+   "free_share": 8.7,
+   "median_playtime_minutes": 724,
+   "median_price_cents": 1999,
+   "noticed": 69,
+   "noticed_rate": 59.0,
+   "recent_measured": 117,
+   "store_total": 6221,
+   "tag": "Turn-Based Tactics",
+   "top": [
+    {
+     "median_minutes": 2778,
+     "name": "Divinity: Original Sin 2 - Definitive Edition",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 182540
+    },
+    {
+     "median_minutes": 286,
+     "name": "Dota Underlords",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 90979
+    },
+    {
+     "median_minutes": 1261,
+     "name": "XCOM 2",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 80720
+    },
+    {
+     "median_minutes": 1451,
+     "name": "Mewgenics",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 66387
+    },
+    {
+     "median_minutes": 139,
+     "name": "Minion Masters",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 65372
+    }
+   ]
+  },
+  {
+   "alive": 72,
+   "alive_rate": 77.4,
+   "free_share": 7.0,
+   "median_playtime_minutes": 781,
+   "median_price_cents": 1499,
+   "noticed": 43,
+   "noticed_rate": 46.2,
+   "recent_measured": 93,
+   "store_total": 2731,
+   "tag": "Automation",
+   "top": [
+    {
+     "median_minutes": 2994,
+     "name": "Palworld",
+     "owners": "50,000,000 .. 100,000,000",
+     "reviews": 431874
+    },
+    {
+     "median_minutes": 1234,
+     "name": "Schedule I",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 296458
+    },
+    {
+     "median_minutes": 2365,
+     "name": "Satisfactory",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 240194
+    },
+    {
+     "median_minutes": 3209,
+     "name": "Factorio",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 194696
+    },
+    {
+     "median_minutes": 781,
+     "name": "ASTRONEER",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 119723
+    }
+   ]
+  },
+  {
+   "alive": 39,
+   "alive_rate": 66.1,
+   "free_share": 20.8,
+   "median_playtime_minutes": 461,
+   "median_price_cents": 1299,
+   "noticed": 24,
+   "noticed_rate": 40.7,
+   "recent_measured": 59,
+   "store_total": 2038,
+   "tag": "Auto Battler",
+   "top": [
+    {
+     "median_minutes": 1330,
+     "name": "Vampire Survivors",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 254601
+    },
+    {
+     "median_minutes": 286,
+     "name": "Dota Underlords",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 90979
+    },
+    {
+     "median_minutes": 139,
+     "name": "Minion Masters",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 65372
+    },
+    {
+     "median_minutes": 437,
+     "name": "9 Kings",
+     "owners": "500,000 .. 1,000,000",
+     "reviews": 25041
+    },
+    {
+     "median_minutes": 344,
+     "name": "Thronefall",
+     "owners": "1,000,000 .. 2,000,000",
+     "reviews": 23518
+    }
+   ]
+  }
+ ],
+ "thresholds": {
+  "alive_reviews": 10,
+  "min_reviews": 20,
+  "noticed_reviews": 50,
+  "surge_pct": 25.0
+ },
+ "upcoming_watch": [
+  {
+   "name": "5172630",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5172630/"
+  },
+  {
+   "name": "2828020",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/2828020/"
+  },
+  {
+   "name": "2097940",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/2097940/"
+  },
+  {
+   "name": "3797790",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/3797790/"
+  },
+  {
+   "name": "5306870",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5306870/"
+  },
+  {
+   "name": "4814120",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4814120/"
+  },
+  {
+   "name": "5246700",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5246700/"
+  },
+  {
+   "name": "4411580",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4411580/"
+  },
+  {
+   "name": "5138990",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5138990/"
+  },
+  {
+   "name": "4929280",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4929280/"
+  },
+  {
+   "name": "5355460",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5355460/"
+  },
+  {
+   "name": "3749760",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/3749760/"
+  }
+ ],
+ "window": "2026-11-17 ~ 2026-12-07",
+ "young_and_noticed": [
+  {
+   "appid": "4459590",
+   "days_since_release": 25,
+   "genres": [
+    "인디",
+    "전략"
+   ],
+   "is_free": false,
+   "is_new_release": false,
+   "median_minutes": 586,
+   "name": "Slotbound",
+   "owners": "500,000 .. 1,000,000",
+   "pct_change": 1.7,
+   "players": 5406,
+   "positive_rate": 82.8,
+   "price": "₩ 10,800",
+   "reviews": 3424,
+   "reviews_gained": 56,
+   "store_url": "https://store.steampowered.com/app/4459590/"
+  },
+  {
+   "appid": "1866300",
+   "days_since_release": 19,
+   "genres": [
+    "시뮬레이션",
+    "전략"
+   ],
+   "is_free": false,
+   "is_new_release": false,
+   "median_minutes": 0,
+   "name": "Dawn Apart",
+   "owners": "0 .. 20,000",
+   "pct_change": 0.4,
+   "players": null,
+   "positive_rate": 65.5,
+   "price": "₩ 21,500",
+   "reviews": 275,
+   "reviews_gained": 1,
+   "store_url": "https://store.steampowered.com/app/1866300/"
+  },
+  {
+   "appid": "1970220",
+   "days_since_release": 5,
+   "genres": [
+    "어드벤처",
+    "인디",
+    "RPG"
+   ],
+   "is_free": false,
+   "is_new_release": false,
+   "median_minutes": 0,
+   "name": "Walk Hero",
+   "owners": "0 .. 20,000",
+   "pct_change": null,
+   "players": null,
+   "positive_rate": 89.3,
+   "price": "₩ 7,220",
+   "reviews": 84,
+   "reviews_gained": null,
+   "store_url": "https://store.steampowered.com/app/1970220/"
+  }
+ ]
+}
