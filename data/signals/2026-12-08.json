@@ -1,0 +1,364 @@
+{
+ "compared_against": "2026-12-07",
+ "counted": 170,
+ "date": "2026-12-08",
+ "days_of_history": 21,
+ "note": "noticed_rate 는 그 태그로 최근 출시된 게임 중 리뷰 50개를 넘긴 비율이다. 낮을수록 들어가기 어려운 시장이다. store_total 은 유저가 단 태그라 스팸이 섞여 있으니 분모로 쓰지 마라.",
+ "settled_giants": [
+  {
+   "name": "The Binding of Isaac: Rebirth",
+   "pct_change": 0.0,
+   "reviews": 432126
+  },
+  {
+   "name": "Lethal Company",
+   "pct_change": null,
+   "reviews": 412585
+  },
+  {
+   "name": "Undertale",
+   "pct_change": null,
+   "reviews": 315408
+  },
+  {
+   "name": "Vampire Survivors",
+   "pct_change": 0.0,
+   "reviews": 254616
+  },
+  {
+   "name": "Path of Exile",
+   "pct_change": null,
+   "reviews": 251843
+  },
+  {
+   "name": "Risk of Rain 2",
+   "pct_change": 0.0,
+   "reviews": 243804
+  },
+  {
+   "name": "Cuphead",
+   "pct_change": null,
+   "reviews": 202439
+  },
+  {
+   "name": "Slay the Spire",
+   "pct_change": null,
+   "reviews": 194068
+  }
+ ],
+ "surging": [
+  {
+   "appid": "1970220",
+   "days_since_release": 6,
+   "genres": [
+    "어드벤처",
+    "인디",
+    "RPG"
+   ],
+   "is_free": false,
+   "is_new_release": false,
+   "median_minutes": 0,
+   "name": "Walk Hero",
+   "owners": "0 .. 20,000",
+   "pct_change": 26.2,
+   "players": null,
+   "positive_rate": 90.6,
+   "price": "₩ 7,220",
+   "reviews": 106,
+   "reviews_gained": 22,
+   "store_url": "https://store.steampowered.com/app/1970220/"
+  }
+ ],
+ "tag_health": [
+  {
+   "alive": 78,
+   "alive_rate": 85.7,
+   "free_share": 7.6,
+   "median_playtime_minutes": 468,
+   "median_price_cents": 1899,
+   "noticed": 66,
+   "noticed_rate": 72.5,
+   "recent_measured": 91,
+   "store_total": 4851,
+   "tag": "Dungeon Crawler",
+   "top": [
+    {
+     "median_minutes": 2768,
+     "name": "The Binding of Isaac: Rebirth",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 432126
+    },
+    {
+     "median_minutes": 685,
+     "name": "Lethal Company",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 412585
+    },
+    {
+     "median_minutes": 440,
+     "name": "Path of Exile",
+     "owners": "20,000,000 .. 50,000,000",
+     "reviews": 251843
+    },
+    {
+     "median_minutes": 1726,
+     "name": "Slay the Spire",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 194068
+    },
+    {
+     "median_minutes": 883,
+     "name": "Darkest Dungeon",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 143050
+    }
+   ]
+  },
+  {
+   "alive": 55,
+   "alive_rate": 84.6,
+   "free_share": 8.5,
+   "median_playtime_minutes": 337,
+   "median_price_cents": 999,
+   "noticed": 47,
+   "noticed_rate": 72.3,
+   "recent_measured": 65,
+   "store_total": 6264,
+   "tag": "Bullet Hell",
+   "top": [
+    {
+     "median_minutes": 402,
+     "name": "Undertale",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 315408
+    },
+    {
+     "median_minutes": 1181,
+     "name": "Vampire Survivors",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 254616
+    },
+    {
+     "median_minutes": 1116,
+     "name": "Risk of Rain 2",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 243804
+    },
+    {
+     "median_minutes": 337,
+     "name": "Cuphead",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 202439
+    },
+    {
+     "median_minutes": 928,
+     "name": "NieR:Automata",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 117110
+    }
+   ]
+  },
+  {
+   "alive": 53,
+   "alive_rate": 82.8,
+   "free_share": 22.0,
+   "median_playtime_minutes": 543,
+   "median_price_cents": 1499,
+   "noticed": 41,
+   "noticed_rate": 64.1,
+   "recent_measured": 64,
+   "store_total": 3446,
+   "tag": "Deckbuilding",
+   "top": [
+    {
+     "median_minutes": 1726,
+     "name": "Slay the Spire",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 194068
+    },
+    {
+     "median_minutes": 1273,
+     "name": "Balatro",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 163978
+    },
+    {
+     "median_minutes": 184,
+     "name": " War of the Three Kingdoms",
+     "owners": "1,000,000 .. 2,000,000",
+     "reviews": 83229
+    },
+    {
+     "median_minutes": 157,
+     "name": "Minion Masters",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 65372
+    },
+    {
+     "median_minutes": 149,
+     "name": "KARDS - The WWII Card Game",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 53136
+    }
+   ]
+  },
+  {
+   "alive": 63,
+   "alive_rate": 76.8,
+   "free_share": 21.7,
+   "median_playtime_minutes": 519,
+   "median_price_cents": 1499,
+   "noticed": 46,
+   "noticed_rate": 56.1,
+   "recent_measured": 82,
+   "store_total": 4842,
+   "tag": "Card Game",
+   "top": [
+    {
+     "median_minutes": 1726,
+     "name": "Slay the Spire",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 194068
+    },
+    {
+     "median_minutes": 1273,
+     "name": "Balatro",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 163978
+    },
+    {
+     "median_minutes": 184,
+     "name": " War of the Three Kingdoms",
+     "owners": "1,000,000 .. 2,000,000",
+     "reviews": 83229
+    },
+    {
+     "median_minutes": 157,
+     "name": "Minion Masters",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 65372
+    },
+    {
+     "median_minutes": 149,
+     "name": "KARDS - The WWII Card Game",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 53136
+    }
+   ]
+  }
+ ],
+ "thresholds": {
+  "alive_reviews": 10,
+  "min_reviews": 20,
+  "noticed_reviews": 50,
+  "surge_pct": 25.0
+ },
+ "upcoming_watch": [
+  {
+   "name": "5589520",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5589520/"
+  },
+  {
+   "name": "4824220",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4824220/"
+  },
+  {
+   "name": "3216520",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/3216520/"
+  },
+  {
+   "name": "5167550",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5167550/"
+  },
+  {
+   "name": "3764730",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/3764730/"
+  },
+  {
+   "name": "4839490",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4839490/"
+  },
+  {
+   "name": "2916700",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/2916700/"
+  },
+  {
+   "name": "레이튼 교수와 증기의 신세계",
+   "release_date": "2026년 12월 9일",
+   "store_url": "https://store.steampowered.com/app/3384600/"
+  },
+  {
+   "name": "3797790",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/3797790/"
+  },
+  {
+   "name": "2932450",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/2932450/"
+  },
+  {
+   "name": "1635500",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/1635500/"
+  },
+  {
+   "name": "3971340",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/3971340/"
+  }
+ ],
+ "window": "2026-11-17 ~ 2026-12-08",
+ "young_and_noticed": [
+  {
+   "appid": "1799840",
+   "days_since_release": 39,
+   "genres": [
+    "액션",
+    "어드벤처",
+    "인디",
+    "RPG"
+   ],
+   "is_free": false,
+   "is_new_release": false,
+   "median_minutes": 1169,
+   "name": "Queen's Domain",
+   "owners": "200,000 .. 500,000",
+   "pct_change": null,
+   "players": null,
+   "positive_rate": 96.7,
+   "price": "₩ 18,000",
+   "reviews": 15930,
+   "reviews_gained": null,
+   "store_url": "https://store.steampowered.com/app/1799840/"
+  },
+  {
+   "appid": "1970220",
+   "days_since_release": 6,
+   "genres": [
+    "어드벤처",
+    "인디",
+    "RPG"
+   ],
+   "is_free": false,
+   "is_new_release": false,
+   "median_minutes": 0,
+   "name": "Walk Hero",
+   "owners": "0 .. 20,000",
+   "pct_change": 26.2,
+   "players": null,
+   "positive_rate": 90.6,
+   "price": "₩ 7,220",
+   "reviews": 106,
+   "reviews_gained": 22,
+   "store_url": "https://store.steampowered.com/app/1970220/"
+  }
+ ]
+}
