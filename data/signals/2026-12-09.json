@@ -1,0 +1,303 @@
+{
+ "compared_against": "2026-12-08",
+ "counted": 105,
+ "date": "2026-12-09",
+ "days_of_history": 22,
+ "note": "noticed_rate 는 그 태그로 최근 출시된 게임 중 리뷰 50개를 넘긴 비율이다. 낮을수록 들어가기 어려운 시장이다. store_total 은 유저가 단 태그라 스팸이 섞여 있으니 분모로 쓰지 마라.",
+ "settled_giants": [
+  {
+   "name": "Slay the Spire",
+   "pct_change": 0.0,
+   "reviews": 194086
+  },
+  {
+   "name": "Grand Theft Auto IV: The Complete Edition",
+   "pct_change": null,
+   "reviews": 189065
+  },
+  {
+   "name": "Balatro",
+   "pct_change": 0.0,
+   "reviews": 164002
+  },
+  {
+   "name": "Cookie Clicker",
+   "pct_change": null,
+   "reviews": 89635
+  },
+  {
+   "name": "Clicker Heroes",
+   "pct_change": null,
+   "reviews": 62241
+  },
+  {
+   "name": "AdVenture Capitalist",
+   "pct_change": null,
+   "reviews": 60760
+  },
+  {
+   "name": "WEBFISHING",
+   "pct_change": null,
+   "reviews": 57465
+  },
+  {
+   "name": "WorldBox - God Simulator",
+   "pct_change": null,
+   "reviews": 52531
+  }
+ ],
+ "surging": [],
+ "tag_health": [
+  {
+   "alive": 2,
+   "alive_rate": 100.0,
+   "free_share": 0.0,
+   "median_playtime_minutes": 646,
+   "median_price_cents": 1999,
+   "noticed": 2,
+   "noticed_rate": 100.0,
+   "recent_measured": 2,
+   "store_total": 9789,
+   "tag": "Roguelite",
+   "top": [
+    {
+     "median_minutes": 646,
+     "name": "Grand Theft Auto IV: The Complete Edition",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 189065
+    },
+    {
+     "median_minutes": 96,
+     "name": "FlatOut 2",
+     "owners": "1,000,000 .. 2,000,000",
+     "reviews": 19864
+    }
+   ]
+  },
+  {
+   "alive": 25,
+   "alive_rate": 73.5,
+   "free_share": 0.0,
+   "median_playtime_minutes": 996,
+   "median_price_cents": 1499,
+   "noticed": 15,
+   "noticed_rate": 44.1,
+   "recent_measured": 34,
+   "store_total": 1201,
+   "tag": "Roguelike Deckbuilder",
+   "top": [
+    {
+     "median_minutes": 1740,
+     "name": "Slay the Spire",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 194086
+    },
+    {
+     "median_minutes": 1167,
+     "name": "Balatro",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 164002
+    },
+    {
+     "median_minutes": 221,
+     "name": "ROUNDS",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 36387
+    },
+    {
+     "median_minutes": 503,
+     "name": "9 Kings",
+     "owners": "500,000 .. 1,000,000",
+     "reviews": 25082
+    },
+    {
+     "median_minutes": 642,
+     "name": "Monster Train",
+     "owners": "500,000 .. 1,000,000",
+     "reviews": 20013
+    }
+   ]
+  },
+  {
+   "alive": 81,
+   "alive_rate": 62.3,
+   "free_share": 37.8,
+   "median_playtime_minutes": 438,
+   "median_price_cents": 699,
+   "noticed": 45,
+   "noticed_rate": 34.6,
+   "recent_measured": 130,
+   "store_total": 5227,
+   "tag": "Idler",
+   "top": [
+    {
+     "median_minutes": 5126,
+     "name": "Cookie Clicker",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 89635
+    },
+    {
+     "median_minutes": 646,
+     "name": "Clicker Heroes",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 62241
+    },
+    {
+     "median_minutes": 301,
+     "name": "AdVenture Capitalist",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 60760
+    },
+    {
+     "median_minutes": 543,
+     "name": "WEBFISHING",
+     "owners": "1,000,000 .. 2,000,000",
+     "reviews": 57465
+    },
+    {
+     "median_minutes": 1071,
+     "name": "WorldBox - God Simulator",
+     "owners": "1,000,000 .. 2,000,000",
+     "reviews": 52531
+    }
+   ]
+  },
+  {
+   "alive": 94,
+   "alive_rate": 62.7,
+   "free_share": 36.6,
+   "median_playtime_minutes": 412,
+   "median_price_cents": 699,
+   "noticed": 41,
+   "noticed_rate": 27.3,
+   "recent_measured": 150,
+   "store_total": 6616,
+   "tag": "Incremental",
+   "top": [
+    {
+     "median_minutes": 5126,
+     "name": "Cookie Clicker",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 89635
+    },
+    {
+     "median_minutes": 646,
+     "name": "Clicker Heroes",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 62241
+    },
+    {
+     "median_minutes": 301,
+     "name": "AdVenture Capitalist",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 60760
+    },
+    {
+     "median_minutes": 1105,
+     "name": "Shakes and Fidget",
+     "owners": "1,000,000 .. 2,000,000",
+     "reviews": 36993
+    },
+    {
+     "median_minutes": 395,
+     "name": "Legends of IdleOn - Idle MMO",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 30530
+    }
+   ]
+  }
+ ],
+ "thresholds": {
+  "alive_reviews": 10,
+  "min_reviews": 20,
+  "noticed_reviews": 50,
+  "surge_pct": 25.0
+ },
+ "upcoming_watch": [
+  {
+   "name": "3498670",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/3498670/"
+  },
+  {
+   "name": "3418870",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/3418870/"
+  },
+  {
+   "name": "2916700",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/2916700/"
+  },
+  {
+   "name": "4824220",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4824220/"
+  },
+  {
+   "name": "2987920",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/2987920/"
+  },
+  {
+   "name": "4839490",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4839490/"
+  },
+  {
+   "name": "4234750",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4234750/"
+  },
+  {
+   "name": "4745300",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4745300/"
+  },
+  {
+   "name": "5272700",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5272700/"
+  },
+  {
+   "name": "4411580",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4411580/"
+  },
+  {
+   "name": "5489350",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5489350/"
+  },
+  {
+   "name": "3399660",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/3399660/"
+  }
+ ],
+ "window": "2026-11-17 ~ 2026-12-09",
+ "young_and_noticed": [
+  {
+   "appid": "3218350",
+   "days_since_release": 22,
+   "genres": [
+    "캐주얼",
+    "인디",
+    "RPG",
+    "앞서 해보기"
+   ],
+   "is_free": false,
+   "is_new_release": false,
+   "median_minutes": 4068,
+   "name": "Melvor Idle 2: A RuneScape Adventure",
+   "owners": "200,000 .. 500,000",
+   "pct_change": null,
+   "players": null,
+   "positive_rate": 95.4,
+   "price": "",
+   "reviews": 2949,
+   "reviews_gained": null,
+   "store_url": "https://store.steampowered.com/app/3218350/"
+  }
+ ]
+}
