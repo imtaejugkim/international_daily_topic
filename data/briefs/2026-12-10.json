@@ -1,0 +1,45 @@
+{
+ "counter": "tag_health가 4개 태그뿐이고 이력이 23일이라 표본이 작다. Survival 89%는 측정 오류 가능성이 크다. surging은 비어 있고 upcoming_watch는 앱 ID만 있어 이름·출시일을 확인하지 못했다. young_and_noticed 4개 중 ROB RUN·Enshrouded는 거인급이라 제외했고, Dawn Apart는 리뷰 276개·긍정 65%로 확신이 없어 뺐다.",
+ "date": "2026-12-10",
+ "direction": "",
+ "genres": [
+  {
+   "note": "수치가 비정상적으로 높다. 태그 상위가 전부 거인이라 '최근 출시' 표본에 오래된 게임이 섞였을 가능성. 단정 금지.",
+   "numbers": "최근 측정 417개 중 372개가 리뷰 50개 돌파 (89%)",
+   "price": "중앙 $19.99 · 중앙 플레이 7.5시간",
+   "tag": "Survival",
+   "verdict": "unclear"
+  },
+  {
+   "note": "4개 태그 중 Survival 다음으로 높다. 다만 표본 70개, 이력 23일뿐이라 참고만.",
+   "numbers": "최근 70개 중 48개 돌파 (69%)",
+   "price": "중앙 $14.99 · 중앙 플레이 7.4시간",
+   "tag": "Tower Defense",
+   "verdict": "open"
+  },
+  {
+   "note": "중간. 플레이타임이 길어 붙잡으면 오래 가는 쪽.",
+   "numbers": "최근 109개 중 66개 돌파 (61%)",
+   "price": "중앙 $19.79 · 중앙 플레이 9.6시간",
+   "tag": "Turn-Based Tactics",
+   "verdict": "unclear"
+  },
+  {
+   "note": "넷 중 최저이지만 분쇄기라 부를 만큼 낮지는 않다. 표본 작음.",
+   "numbers": "최근 72개 중 41개 돌파 (57%)",
+   "price": "중앙 $14.99 · 중앙 플레이 8.2시간",
+   "tag": "Time Management",
+   "verdict": "unclear"
+  }
+ ],
+ "watch": [
+  {
+   "facts": "₩10,800 · 출시 28일 · 리뷰 3,509 (긍정 82.6%)",
+   "genre_odds": "전략 계열 장르 태그는 오늘 tag_health에 없음 (확인 못 함)",
+   "name": "Slotbound (슬롯바운드)",
+   "url": "https://store.steampowered.com/app/4459590/",
+   "what": "3x3 슬롯머신을 돌려 유닛을 소환하고 군대를 키우는 1인 개발 로그라이트 오토배틀러 (검색 확인, 출처 간 앱 ID 불일치)",
+   "why": "출시 28일에 리뷰 3,509개, 긍정 82.6%, 소유자 50만~100만 추정, 중앙 플레이 13시간. 1인 개발 작은 게임이 이 정도 — 다만 며칠 단위 증가량 데이터는 없음"
+  }
+ ]
+}

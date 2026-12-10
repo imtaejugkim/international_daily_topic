@@ -1,0 +1,385 @@
+{
+ "compared_against": "2026-12-09",
+ "counted": 517,
+ "date": "2026-12-10",
+ "days_of_history": 23,
+ "note": "noticed_rate 는 그 태그로 최근 출시된 게임 중 리뷰 50개를 넘긴 비율이다. 낮을수록 들어가기 어려운 시장이다. store_total 은 유저가 단 태그라 스팸이 섞여 있으니 분모로 쓰지 마라.",
+ "settled_giants": [
+  {
+   "name": "Dota 2",
+   "pct_change": null,
+   "reviews": 2846913
+  },
+  {
+   "name": "PUBG: BATTLEGROUNDS",
+   "pct_change": null,
+   "reviews": 2740767
+  },
+  {
+   "name": "Terraria",
+   "pct_change": null,
+   "reviews": 1254600
+  },
+  {
+   "name": "Rust",
+   "pct_change": null,
+   "reviews": 1188459
+  },
+  {
+   "name": "Apex Legends",
+   "pct_change": null,
+   "reviews": 1084373
+  },
+  {
+   "name": "Wallpaper Engine",
+   "pct_change": null,
+   "reviews": 960861
+  },
+  {
+   "name": "Left 4 Dead 2",
+   "pct_change": null,
+   "reviews": 829262
+  },
+  {
+   "name": "Dead by Daylight",
+   "pct_change": null,
+   "reviews": 683211
+  }
+ ],
+ "surging": [],
+ "tag_health": [
+  {
+   "alive": 404,
+   "alive_rate": 96.9,
+   "free_share": 16.1,
+   "median_playtime_minutes": 452,
+   "median_price_cents": 1999,
+   "noticed": 372,
+   "noticed_rate": 89.2,
+   "recent_measured": 417,
+   "store_total": 10224,
+   "tag": "Survival",
+   "top": [
+    {
+     "median_minutes": 5625,
+     "name": "PUBG: BATTLEGROUNDS",
+     "owners": "100,000,000 .. 200,000,000",
+     "reviews": 2740767
+    },
+    {
+     "median_minutes": 1806,
+     "name": "Terraria",
+     "owners": "20,000,000 .. 50,000,000",
+     "reviews": 1254600
+    },
+    {
+     "median_minutes": 3196,
+     "name": "Rust",
+     "owners": "50,000,000 .. 100,000,000",
+     "reviews": 1188459
+    },
+    {
+     "median_minutes": 990,
+     "name": "Apex Legends",
+     "owners": "100,000,000 .. 200,000,000",
+     "reviews": 1084373
+    },
+    {
+     "median_minutes": 1137,
+     "name": "Wallpaper Engine",
+     "owners": "20,000,000 .. 50,000,000",
+     "reviews": 960861
+    }
+   ]
+  },
+  {
+   "alive": 55,
+   "alive_rate": 78.6,
+   "free_share": 16.7,
+   "median_playtime_minutes": 446,
+   "median_price_cents": 1499,
+   "noticed": 48,
+   "noticed_rate": 68.6,
+   "recent_measured": 70,
+   "store_total": 3664,
+   "tag": "Tower Defense",
+   "top": [
+    {
+     "median_minutes": 2566,
+     "name": "Dota 2",
+     "owners": "200,000,000 .. 500,000,000",
+     "reviews": 2846913
+    },
+    {
+     "median_minutes": 1590,
+     "name": "Bloons TD 6",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 356721
+    },
+    {
+     "median_minutes": 1896,
+     "name": "7 Days to Die",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 276787
+    },
+    {
+     "median_minutes": 4439,
+     "name": "Factorio",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 194780
+    },
+    {
+     "median_minutes": 173,
+     "name": "Counter-Strike",
+     "owners": "20,000,000 .. 50,000,000",
+     "reviews": 171346
+    }
+   ]
+  },
+  {
+   "alive": 86,
+   "alive_rate": 78.9,
+   "free_share": 13.6,
+   "median_playtime_minutes": 576,
+   "median_price_cents": 1979,
+   "noticed": 66,
+   "noticed_rate": 60.6,
+   "recent_measured": 109,
+   "store_total": 6262,
+   "tag": "Turn-Based Tactics",
+   "top": [
+    {
+     "median_minutes": 1991,
+     "name": "Divinity: Original Sin 2 - Definitive Edition",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 182615
+    },
+    {
+     "median_minutes": 461,
+     "name": "Dota Underlords",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 90981
+    },
+    {
+     "median_minutes": 1879,
+     "name": "XCOM 2",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 80742
+    },
+    {
+     "median_minutes": 128,
+     "name": "Minion Masters",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 65372
+    },
+    {
+     "median_minutes": 2145,
+     "name": "Total War: ROME II - Emperor Edition",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 55265
+    }
+   ]
+  },
+  {
+   "alive": 55,
+   "alive_rate": 76.4,
+   "free_share": 2.4,
+   "median_playtime_minutes": 490,
+   "median_price_cents": 1499,
+   "noticed": 41,
+   "noticed_rate": 56.9,
+   "recent_measured": 72,
+   "store_total": 4093,
+   "tag": "Time Management",
+   "top": [
+    {
+     "median_minutes": 734,
+     "name": "Lethal Company",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 412594
+    },
+    {
+     "median_minutes": 180,
+     "name": "Content Warning",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 73780
+    },
+    {
+     "median_minutes": 705,
+     "name": "Volcano Princess",
+     "owners": "1,000,000 .. 2,000,000",
+     "reviews": 45583
+    },
+    {
+     "median_minutes": 2142,
+     "name": "Farming Simulator 25",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 42965
+    },
+    {
+     "median_minutes": 781,
+     "name": "Loop Hero",
+     "owners": "1,000,000 .. 2,000,000",
+     "reviews": 33982
+    }
+   ]
+  }
+ ],
+ "thresholds": {
+  "alive_reviews": 10,
+  "min_reviews": 20,
+  "noticed_reviews": 50,
+  "surge_pct": 25.0
+ },
+ "upcoming_watch": [
+  {
+   "name": "4830110",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4830110/"
+  },
+  {
+   "name": "5524760",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5524760/"
+  },
+  {
+   "name": "3168560",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/3168560/"
+  },
+  {
+   "name": "4234680",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4234680/"
+  },
+  {
+   "name": "4745300",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4745300/"
+  },
+  {
+   "name": "5415420",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5415420/"
+  },
+  {
+   "name": "3216520",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/3216520/"
+  },
+  {
+   "name": "5589520",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5589520/"
+  },
+  {
+   "name": "3498670",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/3498670/"
+  },
+  {
+   "name": "5182680",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5182680/"
+  },
+  {
+   "name": "2648940",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/2648940/"
+  },
+  {
+   "name": "2799050",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/2799050/"
+  }
+ ],
+ "window": "2026-11-17 ~ 2026-12-10",
+ "young_and_noticed": [
+  {
+   "appid": "4262460",
+   "days_since_release": 36,
+   "genres": [
+    "액션",
+    "대규모 멀티플레이어",
+    "RPG",
+    "시뮬레이션",
+    "무료 플레이",
+    "앞서 해보기"
+   ],
+   "is_free": true,
+   "is_new_release": false,
+   "median_minutes": 472,
+   "name": "ROB RUN",
+   "owners": "10,000,000 .. 20,000,000",
+   "pct_change": null,
+   "players": 232229,
+   "positive_rate": 49.9,
+   "price": "",
+   "reviews": 172141,
+   "reviews_gained": null,
+   "store_url": "https://store.steampowered.com/app/4262460/"
+  },
+  {
+   "appid": "1203620",
+   "days_since_release": 56,
+   "genres": [
+    "액션",
+    "어드벤처",
+    "인디",
+    "RPG"
+   ],
+   "is_free": false,
+   "is_new_release": false,
+   "median_minutes": 1261,
+   "name": "Enshrouded",
+   "owners": "2,000,000 .. 5,000,000",
+   "pct_change": null,
+   "players": null,
+   "positive_rate": 86.8,
+   "price": "₩ 42,900",
+   "reviews": 107967,
+   "reviews_gained": null,
+   "store_url": "https://store.steampowered.com/app/1203620/"
+  },
+  {
+   "appid": "4459590",
+   "days_since_release": 28,
+   "genres": [
+    "인디",
+    "전략"
+   ],
+   "is_free": false,
+   "is_new_release": false,
+   "median_minutes": 785,
+   "name": "Slotbound",
+   "owners": "500,000 .. 1,000,000",
+   "pct_change": null,
+   "players": null,
+   "positive_rate": 82.6,
+   "price": "₩ 10,800",
+   "reviews": 3509,
+   "reviews_gained": null,
+   "store_url": "https://store.steampowered.com/app/4459590/"
+  },
+  {
+   "appid": "1866300",
+   "days_since_release": 22,
+   "genres": [
+    "시뮬레이션",
+    "전략"
+   ],
+   "is_free": false,
+   "is_new_release": false,
+   "median_minutes": 80,
+   "name": "Dawn Apart",
+   "owners": "0 .. 20,000",
+   "pct_change": null,
+   "players": null,
+   "positive_rate": 65.2,
+   "price": "₩ 21,500",
+   "reviews": 276,
+   "reviews_gained": null,
+   "store_url": "https://store.steampowered.com/app/1866300/"
+  }
+ ]
+}
