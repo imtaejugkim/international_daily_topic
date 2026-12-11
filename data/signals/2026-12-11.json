@@ -1,0 +1,363 @@
+{
+ "compared_against": "2026-12-10",
+ "counted": 179,
+ "date": "2026-12-11",
+ "days_of_history": 24,
+ "note": "noticed_rate 는 그 태그로 최근 출시된 게임 중 리뷰 50개를 넘긴 비율이다. 낮을수록 들어가기 어려운 시장이다. store_total 은 유저가 단 태그라 스팸이 섞여 있으니 분모로 쓰지 마라.",
+ "settled_giants": [
+  {
+   "name": "The Binding of Isaac: Rebirth",
+   "pct_change": null,
+   "reviews": 432488
+  },
+  {
+   "name": "Palworld",
+   "pct_change": 0.0,
+   "reviews": 432087
+  },
+  {
+   "name": "R.E.P.O.",
+   "pct_change": 0.0,
+   "reviews": 359771
+  },
+  {
+   "name": "Undertale",
+   "pct_change": null,
+   "reviews": 315704
+  },
+  {
+   "name": "Schedule I",
+   "pct_change": null,
+   "reviews": 296681
+  },
+  {
+   "name": "Hades",
+   "pct_change": null,
+   "reviews": 288990
+  },
+  {
+   "name": "Vampire Survivors",
+   "pct_change": null,
+   "reviews": 254652
+  },
+  {
+   "name": "Risk of Rain 2",
+   "pct_change": null,
+   "reviews": 243852
+  }
+ ],
+ "surging": [],
+ "tag_health": [
+  {
+   "alive": 65,
+   "alive_rate": 84.4,
+   "free_share": 8.2,
+   "median_playtime_minutes": 440,
+   "median_price_cents": 999,
+   "noticed": 49,
+   "noticed_rate": 63.6,
+   "recent_measured": 77,
+   "store_total": 6278,
+   "tag": "Bullet Hell",
+   "top": [
+    {
+     "median_minutes": 281,
+     "name": "Undertale",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 315704
+    },
+    {
+     "median_minutes": 1074,
+     "name": "Vampire Survivors",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 254652
+    },
+    {
+     "median_minutes": 1202,
+     "name": "Risk of Rain 2",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 243852
+    },
+    {
+     "median_minutes": 440,
+     "name": "Cuphead",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 202585
+    },
+    {
+     "median_minutes": 822,
+     "name": "Brotato",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 116669
+    }
+   ]
+  },
+  {
+   "alive": 103,
+   "alive_rate": 76.9,
+   "free_share": 3.7,
+   "median_playtime_minutes": 465,
+   "median_price_cents": 1499,
+   "noticed": 81,
+   "noticed_rate": 60.4,
+   "recent_measured": 134,
+   "store_total": 7197,
+   "tag": "Action Roguelike",
+   "top": [
+    {
+     "median_minutes": 2321,
+     "name": "The Binding of Isaac: Rebirth",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 432488
+    },
+    {
+     "median_minutes": 641,
+     "name": "R.E.P.O.",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 359771
+    },
+    {
+     "median_minutes": 1094,
+     "name": "Hades",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 288990
+    },
+    {
+     "median_minutes": 1074,
+     "name": "Vampire Survivors",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 254652
+    },
+    {
+     "median_minutes": 1202,
+     "name": "Risk of Rain 2",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 243852
+    }
+   ]
+  },
+  {
+   "alive": 59,
+   "alive_rate": 80.8,
+   "free_share": 4.8,
+   "median_playtime_minutes": 586,
+   "median_price_cents": 1199,
+   "noticed": 42,
+   "noticed_rate": 57.5,
+   "recent_measured": 73,
+   "store_total": 2797,
+   "tag": "Automation",
+   "top": [
+    {
+     "median_minutes": 2803,
+     "name": "Palworld",
+     "owners": "50,000,000 .. 100,000,000",
+     "reviews": 432087
+    },
+    {
+     "median_minutes": 1148,
+     "name": "Schedule I",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 296681
+    },
+    {
+     "median_minutes": 740,
+     "name": "ASTRONEER",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 119747
+    },
+    {
+     "median_minutes": 494,
+     "name": "Dota Underlords",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 90979
+    },
+    {
+     "median_minutes": 897,
+     "name": "Dyson Sphere Program",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 84335
+    }
+   ]
+  },
+  {
+   "alive": 39,
+   "alive_rate": 78.0,
+   "free_share": 15.8,
+   "median_playtime_minutes": 503,
+   "median_price_cents": 1499,
+   "noticed": 19,
+   "noticed_rate": 38.0,
+   "recent_measured": 50,
+   "store_total": 2077,
+   "tag": "Auto Battler",
+   "top": [
+    {
+     "median_minutes": 1074,
+     "name": "Vampire Survivors",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 254652
+    },
+    {
+     "median_minutes": 494,
+     "name": "Dota Underlords",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 90979
+    },
+    {
+     "median_minutes": 2071,
+     "name": "Microsoft Flight Simulator (2020) 40th Anniversary Edition",
+     "owners": "1,000,000 .. 2,000,000",
+     "reviews": 70802
+    },
+    {
+     "median_minutes": 503,
+     "name": "9 Kings",
+     "owners": "500,000 .. 1,000,000",
+     "reviews": 25099
+    },
+    {
+     "median_minutes": 353,
+     "name": "Thronefall",
+     "owners": "1,000,000 .. 2,000,000",
+     "reviews": 23542
+    }
+   ]
+  }
+ ],
+ "thresholds": {
+  "alive_reviews": 10,
+  "min_reviews": 20,
+  "noticed_reviews": 50,
+  "surge_pct": 25.0
+ },
+ "upcoming_watch": [
+  {
+   "name": "3585490",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/3585490/"
+  },
+  {
+   "name": "4830110",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4830110/"
+  },
+  {
+   "name": "3399660",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/3399660/"
+  },
+  {
+   "name": "5497770",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5497770/"
+  },
+  {
+   "name": "5489350",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5489350/"
+  },
+  {
+   "name": "1426870",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/1426870/"
+  },
+  {
+   "name": "3551950",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/3551950/"
+  },
+  {
+   "name": "4735330",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4735330/"
+  },
+  {
+   "name": "Sun is Lava",
+   "release_date": "2026년 12월 11일",
+   "store_url": "https://store.steampowered.com/app/5565330/"
+  },
+  {
+   "name": "2799050",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/2799050/"
+  },
+  {
+   "name": "4873130",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4873130/"
+  },
+  {
+   "name": "4984150",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4984150/"
+  }
+ ],
+ "window": "2026-11-17 ~ 2026-12-11",
+ "young_and_noticed": [
+  {
+   "appid": "1866300",
+   "days_since_release": 23,
+   "genres": [
+    "시뮬레이션",
+    "전략"
+   ],
+   "is_free": false,
+   "is_new_release": false,
+   "median_minutes": 80,
+   "name": "Dawn Apart",
+   "owners": "0 .. 20,000",
+   "pct_change": 0.4,
+   "players": null,
+   "positive_rate": 65.3,
+   "price": "₩ 21,500",
+   "reviews": 277,
+   "reviews_gained": 1,
+   "store_url": "https://store.steampowered.com/app/1866300/"
+  },
+  {
+   "appid": "1970220",
+   "days_since_release": 9,
+   "genres": [
+    "어드벤처",
+    "인디",
+    "RPG"
+   ],
+   "is_free": false,
+   "is_new_release": false,
+   "median_minutes": 0,
+   "name": "Walk Hero",
+   "owners": "0 .. 20,000",
+   "pct_change": null,
+   "players": null,
+   "positive_rate": 88.4,
+   "price": "₩ 7,220",
+   "reviews": 121,
+   "reviews_gained": null,
+   "store_url": "https://store.steampowered.com/app/1970220/"
+  },
+  {
+   "appid": "5578650",
+   "days_since_release": 14,
+   "genres": [
+    "캐주얼",
+    "인디",
+    "대규모 멀티플레이어",
+    "RPG",
+    "무료 플레이"
+   ],
+   "is_free": true,
+   "is_new_release": false,
+   "median_minutes": 0,
+   "name": "Lumanto",
+   "owners": "0 .. 20,000",
+   "pct_change": null,
+   "players": null,
+   "positive_rate": 76.7,
+   "price": "",
+   "reviews": 73,
+   "reviews_gained": null,
+   "store_url": "https://store.steampowered.com/app/5578650/"
+  }
+ ]
+}
