@@ -1,0 +1,387 @@
+{
+ "compared_against": "2026-12-11",
+ "counted": 184,
+ "date": "2026-12-12",
+ "days_of_history": 25,
+ "note": "noticed_rate 는 그 태그로 최근 출시된 게임 중 리뷰 50개를 넘긴 비율이다. 낮을수록 들어가기 어려운 시장이다. store_total 은 유저가 단 태그라 스팸이 섞여 있으니 분모로 쓰지 마라.",
+ "settled_giants": [
+  {
+   "name": "The Binding of Isaac: Rebirth",
+   "pct_change": 0.0,
+   "reviews": 432628
+  },
+  {
+   "name": "Lethal Company",
+   "pct_change": null,
+   "reviews": 412599
+  },
+  {
+   "name": "Hades",
+   "pct_change": 0.0,
+   "reviews": 289037
+  },
+  {
+   "name": "Path of Exile",
+   "pct_change": null,
+   "reviews": 251945
+  },
+  {
+   "name": "Slay the Spire",
+   "pct_change": null,
+   "reviews": 194139
+  },
+  {
+   "name": "Balatro",
+   "pct_change": null,
+   "reviews": 164114
+  },
+  {
+   "name": "Darkest Dungeon",
+   "pct_change": null,
+   "reviews": 143121
+  },
+  {
+   "name": "Escape the Backrooms",
+   "pct_change": null,
+   "reviews": 142993
+  }
+ ],
+ "surging": [],
+ "tag_health": [
+  {
+   "alive": 84,
+   "alive_rate": 82.4,
+   "free_share": 10.8,
+   "median_playtime_minutes": 449,
+   "median_price_cents": 1999,
+   "noticed": 65,
+   "noticed_rate": 63.7,
+   "recent_measured": 102,
+   "store_total": 4886,
+   "tag": "Dungeon Crawler",
+   "top": [
+    {
+     "median_minutes": 3264,
+     "name": "The Binding of Isaac: Rebirth",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 432628
+    },
+    {
+     "median_minutes": 713,
+     "name": "Lethal Company",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 412599
+    },
+    {
+     "median_minutes": 1066,
+     "name": "Hades",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 289037
+    },
+    {
+     "median_minutes": 549,
+     "name": "Path of Exile",
+     "owners": "20,000,000 .. 50,000,000",
+     "reviews": 251945
+    },
+    {
+     "median_minutes": 1714,
+     "name": "Slay the Spire",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 194139
+    }
+   ]
+  },
+  {
+   "alive": 57,
+   "alive_rate": 76.0,
+   "free_share": 23.8,
+   "median_playtime_minutes": 485,
+   "median_price_cents": 1199,
+   "noticed": 42,
+   "noticed_rate": 56.0,
+   "recent_measured": 75,
+   "store_total": 3487,
+   "tag": "Deckbuilding",
+   "top": [
+    {
+     "median_minutes": 1714,
+     "name": "Slay the Spire",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 194139
+    },
+    {
+     "median_minutes": 1146,
+     "name": "Balatro",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 164114
+    },
+    {
+     "median_minutes": 648,
+     "name": "Inscryption",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 137048
+    },
+    {
+     "median_minutes": 460,
+     "name": "Dota Underlords",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 90977
+    },
+    {
+     "median_minutes": 156,
+     "name": "Minion Masters",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 65371
+    }
+   ]
+  },
+  {
+   "alive": 67,
+   "alive_rate": 75.3,
+   "free_share": 21.7,
+   "median_playtime_minutes": 400,
+   "median_price_cents": 1499,
+   "noticed": 46,
+   "noticed_rate": 51.7,
+   "recent_measured": 89,
+   "store_total": 4901,
+   "tag": "Card Game",
+   "top": [
+    {
+     "median_minutes": 1714,
+     "name": "Slay the Spire",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 194139
+    },
+    {
+     "median_minutes": 1146,
+     "name": "Balatro",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 164114
+    },
+    {
+     "median_minutes": 648,
+     "name": "Inscryption",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 137048
+    },
+    {
+     "median_minutes": 460,
+     "name": "Dota Underlords",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 90977
+    },
+    {
+     "median_minutes": 156,
+     "name": "Minion Masters",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 65371
+    }
+   ]
+  },
+  {
+   "alive": 68,
+   "alive_rate": 68.7,
+   "free_share": 34.1,
+   "median_playtime_minutes": 499,
+   "median_price_cents": 699,
+   "noticed": 44,
+   "noticed_rate": 44.4,
+   "recent_measured": 99,
+   "store_total": 5307,
+   "tag": "Idler",
+   "top": [
+    {
+     "median_minutes": 8358,
+     "name": "Cookie Clicker",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 89676
+    },
+    {
+     "median_minutes": 820,
+     "name": "WEBFISHING",
+     "owners": "1,000,000 .. 2,000,000",
+     "reviews": 57473
+    },
+    {
+     "median_minutes": 536,
+     "name": "WorldBox - God Simulator",
+     "owners": "1,000,000 .. 2,000,000",
+     "reviews": 52566
+    },
+    {
+     "median_minutes": 270,
+     "name": "IdleOn - The Incremental MMO",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 30550
+    },
+    {
+     "median_minutes": 433,
+     "name": "Cell to Singularity - Evolution Never Ends",
+     "owners": "1,000,000 .. 2,000,000",
+     "reviews": 29106
+    }
+   ]
+  }
+ ],
+ "thresholds": {
+  "alive_reviews": 10,
+  "min_reviews": 20,
+  "noticed_reviews": 50,
+  "surge_pct": 25.0
+ },
+ "upcoming_watch": [
+  {
+   "name": "5246700",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5246700/"
+  },
+  {
+   "name": "3946330",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/3946330/"
+  },
+  {
+   "name": "5589330",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5589330/"
+  },
+  {
+   "name": "4818880",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4818880/"
+  },
+  {
+   "name": "4029400",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4029400/"
+  },
+  {
+   "name": "4615580",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4615580/"
+  },
+  {
+   "name": "3216520",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/3216520/"
+  },
+  {
+   "name": "Dune Mechanic : Survive The Steampunk Era",
+   "release_date": "2026년 12월 12일",
+   "store_url": "https://store.steampowered.com/app/1426870/"
+  },
+  {
+   "name": "3447800",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/3447800/"
+  },
+  {
+   "name": "5337420",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5337420/"
+  },
+  {
+   "name": "3165740",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/3165740/"
+  },
+  {
+   "name": "5598710",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5598710/"
+  }
+ ],
+ "window": "2026-11-17 ~ 2026-12-12",
+ "young_and_noticed": [
+  {
+   "appid": "1799840",
+   "days_since_release": 43,
+   "genres": [
+    "액션",
+    "어드벤처",
+    "인디",
+    "RPG"
+   ],
+   "is_free": false,
+   "is_new_release": false,
+   "median_minutes": 1044,
+   "name": "Queen's Domain",
+   "owners": "200,000 .. 500,000",
+   "pct_change": null,
+   "players": null,
+   "positive_rate": 96.5,
+   "price": "₩ 18,000",
+   "reviews": 16923,
+   "reviews_gained": null,
+   "store_url": "https://store.steampowered.com/app/1799840/"
+  },
+  {
+   "appid": "3218350",
+   "days_since_release": 25,
+   "genres": [
+    "캐주얼",
+    "인디",
+    "RPG",
+    "앞서 해보기"
+   ],
+   "is_free": false,
+   "is_new_release": false,
+   "median_minutes": 2527,
+   "name": "Melvor Idle 2: A RuneScape Adventure",
+   "owners": "200,000 .. 500,000",
+   "pct_change": null,
+   "players": null,
+   "positive_rate": 95.1,
+   "price": "",
+   "reviews": 3033,
+   "reviews_gained": null,
+   "store_url": "https://store.steampowered.com/app/3218350/"
+  },
+  {
+   "appid": "1970220",
+   "days_since_release": 10,
+   "genres": [
+    "어드벤처",
+    "인디",
+    "RPG"
+   ],
+   "is_free": false,
+   "is_new_release": false,
+   "median_minutes": 0,
+   "name": "Walk Hero",
+   "owners": "0 .. 20,000",
+   "pct_change": 7.4,
+   "players": null,
+   "positive_rate": 89.2,
+   "price": "₩ 7,220",
+   "reviews": 130,
+   "reviews_gained": 9,
+   "store_url": "https://store.steampowered.com/app/1970220/"
+  },
+  {
+   "appid": "5578650",
+   "days_since_release": 15,
+   "genres": [
+    "캐주얼",
+    "인디",
+    "대규모 멀티플레이어",
+    "RPG",
+    "무료 플레이"
+   ],
+   "is_free": true,
+   "is_new_release": false,
+   "median_minutes": 0,
+   "name": "Lumanto",
+   "owners": "0 .. 20,000",
+   "pct_change": 1.4,
+   "players": null,
+   "positive_rate": 77.0,
+   "price": "",
+   "reviews": 74,
+   "reviews_gained": 1,
+   "store_url": "https://store.steampowered.com/app/5578650/"
+  }
+ ]
+}

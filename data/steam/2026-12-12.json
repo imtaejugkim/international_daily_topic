@@ -1,0 +1,4724 @@
+{
+ "collected_at": "2026-12-12T22:50:41+09:00",
+ "date": "2026-12-12",
+ "featured": {
+  "coming_soon": [
+   {
+    "appid": "4602760",
+    "name": "Anomaly Planet"
+   },
+   {
+    "appid": "1426870",
+    "name": "Dune Mechanic : Survive The Steampunk Era"
+   },
+   {
+    "appid": "5493110",
+    "name": "PewPew Live 2"
+   },
+   {
+    "appid": "5516160",
+    "name": "Sweetheart, We're Infested"
+   },
+   {
+    "appid": "5615890",
+    "name": "Pinsolvent"
+   },
+   {
+    "appid": "5617830",
+    "name": "你摆我猜"
+   },
+   {
+    "appid": "4907220",
+    "name": "Fall Off Reach"
+   },
+   {
+    "appid": "5365220",
+    "name": "Grand Bonk: Co-op Horde Survival"
+   },
+   {
+    "appid": "4946180",
+    "name": "EVA Awakening"
+   },
+   {
+    "appid": "5456880",
+    "name": "One Million Shots"
+   }
+  ],
+  "new_releases": [
+   {
+    "appid": "5113360",
+    "name": "Bookish Buddies: Bookstore Simulator"
+   },
+   {
+    "appid": "3928950",
+    "name": "Duckload"
+   },
+   {
+    "appid": "5258170",
+    "name": "Cinephile: Tidy Up The Movie Store"
+   },
+   {
+    "appid": "4157840",
+    "name": "Chuzzle 2"
+   },
+   {
+    "appid": "4832340",
+    "name": "Batur"
+   },
+   {
+    "appid": "2971390",
+    "name": "Roll Five"
+   },
+   {
+    "appid": "5382880",
+    "name": "Zifir: Cards of the Depths"
+   },
+   {
+    "appid": "4596350",
+    "name": "DeskFarm: Idle Garden"
+   },
+   {
+    "appid": "4890730",
+    "name": "Chronoromancer"
+   },
+   {
+    "appid": "5427600",
+    "name": "天平游戏2 Inner Scales 2"
+   },
+   {
+    "appid": "3971890",
+    "name": "Learn To Love"
+   },
+   {
+    "appid": "5614760",
+    "name": "BONKABIND"
+   },
+   {
+    "appid": "4894140",
+    "name": "Muhit"
+   },
+   {
+    "appid": "5362650",
+    "name": "UNDIVIDED"
+   },
+   {
+    "appid": "5266510",
+    "name": "Fishpals"
+   },
+   {
+    "appid": "4898730",
+    "name": "전소장"
+   },
+   {
+    "appid": "5116290",
+    "name": "AeonDeck"
+   },
+   {
+    "appid": "5251640",
+    "name": "LiveWallpaper Pro"
+   },
+   {
+    "appid": "4988230",
+    "name": "WWII Commanders"
+   },
+   {
+    "appid": "5361240",
+    "name": "SMASH EDEN"
+   },
+   {
+    "appid": "5089270",
+    "name": "Genius Witch's Roper Ranch"
+   },
+   {
+    "appid": "5523510",
+    "name": "Too Many Jellies"
+   },
+   {
+    "appid": "5167150",
+    "name": "Super Marble Machine"
+   },
+   {
+    "appid": "5423650",
+    "name": "九幽卷"
+   },
+   {
+    "appid": "1959420",
+    "name": "Tugboat's Boneventure"
+   },
+   {
+    "appid": "3375710",
+    "name": "Vineyard Harem"
+   },
+   {
+    "appid": "5467120",
+    "name": "GEARSMITH"
+   },
+   {
+    "appid": "4951760",
+    "name": "Road to FIRE"
+   },
+   {
+    "appid": "5573660",
+    "name": "VehicleLog"
+   },
+   {
+    "appid": "5458530",
+    "name": "Flightless"
+   }
+  ],
+  "specials": [
+   {
+    "appid": "108600",
+    "name": "Project Zomboid"
+   },
+   {
+    "appid": "361420",
+    "name": "ASTRONEER"
+   },
+   {
+    "appid": "3240220",
+    "name": "Grand Theft Auto V 인핸스드"
+   },
+   {
+    "appid": "3764200",
+    "name": "BIOHAZARD requiem"
+   },
+   {
+    "appid": "2288340",
+    "name": "에이스 컴뱃 8: 시브의 날개 (ACE COMBAT 8: WINGS OF THEVE)"
+   },
+   {
+    "appid": "1888160",
+    "name": "아머드 코어 VI 루비콘의 화염"
+   },
+   {
+    "appid": "2870790",
+    "name": "Dumpster Gang"
+   },
+   {
+    "appid": "129576",
+    "name": "Dying Light 2: Reloaded Edition"
+   },
+   {
+    "appid": "1478500",
+    "name": "Big Walk"
+   },
+   {
+    "appid": "4424120",
+    "name": "어쩌다 갸루 요호에게 길러지게 된 이야기"
+   }
+  ],
+  "top_sellers": [
+   {
+    "appid": "4150720",
+    "name": "PUKEY GODDESS SHOT TRICK"
+   },
+   {
+    "appid": "5099290",
+    "name": "Dub Night Live"
+   },
+   {
+    "appid": "3384600",
+    "name": "레이튼 교수와 증기의 신세계"
+   },
+   {
+    "appid": "108600",
+    "name": "Project Zomboid"
+   },
+   {
+    "appid": "4424120",
+    "name": "어쩌다 갸루 요호에게 길러지게 된 이야기"
+   },
+   {
+    "appid": "4435490",
+    "name": "Call of Duty®: Modern Warfare® 4"
+   },
+   {
+    "appid": "105995",
+    "name": "SPECIAL DARLING EDITION"
+   },
+   {
+    "appid": "2246340",
+    "name": "Monster Hunter Wilds"
+   },
+   {
+    "appid": "4004820",
+    "name": "프리스타일 풋볼 2"
+   },
+   {
+    "appid": "4530370",
+    "name": "Football Manager 27"
+   }
+  ]
+ },
+ "new_release_ids": [
+  "4522880",
+  "5648870",
+  "5516160",
+  "5456880",
+  "4304890",
+  "5113360",
+  "3928950",
+  "639590",
+  "5258170",
+  "4157840",
+  "5312030",
+  "5563190",
+  "5578430",
+  "4832340",
+  "2971390",
+  "5646890",
+  "5382880",
+  "5576470",
+  "1552280",
+  "5216540",
+  "4596350",
+  "5214300",
+  "5427600",
+  "5513630",
+  "5614760",
+  "4894140",
+  "5326370",
+  "5616060",
+  "5541790",
+  "5362650",
+  "5608550",
+  "5266510",
+  "4898730",
+  "4152680",
+  "4988230",
+  "4455820",
+  "4234680",
+  "5361240",
+  "5523510",
+  "4591450",
+  "5167150",
+  "5423650",
+  "1959420",
+  "5570350",
+  "5467120",
+  "4951760",
+  "5618890",
+  "5632610",
+  "5458530",
+  "5626870",
+  "3724030",
+  "4646360",
+  "5029640",
+  "5495370",
+  "4573500",
+  "2475220",
+  "5576040",
+  "5556120",
+  "5592230",
+  "2855020",
+  "5283600",
+  "4144590",
+  "5576230",
+  "5594030",
+  "1410040",
+  "2663170",
+  "3867520",
+  "5148610",
+  "3964000",
+  "4522450",
+  "5648240",
+  "5522070",
+  "5083420",
+  "4485570",
+  "5490890",
+  "3591010",
+  "5140630",
+  "5480770",
+  "5400420",
+  "3551950",
+  "5450140",
+  "5613250",
+  "5391800",
+  "4559100",
+  "3887210",
+  "5037360",
+  "4728510",
+  "5387340",
+  "5340990",
+  "5203100",
+  "5613670",
+  "5551170",
+  "3578080",
+  "5624580",
+  "5586370",
+  "5591670",
+  "4974360",
+  "5149680",
+  "2189260",
+  "5551100"
+ ],
+ "players": {
+  "1030300": 171719,
+  "105600": 37321,
+  "108600": 50029,
+  "1086940": 40041,
+  "1091500": 77383,
+  "1142710": 28062,
+  "1144200": 16845,
+  "1172470": 221483,
+  "1174180": 79056,
+  "1203220": 58400,
+  "1222670": 26220,
+  "1245620": 29759,
+  "1281930": 27724,
+  "1304930": 19248,
+  "1361210": 19201,
+  "1364780": 29662,
+  "1366800": 38158,
+  "1410040": 0,
+  "1426210": 44340,
+  "1449850": 21678,
+  "1478500": 9438,
+  "1552280": 0,
+  "1623730": 52767,
+  "1665460": 19704,
+  "1808500": 34251,
+  "1818450": 35122,
+  "1867240": 36257,
+  "1888160": 3764,
+  "1905180": 33510,
+  "1938090": 86306,
+  "1959420": 3,
+  "1973530": 72872,
+  "204450": 6809,
+  "2073620": 23385,
+  "221100": 40442,
+  "2246340": 34211,
+  "2272360": 30687,
+  "227300": 44743,
+  "2288340": 7575,
+  "2300320": 30864,
+  "230410": 109210,
+  "2357570": 53031,
+  "236390": 94717,
+  "244210": 12754,
+  "2475220": 0,
+  "2483190": 18932,
+  "2507950": 99011,
+  "250900": 37184,
+  "251570": 29569,
+  "252490": 119362,
+  "252950": 14199,
+  "261550": 41541,
+  "2663170": 12,
+  "2694490": 503252,
+  "271590": 80794,
+  "2767030": 46218,
+  "2807960": 36551,
+  "284160": 24224,
+  "2855020": 33,
+  "2868840": 121449,
+  "2870790": 10108,
+  "289070": 40273,
+  "291550": 9031,
+  "292030": 32755,
+  "294100": 34716,
+  "2971390": 0,
+  "3065170": 42062,
+  "3065800": 17527,
+  "322170": 46068,
+  "322330": 52920,
+  "3224770": 6050,
+  "3240220": 113790,
+  "3241660": 31072,
+  "3375710": 0,
+  "3384600": 2982,
+  "3393110": 81207,
+  "3405690": 22387,
+  "3419430": 221246,
+  "3513350": 9787,
+  "3527290": 15511,
+  "359550": 57852,
+  "361420": 12338,
+  "367520": 18297,
+  "3678970": 55467,
+  "3724030": 0,
+  "3764200": 8153,
+  "381210": 59951,
+  "3867520": 0,
+  "3928950": 1,
+  "394360": 51290,
+  "3964000": 1,
+  "3971890": 3,
+  "4000": 28931,
+  "4004820": 2548,
+  "4019220": 10489,
+  "4080220": 54027,
+  "4115450": 74574,
+  "4126040": 27475,
+  "413150": 74790,
+  "4144590": 1,
+  "4150720": 94334,
+  "4152680": 0,
+  "4157840": 34,
+  "4162040": 10891,
+  "4234680": 12,
+  "4262460": 312326,
+  "4304890": 0,
+  "431960": 119297,
+  "4348910": 57280,
+  "438100": 60487,
+  "440": 115112,
+  "4424120": 419,
+  "4435490": 0,
+  "4455820": 0,
+  "4522450": 1,
+  "4522880": 0,
+  "4530370": 57166,
+  "4573500": 0,
+  "4591450": 0,
+  "4596350": 12,
+  "4646360": 0,
+  "4832340": 5,
+  "4890730": 27,
+  "4894140": 0,
+  "489830": 25302,
+  "4898730": 156,
+  "4951760": 0,
+  "4988230": 0,
+  "5029640": 0,
+  "5089270": 23,
+  "5099290": 9953,
+  "5113360": 0,
+  "5116290": 0,
+  "5148610": 1,
+  "5167150": 0,
+  "5214300": 1,
+  "5216540": 3,
+  "5251640": 1,
+  "5258170": 0,
+  "5266510": 1,
+  "5283600": 0,
+  "5312030": 1,
+  "5326370": 0,
+  "5361240": 0,
+  "5362650": 39,
+  "5382880": 0,
+  "5423650": 8,
+  "5427600": 962,
+  "5456880": 1,
+  "5458530": 1,
+  "5467120": 1944,
+  "5495370": 0,
+  "550": 32450,
+  "5513630": 1,
+  "5516160": 0,
+  "5522070": 0,
+  "5523510": 0,
+  "552990": 14933,
+  "553850": 48014,
+  "5541790": 1,
+  "5556120": 2,
+  "5563190": 0,
+  "5570350": 0,
+  "5573660": 0,
+  "5576040": 0,
+  "5576230": 0,
+  "5576470": 0,
+  "5578430": 0,
+  "5592230": 0,
+  "5594030": 0,
+  "5608550": 0,
+  "5614760": 0,
+  "5616060": 0,
+  "5618890": 0,
+  "5626870": 0,
+  "5632610": 0,
+  "5646890": 0,
+  "5648240": 0,
+  "5648870": 0,
+  "570": 883445,
+  "578080": 871555,
+  "594650": 31246,
+  "639590": 0,
+  "714010": 5628,
+  "730": 1293894,
+  "739630": 15266,
+  "813780": 22201,
+  "892970": 27992,
+  "960090": 11204
+ },
+ "reviews": {
+  "1046930": {
+   "average_minutes": 2285,
+   "ccu": 895,
+   "median_minutes": 460,
+   "name": "Dota Underlords",
+   "owners": "10,000,000 .. 20,000,000",
+   "positive": 74809,
+   "price_cents": "0",
+   "reviews": 90977
+  },
+  "1092790": {
+   "average_minutes": 1056,
+   "ccu": 3834,
+   "median_minutes": 648,
+   "name": "Inscryption",
+   "owners": "2,000,000 .. 5,000,000",
+   "positive": 132674,
+   "price_cents": "499",
+   "reviews": 137048
+  },
+  "1102190": {
+   "average_minutes": 1619,
+   "ccu": 139,
+   "median_minutes": 502,
+   "name": "Monster Train",
+   "owners": "500,000 .. 1,000,000",
+   "positive": 19203,
+   "price_cents": "2499",
+   "reviews": 20015
+  },
+  "113200": {
+   "average_minutes": 1459,
+   "ccu": 186,
+   "median_minutes": 393,
+   "name": "The Binding of Isaac",
+   "owners": "2,000,000 .. 5,000,000",
+   "positive": 46712,
+   "price_cents": "499",
+   "reviews": 49458
+  },
+  "1145350": {
+   "average_minutes": 3149,
+   "ccu": 3336,
+   "median_minutes": 1995,
+   "name": "Hades II",
+   "owners": "5,000,000 .. 10,000,000",
+   "positive": 112295,
+   "price_cents": "2999",
+   "reviews": 117323
+  },
+  "1145360": {
+   "average_minutes": 1959,
+   "ccu": 3936,
+   "median_minutes": 1066,
+   "name": "Hades",
+   "owners": "5,000,000 .. 10,000,000",
+   "positive": 283171,
+   "price_cents": "2499",
+   "reviews": 289037
+  },
+  "1147690": {
+   "average_minutes": 46088,
+   "ccu": 2769,
+   "median_minutes": 3054,
+   "name": "NGU IDLE",
+   "owners": "500,000 .. 1,000,000",
+   "positive": 12535,
+   "price_cents": "0",
+   "reviews": 13119
+  },
+  "1154030": {
+   "average_minutes": 748,
+   "ccu": 383,
+   "median_minutes": 311,
+   "name": "Titan Quest II",
+   "owners": "500,000 .. 1,000,000",
+   "positive": 14616,
+   "price_cents": "2639",
+   "reviews": 18044
+  },
+  "1171690": {
+   "average_minutes": 1372,
+   "ccu": 29,
+   "median_minutes": 868,
+   "name": "Wayfinder",
+   "owners": "1,000,000 .. 2,000,000",
+   "positive": 15190,
+   "price_cents": "2499",
+   "reviews": 25189
+  },
+  "1184370": {
+   "average_minutes": 6363,
+   "ccu": 2448,
+   "median_minutes": 899,
+   "name": "Pathfinder: Wrath of the Righteous - Enhanced Edition",
+   "owners": "2,000,000 .. 5,000,000",
+   "positive": 29016,
+   "price_cents": "1999",
+   "reviews": 34985
+  },
+  "1188930": {
+   "average_minutes": 2163,
+   "ccu": 102,
+   "median_minutes": 1986,
+   "name": "Chrono Ark",
+   "owners": "200,000 .. 500,000",
+   "positive": 11546,
+   "price_cents": "2499",
+   "reviews": 12743
+  },
+  "1189490": {
+   "average_minutes": 3006,
+   "ccu": 1560,
+   "median_minutes": 1358,
+   "name": "觅长生",
+   "owners": "500,000 .. 1,000,000",
+   "positive": 25464,
+   "price_cents": "1499",
+   "reviews": 27331
+  },
+  "1191740": {
+   "average_minutes": 0,
+   "ccu": 2,
+   "median_minutes": 0,
+   "name": "Rock Dev Simulator",
+   "owners": "0 .. 20,000",
+   "positive": 11,
+   "price_cents": "84",
+   "reviews": 11
+  },
+  "1206560": {
+   "average_minutes": 1149,
+   "ccu": 1628,
+   "median_minutes": 536,
+   "name": "WorldBox - God Simulator",
+   "owners": "1,000,000 .. 2,000,000",
+   "positive": 50189,
+   "price_cents": "1999",
+   "reviews": 52566
+  },
+  "1217060": {
+   "average_minutes": 3048,
+   "ccu": 5257,
+   "median_minutes": 1099,
+   "name": "Gunfire Reborn",
+   "owners": "2,000,000 .. 5,000,000",
+   "positive": 82788,
+   "price_cents": "1099",
+   "reviews": 88962
+  },
+  "1256670": {
+   "average_minutes": 4052,
+   "ccu": 1895,
+   "median_minutes": 1386,
+   "name": "Library Of Ruina",
+   "owners": "1,000,000 .. 2,000,000",
+   "positive": 39967,
+   "price_cents": "2999",
+   "reviews": 42281
+  },
+  "1258080": {
+   "average_minutes": 3673,
+   "ccu": 2663,
+   "median_minutes": 330,
+   "name": "Shop Titans",
+   "owners": "1,000,000 .. 2,000,000",
+   "positive": 14096,
+   "price_cents": "0",
+   "reviews": 18155
+  },
+  "1267910": {
+   "average_minutes": 24197,
+   "ccu": 3161,
+   "median_minutes": 4288,
+   "name": "Melvor Idle",
+   "owners": "500,000 .. 1,000,000",
+   "positive": 13377,
+   "price_cents": "399",
+   "reviews": 14865
+  },
+  "1282730": {
+   "average_minutes": 1177,
+   "ccu": 157,
+   "median_minutes": 710,
+   "name": "Loop Hero",
+   "owners": "1,000,000 .. 2,000,000",
+   "positive": 31497,
+   "price_cents": "1499",
+   "reviews": 33981
+  },
+  "1284210": {
+   "average_minutes": 3651,
+   "ccu": 4238,
+   "median_minutes": 316,
+   "name": "Guild Wars 2",
+   "owners": "2,000,000 .. 5,000,000",
+   "positive": 27017,
+   "price_cents": "0",
+   "reviews": 30615
+  },
+  "1284410": {
+   "average_minutes": 2475,
+   "ccu": 684,
+   "median_minutes": 113,
+   "name": "GWENT: The Witcher Card Game",
+   "owners": "1,000,000 .. 2,000,000",
+   "positive": 23979,
+   "price_cents": "0",
+   "reviews": 27973
+  },
+  "1296610": {
+   "average_minutes": 1056,
+   "ccu": 286,
+   "median_minutes": 777,
+   "name": "Peglin",
+   "owners": "500,000 .. 1,000,000",
+   "positive": 14042,
+   "price_cents": "1199",
+   "reviews": 16852
+  },
+  "1296830": {
+   "average_minutes": 1828,
+   "ccu": 651,
+   "median_minutes": 1238,
+   "name": "暖雪 Warm Snow",
+   "owners": "1,000,000 .. 2,000,000",
+   "positive": 32908,
+   "price_cents": "1799",
+   "reviews": 35429
+  },
+  "1313140": {
+   "average_minutes": 1188,
+   "ccu": 1721,
+   "median_minutes": 783,
+   "name": "Cult of the Lamb",
+   "owners": "2,000,000 .. 5,000,000",
+   "positive": 110556,
+   "price_cents": "2499",
+   "reviews": 115344
+  },
+  "1318690": {
+   "average_minutes": 1430,
+   "ccu": 291,
+   "median_minutes": 184,
+   "name": "shapez",
+   "owners": "500,000 .. 1,000,000",
+   "positive": 13917,
+   "price_cents": "99",
+   "reviews": 14478
+  },
+  "1321010": {
+   "average_minutes": 0,
+   "ccu": 1,
+   "median_minutes": 0,
+   "name": "Labyrinth Legend",
+   "owners": "0 .. 20,000",
+   "positive": 40,
+   "price_cents": "699",
+   "reviews": 47
+  },
+  "1322100": {
+   "average_minutes": 0,
+   "ccu": 1,
+   "median_minutes": 0,
+   "name": "Battle Bands: Rock & Roll Deckbuilder",
+   "owners": "0 .. 20,000",
+   "positive": 155,
+   "price_cents": "1499",
+   "reviews": 171
+  },
+  "1322520": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "The Door Of Redemption",
+   "owners": "20,000 .. 50,000",
+   "positive": 4,
+   "price_cents": "99",
+   "reviews": 5
+  },
+  "1322730": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Endless Battle: Return of Hero +1",
+   "owners": "0 .. 20,000",
+   "positive": 17,
+   "price_cents": "499",
+   "reviews": 24
+  },
+  "1324340": {
+   "average_minutes": 169,
+   "ccu": 27,
+   "median_minutes": 169,
+   "name": "Made in Abyss: Binary Star Falling into Darkness",
+   "owners": "50,000 .. 100,000",
+   "positive": 2207,
+   "price_cents": "5999",
+   "reviews": 2771
+  },
+  "1325310": {
+   "average_minutes": 648,
+   "ccu": 1,
+   "median_minutes": 648,
+   "name": "Endless Voyage / 无尽航线",
+   "owners": "50,000 .. 100,000",
+   "positive": 268,
+   "price_cents": "1699",
+   "reviews": 408
+  },
+  "1328530": {
+   "average_minutes": 167,
+   "ccu": 3,
+   "median_minutes": 69,
+   "name": "Quantum Protocol",
+   "owners": "50,000 .. 100,000",
+   "positive": 568,
+   "price_cents": "1299",
+   "reviews": 628
+  },
+  "1329440": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Detective Solitaire Inspector Magic and the Man Without Face",
+   "owners": "0 .. 20,000",
+   "positive": 8,
+   "price_cents": "1499",
+   "reviews": 11
+  },
+  "1329460": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Strike Solitaire 2",
+   "owners": "0 .. 20,000",
+   "positive": 4,
+   "price_cents": "1499",
+   "reviews": 7
+  },
+  "1331510": {
+   "average_minutes": 69,
+   "ccu": 9,
+   "median_minutes": 69,
+   "name": "Battle Talent",
+   "owners": "20,000 .. 50,000",
+   "positive": 939,
+   "price_cents": "1999",
+   "reviews": 1219
+  },
+  "1331650": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Troll Patrol",
+   "owners": "20,000 .. 50,000",
+   "positive": 8,
+   "price_cents": "599",
+   "reviews": 9
+  },
+  "1332090": {
+   "average_minutes": 0,
+   "ccu": 1,
+   "median_minutes": 0,
+   "name": "Void Tyrant",
+   "owners": "0 .. 20,000",
+   "positive": 76,
+   "price_cents": "999",
+   "reviews": 110
+  },
+  "1332340": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "DISORDER",
+   "owners": "0 .. 20,000",
+   "positive": 63,
+   "price_cents": "2999",
+   "reviews": 125
+  },
+  "1332470": {
+   "average_minutes": 74,
+   "ccu": 0,
+   "median_minutes": 50,
+   "name": "Gladiator Guild Manager: Prologue",
+   "owners": "200,000 .. 500,000",
+   "positive": 1454,
+   "price_cents": "0",
+   "reviews": 1561
+  },
+  "1333350": {
+   "average_minutes": 617,
+   "ccu": 297,
+   "median_minutes": 64,
+   "name": "Angel Legion",
+   "owners": "500,000 .. 1,000,000",
+   "positive": 9175,
+   "price_cents": "0",
+   "reviews": 11349
+  },
+  "1334390": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Deckalypse",
+   "owners": "0 .. 20,000",
+   "positive": 4,
+   "price_cents": "499",
+   "reviews": 4
+  },
+  "1334470": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Mythic Archive",
+   "owners": "0 .. 20,000",
+   "positive": 18,
+   "price_cents": "0",
+   "reviews": 27
+  },
+  "1334500": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "RP7: Spin Your Own Encounter",
+   "owners": "0 .. 20,000",
+   "positive": 41,
+   "price_cents": "899",
+   "reviews": 57
+  },
+  "1335230": {
+   "average_minutes": 242,
+   "ccu": 0,
+   "median_minutes": 242,
+   "name": "Sumire",
+   "owners": "50,000 .. 100,000",
+   "positive": 853,
+   "price_cents": "599",
+   "reviews": 894
+  },
+  "1335240": {
+   "average_minutes": 0,
+   "ccu": 4,
+   "median_minutes": 0,
+   "name": "放置勇者：远征/Idle Heroes:Odyssey",
+   "owners": "50,000 .. 100,000",
+   "positive": 272,
+   "price_cents": "999",
+   "reviews": 527
+  },
+  "1335830": {
+   "average_minutes": 452,
+   "ccu": 152,
+   "median_minutes": 369,
+   "name": "Len's Island",
+   "owners": "200,000 .. 500,000",
+   "positive": 4949,
+   "price_cents": "2499",
+   "reviews": 6038
+  },
+  "1336290": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "ARTHA",
+   "owners": "0 .. 20,000",
+   "positive": 0,
+   "price_cents": "999",
+   "reviews": 0
+  },
+  "1336490": {
+   "average_minutes": 1337,
+   "ccu": 1504,
+   "median_minutes": 350,
+   "name": "Against the Storm",
+   "owners": "1,000,000 .. 2,000,000",
+   "positive": 32241,
+   "price_cents": "2999",
+   "reviews": 34050
+  },
+  "1337840": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Klondike Solitaire Collection",
+   "owners": "0 .. 20,000",
+   "positive": 5,
+   "price_cents": "799",
+   "reviews": 5
+  },
+  "1337890": {
+   "average_minutes": 101,
+   "ccu": 5,
+   "median_minutes": 84,
+   "name": "Choice of Life: Middle Ages",
+   "owners": "50,000 .. 100,000",
+   "positive": 1574,
+   "price_cents": "139",
+   "reviews": 1758
+  },
+  "1338030": {
+   "average_minutes": 0,
+   "ccu": 17,
+   "median_minutes": 0,
+   "name": "Entertainment Simulator",
+   "owners": "20,000 .. 50,000",
+   "positive": 141,
+   "price_cents": "1139",
+   "reviews": 192
+  },
+  "1339000": {
+   "average_minutes": 101,
+   "ccu": 5,
+   "median_minutes": 101,
+   "name": "Aquarium Designer",
+   "owners": "50,000 .. 100,000",
+   "positive": 932,
+   "price_cents": "199",
+   "reviews": 1100
+  },
+  "1339310": {
+   "average_minutes": 0,
+   "ccu": 6,
+   "median_minutes": 0,
+   "name": "Solitaire 3D",
+   "owners": "0 .. 20,000",
+   "positive": 13,
+   "price_cents": "1499",
+   "reviews": 14
+  },
+  "1340400": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Solitaire. Elemental Wizards",
+   "owners": "0 .. 20,000",
+   "positive": 6,
+   "price_cents": "499",
+   "reviews": 8
+  },
+  "1341440": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "World Process",
+   "owners": "0 .. 20,000",
+   "positive": 9,
+   "price_cents": "699",
+   "reviews": 20
+  },
+  "1342100": {
+   "average_minutes": 31,
+   "ccu": 0,
+   "median_minutes": 31,
+   "name": "Evening Starter",
+   "owners": "20,000 .. 50,000",
+   "positive": 116,
+   "price_cents": "599",
+   "reviews": 146
+  },
+  "1342220": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Jurassic Fantasy",
+   "owners": "0 .. 20,000",
+   "positive": 22,
+   "price_cents": "499",
+   "reviews": 24
+  },
+  "1342270": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Nofrills Solitaire",
+   "owners": "100,000 .. 200,000",
+   "positive": 9,
+   "price_cents": "199",
+   "reviews": 9
+  },
+  "1342490": {
+   "average_minutes": 1508,
+   "ccu": 77,
+   "median_minutes": 449,
+   "name": "Daemon X Machina: Titanic Scion",
+   "owners": "100,000 .. 200,000",
+   "positive": 1197,
+   "price_cents": "6999",
+   "reviews": 1888
+  },
+  "1342630": {
+   "average_minutes": 0,
+   "ccu": 11,
+   "median_minutes": 0,
+   "name": "Rappelz",
+   "owners": "50,000 .. 100,000",
+   "positive": 95,
+   "price_cents": "0",
+   "reviews": 167
+  },
+  "1343350": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "ACE:Alice Card Episode",
+   "owners": "0 .. 20,000",
+   "positive": 29,
+   "price_cents": "0",
+   "reviews": 32
+  },
+  "1344210": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Mysteries Of Darkness",
+   "owners": "0 .. 20,000",
+   "positive": 12,
+   "price_cents": "499",
+   "reviews": 14
+  },
+  "1346460": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Dungeoneers",
+   "owners": "20,000 .. 50,000",
+   "positive": 48,
+   "price_cents": "1999",
+   "reviews": 58
+  },
+  "1347630": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Key To Heaven",
+   "owners": "50,000 .. 100,000",
+   "positive": 149,
+   "price_cents": "0",
+   "reviews": 201
+  },
+  "1347970": {
+   "average_minutes": 251,
+   "ccu": 5,
+   "median_minutes": 113,
+   "name": "Patch Quest",
+   "owners": "200,000 .. 500,000",
+   "positive": 1947,
+   "price_cents": "1499",
+   "reviews": 2061
+  },
+  "1348300": {
+   "average_minutes": 4211,
+   "ccu": 10,
+   "median_minutes": 4211,
+   "name": "大千世界",
+   "owners": "200,000 .. 500,000",
+   "positive": 1978,
+   "price_cents": "399",
+   "reviews": 2293
+  },
+  "1348690": {
+   "average_minutes": 33,
+   "ccu": 0,
+   "median_minutes": 33,
+   "name": "Oaken",
+   "owners": "0 .. 20,000",
+   "positive": 190,
+   "price_cents": "399",
+   "reviews": 241
+  },
+  "1349540": {
+   "average_minutes": 22377,
+   "ccu": 50,
+   "median_minutes": 22377,
+   "name": "DPS IDLE",
+   "owners": "100,000 .. 200,000",
+   "positive": 506,
+   "price_cents": "0",
+   "reviews": 810
+  },
+  "1350850": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Dreamland Solitaire: Dark Prophecy",
+   "owners": "0 .. 20,000",
+   "positive": 27,
+   "price_cents": "209",
+   "reviews": 35
+  },
+  "1351500": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "SimPocalypse",
+   "owners": "0 .. 20,000",
+   "positive": 67,
+   "price_cents": "999",
+   "reviews": 104
+  },
+  "1352560": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Cartridge Monsters",
+   "owners": "0 .. 20,000",
+   "positive": 22,
+   "price_cents": "0",
+   "reviews": 25
+  },
+  "1352890": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Seekers Alliance: Hero's Journey",
+   "owners": "0 .. 20,000",
+   "positive": 13,
+   "price_cents": "1699",
+   "reviews": 19
+  },
+  "1353300": {
+   "average_minutes": 5734,
+   "ccu": 1028,
+   "median_minutes": 631,
+   "name": "Idle Slayer",
+   "owners": "500,000 .. 1,000,000",
+   "positive": 9469,
+   "price_cents": "0",
+   "reviews": 11216
+  },
+  "1354540": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Arcaxer",
+   "owners": "50,000 .. 100,000",
+   "positive": 20,
+   "price_cents": "2499",
+   "reviews": 23
+  },
+  "1355440": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "开局一把剑",
+   "owners": "0 .. 20,000",
+   "positive": 29,
+   "price_cents": "199",
+   "reviews": 42
+  },
+  "1356040": {
+   "average_minutes": 169,
+   "ccu": 5,
+   "median_minutes": 168,
+   "name": "Ampersat",
+   "owners": "20,000 .. 50,000",
+   "positive": 106,
+   "price_cents": "89",
+   "reviews": 124
+  },
+  "1356810": {
+   "average_minutes": 1265,
+   "ccu": 39,
+   "median_minutes": 201,
+   "name": "Hexarchy",
+   "owners": "50,000 .. 100,000",
+   "positive": 1052,
+   "price_cents": "199",
+   "reviews": 1264
+  },
+  "1369320": {
+   "average_minutes": 970,
+   "ccu": 141,
+   "median_minutes": 469,
+   "name": "Virtual Cottage",
+   "owners": "200,000 .. 500,000",
+   "positive": 10889,
+   "price_cents": "0",
+   "reviews": 11150
+  },
+  "1397920": {
+   "average_minutes": 5643,
+   "ccu": 546,
+   "median_minutes": 499,
+   "name": "Mr.Mine",
+   "owners": "500,000 .. 1,000,000",
+   "positive": 17219,
+   "price_cents": "0",
+   "reviews": 18794
+  },
+  "1454400": {
+   "average_minutes": 24613,
+   "ccu": 7986,
+   "median_minutes": 8358,
+   "name": "Cookie Clicker",
+   "owners": "2,000,000 .. 5,000,000",
+   "positive": 86462,
+   "price_cents": "499",
+   "reviews": 89676
+  },
+  "1468260": {
+   "average_minutes": 4527,
+   "ccu": 728,
+   "median_minutes": 994,
+   "name": "Leaf Blower Revolution - Idle Game",
+   "owners": "1,000,000 .. 2,000,000",
+   "positive": 25056,
+   "price_cents": "0",
+   "reviews": 26622
+  },
+  "1476970": {
+   "average_minutes": 41294,
+   "ccu": 8909,
+   "median_minutes": 270,
+   "name": "IdleOn - The Incremental MMO",
+   "owners": "2,000,000 .. 5,000,000",
+   "positive": 23532,
+   "price_cents": "0",
+   "reviews": 30550
+  },
+  "1533420": {
+   "average_minutes": 514,
+   "ccu": 221,
+   "median_minutes": 362,
+   "name": "Neon White",
+   "owners": "500,000 .. 1,000,000",
+   "positive": 17190,
+   "price_cents": "2499",
+   "reviews": 17541
+  },
+  "1557740": {
+   "average_minutes": 612,
+   "ccu": 612,
+   "median_minutes": 220,
+   "name": "ROUNDS",
+   "owners": "2,000,000 .. 5,000,000",
+   "positive": 34750,
+   "price_cents": "599",
+   "reviews": 36405
+  },
+  "1621690": {
+   "average_minutes": 2036,
+   "ccu": 6121,
+   "median_minutes": 866,
+   "name": "Core Keeper",
+   "owners": "1,000,000 .. 2,000,000",
+   "positive": 48370,
+   "price_cents": "1999",
+   "reviews": 52055
+  },
+  "1637320": {
+   "average_minutes": 503,
+   "ccu": 498,
+   "median_minutes": 247,
+   "name": "Dome Keeper",
+   "owners": "2,000,000 .. 5,000,000",
+   "positive": 18141,
+   "price_cents": "1799",
+   "reviews": 19610
+  },
+  "1672970": {
+   "average_minutes": 1111,
+   "ccu": 479,
+   "median_minutes": 776,
+   "name": "Minecraft Dungeons",
+   "owners": "1,000,000 .. 2,000,000",
+   "positive": 17144,
+   "price_cents": "1999",
+   "reviews": 19026
+  },
+  "1731410": {
+   "average_minutes": 0,
+   "ccu": 99,
+   "median_minutes": 0,
+   "name": "Monastery",
+   "owners": "0 .. 20,000",
+   "positive": 81,
+   "price_cents": "1599",
+   "reviews": 88
+  },
+  "1799840": {
+   "average_minutes": 1321,
+   "ccu": 8576,
+   "median_minutes": 1044,
+   "name": "Queen's Domain",
+   "owners": "200,000 .. 500,000",
+   "positive": 16328,
+   "price_cents": "1599",
+   "reviews": 16923
+  },
+  "1940340": {
+   "average_minutes": 2012,
+   "ccu": 992,
+   "median_minutes": 1504,
+   "name": "Darkest Dungeon II",
+   "owners": "2,000,000 .. 5,000,000",
+   "positive": 18600,
+   "price_cents": "3999",
+   "reviews": 24872
+  },
+  "1943950": {
+   "average_minutes": 953,
+   "ccu": 9079,
+   "median_minutes": 358,
+   "name": "Escape the Backrooms",
+   "owners": "2,000,000 .. 5,000,000",
+   "positive": 128595,
+   "price_cents": "699",
+   "reviews": 142993
+  },
+  "1966720": {
+   "average_minutes": 1710,
+   "ccu": 4330,
+   "median_minutes": 713,
+   "name": "Lethal Company",
+   "owners": "10,000,000 .. 20,000,000",
+   "positive": 400154,
+   "price_cents": "999",
+   "reviews": 412599
+  },
+  "1970220": {
+   "average_minutes": 0,
+   "ccu": 170,
+   "median_minutes": 0,
+   "name": "Walk Hero",
+   "owners": "0 .. 20,000",
+   "positive": 116,
+   "price_cents": "849",
+   "reviews": 130
+  },
+  "1999360": {
+   "average_minutes": 2451,
+   "ccu": 106,
+   "median_minutes": 279,
+   "name": "Placid Plastic Duck Simulator",
+   "owners": "200,000 .. 500,000",
+   "positive": 17656,
+   "price_cents": "199",
+   "reviews": 18093
+  },
+  "200710": {
+   "average_minutes": 1264,
+   "ccu": 312,
+   "median_minutes": 587,
+   "name": "Torchlight II",
+   "owners": "2,000,000 .. 5,000,000",
+   "positive": 30962,
+   "price_cents": "1999",
+   "reviews": 33548
+  },
+  "2103140": {
+   "average_minutes": 2375,
+   "ccu": 483,
+   "median_minutes": 1440,
+   "name": "Magicraft",
+   "owners": "1,000,000 .. 2,000,000",
+   "positive": 14224,
+   "price_cents": "1119",
+   "reviews": 15360
+  },
+  "2113850": {
+   "average_minutes": 4193,
+   "ccu": 1427,
+   "median_minutes": 554,
+   "name": "Spirit City: Lofi Sessions",
+   "owners": "200,000 .. 500,000",
+   "positive": 15398,
+   "price_cents": "1199",
+   "reviews": 15781
+  },
+  "2124120": {
+   "average_minutes": 667,
+   "ccu": 1544,
+   "median_minutes": 343,
+   "name": "SULFUR",
+   "owners": "200,000 .. 500,000",
+   "positive": 11925,
+   "price_cents": "2399",
+   "reviews": 13473
+  },
+  "2181930": {
+   "average_minutes": 308,
+   "ccu": 7,
+   "median_minutes": 24,
+   "name": "DR LIVESEY ROM AND DEATH EDITION",
+   "owners": "500,000 .. 1,000,000",
+   "positive": 11845,
+   "price_cents": "299",
+   "reviews": 12541
+  },
+  "2186680": {
+   "average_minutes": 7042,
+   "ccu": 13723,
+   "median_minutes": 1781,
+   "name": "Warhammer 40,000: Rogue Trader",
+   "owners": "2,000,000 .. 5,000,000",
+   "positive": 31360,
+   "price_cents": "1249",
+   "reviews": 35696
+  },
+  "219990": {
+   "average_minutes": 3496,
+   "ccu": 3298,
+   "median_minutes": 752,
+   "name": "Grim Dawn",
+   "owners": "10,000,000 .. 20,000,000",
+   "positive": 88449,
+   "price_cents": "2499",
+   "reviews": 94749
+  },
+  "2322420": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Stack Island - Survival card game",
+   "owners": "0 .. 20,000",
+   "positive": 6,
+   "price_cents": "999",
+   "reviews": 12
+  },
+  "2344520": {
+   "average_minutes": 7126,
+   "ccu": 19063,
+   "median_minutes": 3123,
+   "name": "Diablo IV",
+   "owners": "2,000,000 .. 5,000,000",
+   "positive": 44102,
+   "price_cents": "4999",
+   "reviews": 62905
+  },
+  "2379780": {
+   "average_minutes": 2690,
+   "ccu": 6897,
+   "median_minutes": 1146,
+   "name": "Balatro",
+   "owners": "2,000,000 .. 5,000,000",
+   "positive": 160544,
+   "price_cents": "1499",
+   "reviews": 164114
+  },
+  "238960": {
+   "average_minutes": 12794,
+   "ccu": 12206,
+   "median_minutes": 549,
+   "name": "Path of Exile",
+   "owners": "20,000,000 .. 50,000,000",
+   "positive": 224372,
+   "price_cents": "0",
+   "reviews": 251945
+  },
+  "2407270": {
+   "average_minutes": 954,
+   "ccu": 388,
+   "median_minutes": 1001,
+   "name": "AI LIMIT",
+   "owners": "200,000 .. 500,000",
+   "positive": 21500,
+   "price_cents": "3499",
+   "reviews": 23377
+  },
+  "2423290": {
+   "average_minutes": 126,
+   "ccu": 2,
+   "median_minutes": 126,
+   "name": "Handmancers",
+   "owners": "0 .. 20,000",
+   "positive": 108,
+   "price_cents": "1999",
+   "reviews": 121
+  },
+  "2437330": {
+   "average_minutes": 0,
+   "ccu": 4,
+   "median_minutes": 0,
+   "name": "Novus Orbis",
+   "owners": "0 .. 20,000",
+   "positive": 73,
+   "price_cents": "1999",
+   "reviews": 79
+  },
+  "247080": {
+   "average_minutes": 371,
+   "ccu": 170,
+   "median_minutes": 156,
+   "name": "Crypt of the NecroDancer",
+   "owners": "1,000,000 .. 2,000,000",
+   "positive": 22611,
+   "price_cents": "149",
+   "reviews": 23719
+  },
+  "2483700": {
+   "average_minutes": 0,
+   "ccu": 89,
+   "median_minutes": 0,
+   "name": "HARMA",
+   "owners": "0 .. 20,000",
+   "positive": 324,
+   "price_cents": "1299",
+   "reviews": 333
+  },
+  "250900": {
+   "average_minutes": 11190,
+   "ccu": 36513,
+   "median_minutes": 3264,
+   "name": "The Binding of Isaac: Rebirth",
+   "owners": "10,000,000 .. 20,000,000",
+   "positive": 417586,
+   "price_cents": "1499",
+   "reviews": 432628
+  },
+  "2532550": {
+   "average_minutes": 64,
+   "ccu": 14,
+   "median_minutes": 33,
+   "name": "LIZARDS MUST DIE",
+   "owners": "500,000 .. 1,000,000",
+   "positive": 22431,
+   "price_cents": "399",
+   "reviews": 23304
+  },
+  "262060": {
+   "average_minutes": 2627,
+   "ccu": 4089,
+   "median_minutes": 853,
+   "name": "Darkest Dungeon",
+   "owners": "5,000,000 .. 10,000,000",
+   "positive": 131034,
+   "price_cents": "2499",
+   "reviews": 143121
+  },
+  "2666510": {
+   "average_minutes": 2118,
+   "ccu": 223,
+   "median_minutes": 894,
+   "name": "Rusty's Retirement",
+   "owners": "500,000 .. 1,000,000",
+   "positive": 13560,
+   "price_cents": "699",
+   "reviews": 14013
+  },
+  "2672700": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Lands of Fury",
+   "owners": "20,000 .. 50,000",
+   "positive": 14,
+   "price_cents": "1199",
+   "reviews": 14
+  },
+  "2784470": {
+   "average_minutes": 764,
+   "ccu": 1427,
+   "median_minutes": 485,
+   "name": "9 Kings",
+   "owners": "500,000 .. 1,000,000",
+   "positive": 23287,
+   "price_cents": "1999",
+   "reviews": 25117
+  },
+  "2810320": {
+   "average_minutes": 0,
+   "ccu": 1,
+   "median_minutes": 0,
+   "name": "世界傳記",
+   "owners": "0 .. 20,000",
+   "positive": 15,
+   "price_cents": "999",
+   "reviews": 15
+  },
+  "2818110": {
+   "average_minutes": 0,
+   "ccu": 6,
+   "median_minutes": 0,
+   "name": "Meowxia: Idle Wuxia",
+   "owners": "0 .. 20,000",
+   "positive": 7,
+   "price_cents": "250",
+   "reviews": 8
+  },
+  "282800": {
+   "average_minutes": 1527,
+   "ccu": 100,
+   "median_minutes": 110,
+   "name": "100% Orange Juice",
+   "owners": "1,000,000 .. 2,000,000",
+   "positive": 13881,
+   "price_cents": "699",
+   "reviews": 14888
+  },
+  "286160": {
+   "average_minutes": 3395,
+   "ccu": 6492,
+   "median_minutes": 660,
+   "name": "Tabletop Simulator",
+   "owners": "2,000,000 .. 5,000,000",
+   "positive": 45495,
+   "price_cents": "1999",
+   "reviews": 47531
+  },
+  "2881650": {
+   "average_minutes": 634,
+   "ccu": 850,
+   "median_minutes": 186,
+   "name": "Content Warning",
+   "owners": "2,000,000 .. 5,000,000",
+   "positive": 68569,
+   "price_cents": "799",
+   "reviews": 73793
+  },
+  "2894950": {
+   "average_minutes": 0,
+   "ccu": 3,
+   "median_minutes": 0,
+   "name": "The Legend of Celia",
+   "owners": "50,000 .. 100,000",
+   "positive": 3,
+   "price_cents": "1499",
+   "reviews": 6
+  },
+  "3008180": {
+   "average_minutes": 0,
+   "ccu": 3,
+   "median_minutes": 0,
+   "name": "Dice Showdown",
+   "owners": "0 .. 20,000",
+   "positive": 35,
+   "price_cents": "799",
+   "reviews": 36
+  },
+  "304050": {
+   "average_minutes": 3092,
+   "ccu": 376,
+   "median_minutes": 244,
+   "name": "Trove",
+   "owners": "10,000,000 .. 20,000,000",
+   "positive": 74039,
+   "price_cents": "0",
+   "reviews": 92837
+  },
+  "3049140": {
+   "average_minutes": 0,
+   "ccu": 3,
+   "median_minutes": 0,
+   "name": "Choice of Life: Modern Ages",
+   "owners": "0 .. 20,000",
+   "positive": 38,
+   "price_cents": "799",
+   "reviews": 41
+  },
+  "3070070": {
+   "average_minutes": 1482,
+   "ccu": 1911,
+   "median_minutes": 742,
+   "name": "TCG Card Shop Simulator",
+   "owners": "2,000,000 .. 5,000,000",
+   "positive": 49048,
+   "price_cents": "1999",
+   "reviews": 50884
+  },
+  "3078120": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Reality Drift",
+   "owners": "0 .. 20,000",
+   "positive": 16,
+   "price_cents": "1499",
+   "reviews": 18
+  },
+  "3107330": {
+   "average_minutes": 262,
+   "ccu": 17,
+   "median_minutes": 275,
+   "name": "Nodebuster",
+   "owners": "200,000 .. 500,000",
+   "positive": 13642,
+   "price_cents": "299",
+   "reviews": 14016
+  },
+  "311690": {
+   "average_minutes": 1724,
+   "ccu": 720,
+   "median_minutes": 384,
+   "name": "Enter the Gungeon",
+   "owners": "2,000,000 .. 5,000,000",
+   "positive": 75993,
+   "price_cents": "1499",
+   "reviews": 79876
+  },
+  "3117820": {
+   "average_minutes": 2386,
+   "ccu": 1407,
+   "median_minutes": 1313,
+   "name": "Sultan's Game",
+   "owners": "1,000,000 .. 2,000,000",
+   "positive": 23996,
+   "price_cents": "2499",
+   "reviews": 25589
+  },
+  "313340": {
+   "average_minutes": 772,
+   "ccu": 61,
+   "median_minutes": 230,
+   "name": "Mountain",
+   "owners": "1,000,000 .. 2,000,000",
+   "positive": 11494,
+   "price_cents": "99",
+   "reviews": 12935
+  },
+  "3146520": {
+   "average_minutes": 1138,
+   "ccu": 241,
+   "median_minutes": 820,
+   "name": "WEBFISHING",
+   "owners": "1,000,000 .. 2,000,000",
+   "positive": 55886,
+   "price_cents": "499",
+   "reviews": 57473
+  },
+  "3166920": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Tears Apart",
+   "owners": "0 .. 20,000",
+   "positive": 11,
+   "price_cents": "1199",
+   "reviews": 11
+  },
+  "3174460": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "墨渊牌",
+   "owners": "0 .. 20,000",
+   "positive": 0,
+   "price_cents": "499",
+   "reviews": 0
+  },
+  "3218350": {
+   "average_minutes": 4534,
+   "ccu": 26192,
+   "median_minutes": 2527,
+   "name": "Melvor Idle 2: A RuneScape Adventure",
+   "owners": "200,000 .. 500,000",
+   "positive": 2884,
+   "price_cents": "1499",
+   "reviews": 3033
+  },
+  "3239710": {
+   "average_minutes": 0,
+   "ccu": 2,
+   "median_minutes": 0,
+   "name": "The Red Cathedral",
+   "owners": "0 .. 20,000",
+   "positive": 13,
+   "price_cents": "999",
+   "reviews": 13
+  },
+  "3249730": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Crossroads: Ancient Sagas online",
+   "owners": "0 .. 20,000",
+   "positive": 11,
+   "price_cents": "0",
+   "reviews": 13
+  },
+  "3301490": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "RealmWalker",
+   "owners": "0 .. 20,000",
+   "positive": 10,
+   "price_cents": "1499",
+   "reviews": 11
+  },
+  "3319680": {
+   "average_minutes": 0,
+   "ccu": 2,
+   "median_minutes": 0,
+   "name": "Delve Survivors",
+   "owners": "20,000 .. 50,000",
+   "positive": 25,
+   "price_cents": "1299",
+   "reviews": 26
+  },
+  "3333850": {
+   "average_minutes": 0,
+   "ccu": 318,
+   "median_minutes": 0,
+   "name": "Arkheron",
+   "owners": "20,000 .. 50,000",
+   "positive": 494,
+   "price_cents": "0",
+   "reviews": 591
+  },
+  "3379780": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Dash Dash Dead",
+   "owners": "100,000 .. 200,000",
+   "positive": 10,
+   "price_cents": "999",
+   "reviews": 10
+  },
+  "3441590": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "HinterGald",
+   "owners": "0 .. 20,000",
+   "positive": 1,
+   "price_cents": "0",
+   "reviews": 1
+  },
+  "3476280": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Brickrium",
+   "owners": "0 .. 20,000",
+   "positive": 10,
+   "price_cents": "500",
+   "reviews": 10
+  },
+  "3536530": {
+   "average_minutes": 0,
+   "ccu": 2,
+   "median_minutes": 0,
+   "name": "Örnöga: Idle & Loot",
+   "owners": "0 .. 20,000",
+   "positive": 21,
+   "price_cents": "999",
+   "reviews": 25
+  },
+  "3662680": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Warlocks Nexus",
+   "owners": "0 .. 20,000",
+   "positive": 5,
+   "price_cents": "0",
+   "reviews": 6
+  },
+  "3692030": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Star-Coat",
+   "owners": "0 .. 20,000",
+   "positive": 1,
+   "price_cents": "999",
+   "reviews": 2
+  },
+  "3725480": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Square Colosseum: Cell B201",
+   "owners": "0 .. 20,000",
+   "positive": 4,
+   "price_cents": "799",
+   "reviews": 4
+  },
+  "3738090": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Deiity (Under Ice)",
+   "owners": "0 .. 20,000",
+   "positive": 7,
+   "price_cents": "1499",
+   "reviews": 8
+  },
+  "3739580": {
+   "average_minutes": 65,
+   "ccu": 1268,
+   "median_minutes": 65,
+   "name": "KORRIDOR",
+   "owners": "50,000 .. 100,000",
+   "positive": 830,
+   "price_cents": "799",
+   "reviews": 1006
+  },
+  "3802500": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Splatchinko",
+   "owners": "0 .. 20,000",
+   "positive": 19,
+   "price_cents": "1189",
+   "reviews": 19
+  },
+  "3810590": {
+   "average_minutes": 0,
+   "ccu": 8,
+   "median_minutes": 0,
+   "name": "Celestial Decks",
+   "owners": "0 .. 20,000",
+   "positive": 59,
+   "price_cents": "0",
+   "reviews": 62
+  },
+  "3832200": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Save the Forest",
+   "owners": "0 .. 20,000",
+   "positive": 9,
+   "price_cents": "1299",
+   "reviews": 9
+  },
+  "3835550": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Buzzopolis: Hive Incremental",
+   "owners": "0 .. 20,000",
+   "positive": 1,
+   "price_cents": "299",
+   "reviews": 4
+  },
+  "3839890": {
+   "average_minutes": 0,
+   "ccu": 1,
+   "median_minutes": 0,
+   "name": "ELEMENTAIL",
+   "owners": "0 .. 20,000",
+   "positive": 30,
+   "price_cents": "999",
+   "reviews": 32
+  },
+  "3855570": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Dice Roller Incremental",
+   "owners": "0 .. 20,000",
+   "positive": 2,
+   "price_cents": "499",
+   "reviews": 3
+  },
+  "3856990": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Spin Tactics",
+   "owners": "0 .. 20,000",
+   "positive": 5,
+   "price_cents": "1499",
+   "reviews": 5
+  },
+  "3920400": {
+   "average_minutes": 0,
+   "ccu": 2,
+   "median_minutes": 0,
+   "name": "Land Of The Valiants",
+   "owners": "0 .. 20,000",
+   "positive": 15,
+   "price_cents": "0",
+   "reviews": 24
+  },
+  "3938920": {
+   "average_minutes": 0,
+   "ccu": 8,
+   "median_minutes": 0,
+   "name": "Birza",
+   "owners": "0 .. 20,000",
+   "positive": 18,
+   "price_cents": "699",
+   "reviews": 19
+  },
+  "3944520": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "NodalBastion",
+   "owners": "0 .. 20,000",
+   "positive": 3,
+   "price_cents": "599",
+   "reviews": 9
+  },
+  "3946460": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Shroomy Garden",
+   "owners": "0 .. 20,000",
+   "positive": 1,
+   "price_cents": "499",
+   "reviews": 2
+  },
+  "3988230": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Academic Improve Simulator",
+   "owners": "0 .. 20,000",
+   "positive": 1,
+   "price_cents": "99",
+   "reviews": 1
+  },
+  "4021100": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Left Blank",
+   "owners": "0 .. 20,000",
+   "positive": 1,
+   "price_cents": "599",
+   "reviews": 1
+  },
+  "4083130": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Against the Horde",
+   "owners": "0 .. 20,000",
+   "positive": 8,
+   "price_cents": "1999",
+   "reviews": 8
+  },
+  "4102770": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Slay the Q",
+   "owners": "0 .. 20,000",
+   "positive": 3,
+   "price_cents": "999",
+   "reviews": 3
+  },
+  "4137380": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Decromancy",
+   "owners": "0 .. 20,000",
+   "positive": 8,
+   "price_cents": "795",
+   "reviews": 8
+  },
+  "4170680": {
+   "average_minutes": 0,
+   "ccu": 1,
+   "median_minutes": 0,
+   "name": "Survidle Knight",
+   "owners": "0 .. 20,000",
+   "positive": 2,
+   "price_cents": "299",
+   "reviews": 2
+  },
+  "4188070": {
+   "average_minutes": 0,
+   "ccu": 4,
+   "median_minutes": 0,
+   "name": "hop to bunny restaurant!",
+   "owners": "0 .. 20,000",
+   "positive": 46,
+   "price_cents": "799",
+   "reviews": 46
+  },
+  "4193010": {
+   "average_minutes": 0,
+   "ccu": 2,
+   "median_minutes": 0,
+   "name": "Hypernet Explorer",
+   "owners": "0 .. 20,000",
+   "positive": 53,
+   "price_cents": "1300",
+   "reviews": 71
+  },
+  "4201720": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "RatSpiderFrog",
+   "owners": "0 .. 20,000",
+   "positive": 9,
+   "price_cents": "199",
+   "reviews": 10
+  },
+  "424370": {
+   "average_minutes": 1769,
+   "ccu": 34,
+   "median_minutes": 1127,
+   "name": "Wolcen: Lords of Mayhem",
+   "owners": "2,000,000 .. 5,000,000",
+   "positive": 34546,
+   "price_cents": "1999",
+   "reviews": 61898
+  },
+  "4250370": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Sol Protocol",
+   "owners": "0 .. 20,000",
+   "positive": 11,
+   "price_cents": "1199",
+   "reviews": 15
+  },
+  "4268590": {
+   "average_minutes": 0,
+   "ccu": 14,
+   "median_minutes": 0,
+   "name": "Func Key",
+   "owners": "0 .. 20,000",
+   "positive": 146,
+   "price_cents": "999",
+   "reviews": 150
+  },
+  "4280390": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "HeroInc",
+   "owners": "0 .. 20,000",
+   "positive": 12,
+   "price_cents": "899",
+   "reviews": 14
+  },
+  "4281800": {
+   "average_minutes": 0,
+   "ccu": 7,
+   "median_minutes": 0,
+   "name": "Windowed Realms",
+   "owners": "0 .. 20,000",
+   "positive": 16,
+   "price_cents": "799",
+   "reviews": 17
+  },
+  "4289450": {
+   "average_minutes": 0,
+   "ccu": 2,
+   "median_minutes": 0,
+   "name": "PegLotto!",
+   "owners": "0 .. 20,000",
+   "positive": 18,
+   "price_cents": "899",
+   "reviews": 20
+  },
+  "4321920": {
+   "average_minutes": 0,
+   "ccu": 14,
+   "median_minutes": 0,
+   "name": "Topdeck Automat",
+   "owners": "0 .. 20,000",
+   "positive": 63,
+   "price_cents": "1199",
+   "reviews": 68
+  },
+  "4330500": {
+   "average_minutes": 0,
+   "ccu": 1,
+   "median_minutes": 0,
+   "name": "Zone Idle",
+   "owners": "0 .. 20,000",
+   "positive": 8,
+   "price_cents": "999",
+   "reviews": 8
+  },
+  "4335520": {
+   "average_minutes": 0,
+   "ccu": 1,
+   "median_minutes": 0,
+   "name": "Monty's Idle Mine",
+   "owners": "0 .. 20,000",
+   "positive": 2,
+   "price_cents": "599",
+   "reviews": 2
+  },
+  "434650": {
+   "average_minutes": 1199,
+   "ccu": 45,
+   "median_minutes": 632,
+   "name": "Lost Castle / 失落城堡",
+   "owners": "2,000,000 .. 5,000,000",
+   "positive": 16073,
+   "price_cents": "999",
+   "reviews": 18487
+  },
+  "4349140": {
+   "average_minutes": 158,
+   "ccu": 6,
+   "median_minutes": 158,
+   "name": "Traveloot",
+   "owners": "0 .. 20,000",
+   "positive": 168,
+   "price_cents": "399",
+   "reviews": 176
+  },
+  "4364650": {
+   "average_minutes": 0,
+   "ccu": 2,
+   "median_minutes": 0,
+   "name": "Space Numbers Go Up",
+   "owners": "0 .. 20,000",
+   "positive": 30,
+   "price_cents": "499",
+   "reviews": 41
+  },
+  "4390080": {
+   "average_minutes": 0,
+   "ccu": 23,
+   "median_minutes": 0,
+   "name": "Bottled by Bears",
+   "owners": "0 .. 20,000",
+   "positive": 302,
+   "price_cents": "999",
+   "reviews": 306
+  },
+  "4390480": {
+   "average_minutes": 0,
+   "ccu": 1,
+   "median_minutes": 0,
+   "name": "Highland Haven",
+   "owners": "0 .. 20,000",
+   "positive": 9,
+   "price_cents": "499",
+   "reviews": 9
+  },
+  "4397220": {
+   "average_minutes": 0,
+   "ccu": 11,
+   "median_minutes": 0,
+   "name": "My Little Ranch",
+   "owners": "0 .. 20,000",
+   "positive": 52,
+   "price_cents": "699",
+   "reviews": 52
+  },
+  "4402530": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Chrono Cards",
+   "owners": "0 .. 20,000",
+   "positive": 2,
+   "price_cents": "1199",
+   "reviews": 2
+  },
+  "445980": {
+   "average_minutes": 864,
+   "ccu": 77,
+   "median_minutes": 221,
+   "name": "Wizard of Legend",
+   "owners": "2,000,000 .. 5,000,000",
+   "positive": 15840,
+   "price_cents": "1599",
+   "reviews": 17379
+  },
+  "4487360": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Spinova",
+   "owners": "0 .. 20,000",
+   "positive": 1,
+   "price_cents": "390",
+   "reviews": 1
+  },
+  "4557840": {
+   "average_minutes": 0,
+   "ccu": 1,
+   "median_minutes": 0,
+   "name": "Lots of Axos",
+   "owners": "0 .. 20,000",
+   "positive": 6,
+   "price_cents": "499",
+   "reviews": 6
+  },
+  "4558350": {
+   "average_minutes": 0,
+   "ccu": 2,
+   "median_minutes": 0,
+   "name": "Roll with Splonk",
+   "owners": "0 .. 20,000",
+   "positive": 11,
+   "price_cents": "499",
+   "reviews": 11
+  },
+  "4572260": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Shadow Mist Idle",
+   "owners": "0 .. 20,000",
+   "positive": 2,
+   "price_cents": "499",
+   "reviews": 3
+  },
+  "4574120": {
+   "average_minutes": 0,
+   "ccu": 2,
+   "median_minutes": 0,
+   "name": "Civilization Idle",
+   "owners": "0 .. 20,000",
+   "positive": 2,
+   "price_cents": "499",
+   "reviews": 2
+  },
+  "4574820": {
+   "average_minutes": 4530,
+   "ccu": 1680,
+   "median_minutes": 4530,
+   "name": "Rejected Draft",
+   "owners": "20,000 .. 50,000",
+   "positive": 261,
+   "price_cents": "1299",
+   "reviews": 343
+  },
+  "4590150": {
+   "average_minutes": 0,
+   "ccu": 5,
+   "median_minutes": 0,
+   "name": "Deskpot",
+   "owners": "0 .. 20,000",
+   "positive": 5,
+   "price_cents": "299",
+   "reviews": 5
+  },
+  "459820": {
+   "average_minutes": 10228,
+   "ccu": 2324,
+   "median_minutes": 791,
+   "name": "Crush Crush",
+   "owners": "1,000,000 .. 2,000,000",
+   "positive": 25538,
+   "price_cents": "0",
+   "reviews": 28756
+  },
+  "4601260": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "The House Always Wins",
+   "owners": "0 .. 20,000",
+   "positive": 0,
+   "price_cents": "1999",
+   "reviews": 0
+  },
+  "4604010": {
+   "average_minutes": 0,
+   "ccu": 1,
+   "median_minutes": 0,
+   "name": "BEAST",
+   "owners": "20,000 .. 50,000",
+   "positive": 70,
+   "price_cents": "0",
+   "reviews": 128
+  },
+  "4613340": {
+   "average_minutes": 0,
+   "ccu": 21,
+   "median_minutes": 0,
+   "name": "Bannerlings",
+   "owners": "0 .. 20,000",
+   "positive": 51,
+   "price_cents": "999",
+   "reviews": 60
+  },
+  "4622190": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Hack 42: Typing Incremental",
+   "owners": "0 .. 20,000",
+   "positive": 7,
+   "price_cents": "499",
+   "reviews": 8
+  },
+  "4639740": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Gnat Pack",
+   "owners": "0 .. 20,000",
+   "positive": 7,
+   "price_cents": "399",
+   "reviews": 7
+  },
+  "4640230": {
+   "average_minutes": 0,
+   "ccu": 2,
+   "median_minutes": 0,
+   "name": "Counter Targets Clicker",
+   "owners": "0 .. 20,000",
+   "positive": 29,
+   "price_cents": "599",
+   "reviews": 44
+  },
+  "4641190": {
+   "average_minutes": 0,
+   "ccu": 1,
+   "median_minutes": 0,
+   "name": "Idle Golf",
+   "owners": "0 .. 20,000",
+   "positive": 10,
+   "price_cents": "499",
+   "reviews": 11
+  },
+  "4644730": {
+   "average_minutes": 0,
+   "ccu": 10,
+   "median_minutes": 0,
+   "name": "Singularity Echoes",
+   "owners": "0 .. 20,000",
+   "positive": 5,
+   "price_cents": "999",
+   "reviews": 6
+  },
+  "4660470": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Near Mint",
+   "owners": "0 .. 20,000",
+   "positive": 34,
+   "price_cents": "1499",
+   "reviews": 35
+  },
+  "4661070": {
+   "average_minutes": 49,
+   "ccu": 222,
+   "median_minutes": 49,
+   "name": "HANDS OVER",
+   "owners": "20,000 .. 50,000",
+   "positive": 579,
+   "price_cents": "299",
+   "reviews": 643
+  },
+  "4665590": {
+   "average_minutes": 300,
+   "ccu": 45,
+   "median_minutes": 300,
+   "name": "Apotheosis Engine",
+   "owners": "0 .. 20,000",
+   "positive": 579,
+   "price_cents": "899",
+   "reviews": 611
+  },
+  "470220": {
+   "average_minutes": 361,
+   "ccu": 190,
+   "median_minutes": 240,
+   "name": "UNO",
+   "owners": "2,000,000 .. 5,000,000",
+   "positive": 29527,
+   "price_cents": "999",
+   "reviews": 42257
+  },
+  "4739500": {
+   "average_minutes": 184,
+   "ccu": 165,
+   "median_minutes": 184,
+   "name": "JOHN GLEEP",
+   "owners": "20,000 .. 50,000",
+   "positive": 1176,
+   "price_cents": "1199",
+   "reviews": 1193
+  },
+  "475150": {
+   "average_minutes": 1195,
+   "ccu": 714,
+   "median_minutes": 215,
+   "name": "Titan Quest Anniversary Edition",
+   "owners": "2,000,000 .. 5,000,000",
+   "positive": 23703,
+   "price_cents": "499",
+   "reviews": 26045
+  },
+  "4763980": {
+   "average_minutes": 0,
+   "ccu": 3,
+   "median_minutes": 0,
+   "name": "Your Sweet Little Kitty",
+   "owners": "0 .. 20,000",
+   "positive": 6,
+   "price_cents": "0",
+   "reviews": 6
+  },
+  "4767130": {
+   "average_minutes": 0,
+   "ccu": 19,
+   "median_minutes": 0,
+   "name": "King in the Mountain",
+   "owners": "0 .. 20,000",
+   "positive": 80,
+   "price_cents": "699",
+   "reviews": 98
+  },
+  "4780870": {
+   "average_minutes": 0,
+   "ccu": 189,
+   "median_minutes": 0,
+   "name": "Aleef: Desktop Pet Collector",
+   "owners": "0 .. 20,000",
+   "positive": 84,
+   "price_cents": "699",
+   "reviews": 116
+  },
+  "4793910": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Speed Card Eatery",
+   "owners": "0 .. 20,000",
+   "positive": 5,
+   "price_cents": "599",
+   "reviews": 9
+  },
+  "4798730": {
+   "average_minutes": 0,
+   "ccu": 3,
+   "median_minutes": 0,
+   "name": "Grove of the Seven Stones",
+   "owners": "0 .. 20,000",
+   "positive": 8,
+   "price_cents": "2499",
+   "reviews": 10
+  },
+  "4835780": {
+   "average_minutes": 0,
+   "ccu": 5,
+   "median_minutes": 0,
+   "name": "Endless Hunter",
+   "owners": "0 .. 20,000",
+   "positive": 6,
+   "price_cents": "1999",
+   "reviews": 6
+  },
+  "4842090": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Grab Your Deck",
+   "owners": "0 .. 20,000",
+   "positive": 6,
+   "price_cents": "999",
+   "reviews": 6
+  },
+  "4880210": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Hammered Heroes",
+   "owners": "0 .. 20,000",
+   "positive": 0,
+   "price_cents": "1299",
+   "reviews": 0
+  },
+  "489520": {
+   "average_minutes": 938,
+   "ccu": 253,
+   "median_minutes": 156,
+   "name": "Minion Masters",
+   "owners": "5,000,000 .. 10,000,000",
+   "positive": 58432,
+   "price_cents": "0",
+   "reviews": 65371
+  },
+  "4899750": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Pocket Aquarium 方寸水族",
+   "owners": "0 .. 20,000",
+   "positive": 0,
+   "price_cents": "199",
+   "reviews": 0
+  },
+  "4915740": {
+   "average_minutes": 0,
+   "ccu": 3,
+   "median_minutes": 0,
+   "name": "Chichi's Desktop Journey",
+   "owners": "0 .. 20,000",
+   "positive": 10,
+   "price_cents": "599",
+   "reviews": 10
+  },
+  "4927420": {
+   "average_minutes": 0,
+   "ccu": 11,
+   "median_minutes": 0,
+   "name": "Idle of the Dead",
+   "owners": "0 .. 20,000",
+   "positive": 8,
+   "price_cents": "499",
+   "reviews": 31
+  },
+  "4930190": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Drive or Die",
+   "owners": "0 .. 20,000",
+   "positive": 0,
+   "price_cents": "499",
+   "reviews": 0
+  },
+  "4932820": {
+   "average_minutes": 0,
+   "ccu": 1,
+   "median_minutes": 0,
+   "name": "Bottle Flip Inc",
+   "owners": "0 .. 20,000",
+   "positive": 47,
+   "price_cents": "499",
+   "reviews": 56
+  },
+  "493900": {
+   "average_minutes": 688,
+   "ccu": 34,
+   "median_minutes": 353,
+   "name": "Dungeons 3",
+   "owners": "1,000,000 .. 2,000,000",
+   "positive": 11898,
+   "price_cents": "2999",
+   "reviews": 12681
+  },
+  "4948250": {
+   "average_minutes": 0,
+   "ccu": 2,
+   "median_minutes": 0,
+   "name": "Purrtopia",
+   "owners": "0 .. 20,000",
+   "positive": 11,
+   "price_cents": "125",
+   "reviews": 11
+  },
+  "4955970": {
+   "average_minutes": 0,
+   "ccu": 1,
+   "median_minutes": 0,
+   "name": "Epoch Vault",
+   "owners": "0 .. 20,000",
+   "positive": 11,
+   "price_cents": "499",
+   "reviews": 11
+  },
+  "4967490": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Catalyst Core",
+   "owners": "0 .. 20,000",
+   "positive": 29,
+   "price_cents": "799",
+   "reviews": 30
+  },
+  "4970630": {
+   "average_minutes": 0,
+   "ccu": 31,
+   "median_minutes": 0,
+   "name": "Beellionaire Incremental: Bee Simulator",
+   "owners": "0 .. 20,000",
+   "positive": 47,
+   "price_cents": "799",
+   "reviews": 68
+  },
+  "4973650": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "SoulForge Legends",
+   "owners": "0 .. 20,000",
+   "positive": 1,
+   "price_cents": "0",
+   "reviews": 1
+  },
+  "4975050": {
+   "average_minutes": 0,
+   "ccu": 1,
+   "median_minutes": 0,
+   "name": "Campus Clash",
+   "owners": "0 .. 20,000",
+   "positive": 4,
+   "price_cents": "0",
+   "reviews": 5
+  },
+  "5011370": {
+   "average_minutes": 0,
+   "ccu": 276,
+   "median_minutes": 0,
+   "name": "Lowbar Legends",
+   "owners": "20,000 .. 50,000",
+   "positive": 51,
+   "price_cents": "0",
+   "reviews": 66
+  },
+  "5017820": {
+   "average_minutes": 0,
+   "ccu": 60,
+   "median_minutes": 0,
+   "name": "Sir Loot-a-Lot",
+   "owners": "0 .. 20,000",
+   "positive": 18,
+   "price_cents": "799",
+   "reviews": 34
+  },
+  "5028850": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Arena of the Forge",
+   "owners": "0 .. 20,000",
+   "positive": 1,
+   "price_cents": "499",
+   "reviews": 1
+  },
+  "5040220": {
+   "average_minutes": 0,
+   "ccu": 249,
+   "median_minutes": 0,
+   "name": "HoloCozy",
+   "owners": "0 .. 20,000",
+   "positive": 51,
+   "price_cents": "499",
+   "reviews": 52
+  },
+  "5074650": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Memento Resonance",
+   "owners": "0 .. 20,000",
+   "positive": 11,
+   "price_cents": "899",
+   "reviews": 12
+  },
+  "5080410": {
+   "average_minutes": 0,
+   "ccu": 2,
+   "median_minutes": 0,
+   "name": "Cinema Tycoon",
+   "owners": "0 .. 20,000",
+   "positive": 16,
+   "price_cents": "399",
+   "reviews": 18
+  },
+  "5102300": {
+   "average_minutes": 42,
+   "ccu": 6,
+   "median_minutes": 42,
+   "name": "STARLINERS",
+   "owners": "0 .. 20,000",
+   "positive": 27,
+   "price_cents": "999",
+   "reviews": 30
+  },
+  "5109460": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Desktop Ball",
+   "owners": "0 .. 20,000",
+   "positive": 14,
+   "price_cents": "499",
+   "reviews": 14
+  },
+  "5115080": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Pack It Up!",
+   "owners": "0 .. 20,000",
+   "positive": 7,
+   "price_cents": "499",
+   "reviews": 7
+  },
+  "5135440": {
+   "average_minutes": 1437,
+   "ccu": 1903,
+   "median_minutes": 1033,
+   "name": "DPS: Desktop Pension Squad",
+   "owners": "500,000 .. 1,000,000",
+   "positive": 1432,
+   "price_cents": "0",
+   "reviews": 2011
+  },
+  "5135740": {
+   "average_minutes": 0,
+   "ccu": 8,
+   "median_minutes": 0,
+   "name": "Dungeoneers Idle",
+   "owners": "0 .. 20,000",
+   "positive": 10,
+   "price_cents": "999",
+   "reviews": 11
+  },
+  "5161560": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "A Bun Above",
+   "owners": "0 .. 20,000",
+   "positive": 2,
+   "price_cents": "599",
+   "reviews": 2
+  },
+  "5168130": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Hit or Die",
+   "owners": "0 .. 20,000",
+   "positive": 3,
+   "price_cents": "299",
+   "reviews": 3
+  },
+  "5385570": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Idle Pirates",
+   "owners": "0 .. 20,000",
+   "positive": 4,
+   "price_cents": "399",
+   "reviews": 4
+  },
+  "5417190": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Oops! All Mimics",
+   "owners": "0 .. 20,000",
+   "positive": 1,
+   "price_cents": "499",
+   "reviews": 1
+  },
+  "5433930": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Christmas VHS Store Tidy Up ",
+   "owners": "0 .. 20,000",
+   "positive": 7,
+   "price_cents": "349",
+   "reviews": 7
+  },
+  "5434890": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Zombies Idle Defense Tycoon",
+   "owners": "0 .. 20,000",
+   "positive": 0,
+   "price_cents": "334",
+   "reviews": 1
+  },
+  "544810": {
+   "average_minutes": 2269,
+   "ccu": 7544,
+   "median_minutes": 192,
+   "name": "KARDS - The WWII Card Game",
+   "owners": "2,000,000 .. 5,000,000",
+   "positive": 36049,
+   "price_cents": "0",
+   "reviews": 53178
+  },
+  "5482800": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Factory In Progress",
+   "owners": "0 .. 20,000",
+   "positive": 1,
+   "price_cents": "719",
+   "reviews": 1
+  },
+  "5497020": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "PACKFISH",
+   "owners": "0 .. 20,000",
+   "positive": 54,
+   "price_cents": "399",
+   "reviews": 56
+  },
+  "5497060": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Last Card",
+   "owners": "0 .. 20,000",
+   "positive": 49,
+   "price_cents": "399",
+   "reviews": 49
+  },
+  "5515070": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Heroes of the Void",
+   "owners": "0 .. 20,000",
+   "positive": 3,
+   "price_cents": "0",
+   "reviews": 4
+  },
+  "5528530": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Pay To Die",
+   "owners": "0 .. 20,000",
+   "positive": 1,
+   "price_cents": "899",
+   "reviews": 2
+  },
+  "5533350": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Ascension Trail: Idle Crusade",
+   "owners": "0 .. 20,000",
+   "positive": 2,
+   "price_cents": "399",
+   "reviews": 2
+  },
+  "5549620": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "TSUKUMO CODE",
+   "owners": "0 .. 20,000",
+   "positive": 1,
+   "price_cents": "0",
+   "reviews": 2
+  },
+  "5553910": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "ExcessiveFirepower",
+   "owners": "0 .. 20,000",
+   "positive": 6,
+   "price_cents": "719",
+   "reviews": 7
+  },
+  "5556830": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Desktop Divinity",
+   "owners": "0 .. 20,000",
+   "positive": 10,
+   "price_cents": "179",
+   "reviews": 10
+  },
+  "5557980": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Fortnight Before Christmas",
+   "owners": "0 .. 20,000",
+   "positive": 1,
+   "price_cents": "1999",
+   "reviews": 1
+  },
+  "5559390": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Reliquary",
+   "owners": "0 .. 20,000",
+   "positive": 1,
+   "price_cents": "299",
+   "reviews": 2
+  },
+  "5560720": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "新誓记",
+   "owners": "0 .. 20,000",
+   "positive": 1,
+   "price_cents": "319",
+   "reviews": 1
+  },
+  "5565650": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Depthline",
+   "owners": "0 .. 20,000",
+   "positive": 35,
+   "price_cents": "799",
+   "reviews": 45
+  },
+  "5567360": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Summonforge: Idle RPG",
+   "owners": "0 .. 20,000",
+   "positive": 21,
+   "price_cents": "0",
+   "reviews": 26
+  },
+  "5569910": {
+   "average_minutes": 191,
+   "ccu": 0,
+   "median_minutes": 191,
+   "name": "Paint the Town",
+   "owners": "0 .. 20,000",
+   "positive": 214,
+   "price_cents": "186",
+   "reviews": 233
+  },
+  "5578650": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Lumanto",
+   "owners": "0 .. 20,000",
+   "positive": 57,
+   "price_cents": "0",
+   "reviews": 74
+  },
+  "5578730": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "No, I'm Not Addicted to Opening Packs",
+   "owners": "0 .. 20,000",
+   "positive": 1,
+   "price_cents": "499",
+   "reviews": 1
+  },
+  "5582130": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Christmas TCG Tidy Up Together",
+   "owners": "0 .. 20,000",
+   "positive": 20,
+   "price_cents": "349",
+   "reviews": 21
+  },
+  "5583410": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "The Longest Sword",
+   "owners": "0 .. 20,000",
+   "positive": 20,
+   "price_cents": "499",
+   "reviews": 22
+  },
+  "5584920": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "TILELIA",
+   "owners": "0 .. 20,000",
+   "positive": 9,
+   "price_cents": "0",
+   "reviews": 10
+  },
+  "5586340": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Cozy Chess",
+   "owners": "0 .. 20,000",
+   "positive": 13,
+   "price_cents": "159",
+   "reviews": 13
+  },
+  "5588250": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "I Have a Chest",
+   "owners": "20,000 .. 50,000",
+   "positive": 11,
+   "price_cents": "59",
+   "reviews": 11
+  },
+  "5589750": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Tabletop Classics",
+   "owners": "0 .. 20,000",
+   "positive": 0,
+   "price_cents": "489",
+   "reviews": 0
+  },
+  "5596460": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "The Old Circle: Ecos da Masmorra",
+   "owners": "100,000 .. 200,000",
+   "positive": 24,
+   "price_cents": "499",
+   "reviews": 35
+  },
+  "5601460": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Click the Stone: Active Incremental and Idler",
+   "owners": "0 .. 20,000",
+   "positive": 0,
+   "price_cents": "337",
+   "reviews": 0
+  },
+  "5601800": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "WASTE STAR: RECLAMATION",
+   "owners": "0 .. 20,000",
+   "positive": 1,
+   "price_cents": "199",
+   "reviews": 1
+  },
+  "5603920": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "I Shall Seek Immortality",
+   "owners": "0 .. 20,000",
+   "positive": 1,
+   "price_cents": "319",
+   "reviews": 25
+  },
+  "5614640": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "DUST & DEBT",
+   "owners": "0 .. 20,000",
+   "positive": 19,
+   "price_cents": "799",
+   "reviews": 19
+  },
+  "5615130": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "SumeruRunes",
+   "owners": "0 .. 20,000",
+   "positive": 1,
+   "price_cents": "199",
+   "reviews": 1
+  },
+  "583950": {
+   "average_minutes": 2350,
+   "ccu": 10375,
+   "median_minutes": 486,
+   "name": "Artifact",
+   "owners": "1,000,000 .. 2,000,000",
+   "positive": 11660,
+   "price_cents": "0",
+   "reviews": 24751
+  },
+  "601510": {
+   "average_minutes": 2805,
+   "ccu": 1731,
+   "median_minutes": 400,
+   "name": "Yu-Gi-Oh! Duel Links",
+   "owners": "2,000,000 .. 5,000,000",
+   "positive": 37421,
+   "price_cents": "0",
+   "reviews": 45186
+  },
+  "601840": {
+   "average_minutes": 600,
+   "ccu": 36,
+   "median_minutes": 207,
+   "name": "Griftlands",
+   "owners": "500,000 .. 1,000,000",
+   "positive": 12651,
+   "price_cents": "599",
+   "reviews": 13503
+  },
+  "606150": {
+   "average_minutes": 656,
+   "ccu": 205,
+   "median_minutes": 239,
+   "name": "Moonlighter",
+   "owners": "2,000,000 .. 5,000,000",
+   "positive": 14401,
+   "price_cents": "1999",
+   "reviews": 17459
+  },
+  "625960": {
+   "average_minutes": 2103,
+   "ccu": 1362,
+   "median_minutes": 581,
+   "name": "Stoneshard",
+   "owners": "1,000,000 .. 2,000,000",
+   "positive": 26140,
+   "price_cents": "2499",
+   "reviews": 34914
+  },
+  "627690": {
+   "average_minutes": 14461,
+   "ccu": 2030,
+   "median_minutes": 121,
+   "name": "Idle Champions of the Forgotten Realms",
+   "owners": "1,000,000 .. 2,000,000",
+   "positive": 11680,
+   "price_cents": "0",
+   "reviews": 15179
+  },
+  "646570": {
+   "average_minutes": 4855,
+   "ccu": 9530,
+   "median_minutes": 1714,
+   "name": "Slay the Spire",
+   "owners": "5,000,000 .. 10,000,000",
+   "positive": 189146,
+   "price_cents": "624",
+   "reviews": 194139
+  },
+  "673880": {
+   "average_minutes": 770,
+   "ccu": 163,
+   "median_minutes": 301,
+   "name": "Warhammer 40,000: Mechanicus",
+   "owners": "500,000 .. 1,000,000",
+   "positive": 10610,
+   "price_cents": "349",
+   "reviews": 11625
+  },
+  "780290": {
+   "average_minutes": 814,
+   "ccu": 243,
+   "median_minutes": 158,
+   "name": "Gloomhaven",
+   "owners": "1,000,000 .. 2,000,000",
+   "positive": 11321,
+   "price_cents": "979",
+   "reviews": 13757
+  },
+  "788100": {
+   "average_minutes": 982,
+   "ccu": 51,
+   "median_minutes": 471,
+   "name": "Neon Abyss",
+   "owners": "2,000,000 .. 5,000,000",
+   "positive": 17006,
+   "price_cents": "787",
+   "reviews": 19741
+  },
+  "871460": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Beryl",
+   "owners": "20,000 .. 50,000",
+   "positive": 2,
+   "price_cents": "0",
+   "reviews": 4
+  },
+  "881100": {
+   "average_minutes": 1984,
+   "ccu": 1840,
+   "median_minutes": 293,
+   "name": "Noita",
+   "owners": "2,000,000 .. 5,000,000",
+   "positive": 78406,
+   "price_cents": "1999",
+   "reviews": 82407
+  },
+  "894020": {
+   "average_minutes": 318,
+   "ccu": 200,
+   "median_minutes": 151,
+   "name": "Death's Door",
+   "owners": "1,000,000 .. 2,000,000",
+   "positive": 19532,
+   "price_cents": "399",
+   "reviews": 21045
+  },
+  "899770": {
+   "average_minutes": 5591,
+   "ccu": 1116,
+   "median_minutes": 2829,
+   "name": "Last Epoch",
+   "owners": "20,000,000 .. 50,000,000",
+   "positive": 82136,
+   "price_cents": "3499",
+   "reviews": 107305
+  },
+  "973760": {
+   "average_minutes": 1183,
+   "ccu": 172,
+   "median_minutes": 517,
+   "name": "Thronebreaker: The Witcher Tales",
+   "owners": "500,000 .. 1,000,000",
+   "positive": 14198,
+   "price_cents": "1999",
+   "reviews": 15822
+  },
+  "977400": {
+   "average_minutes": 2076,
+   "ccu": 6583,
+   "median_minutes": 433,
+   "name": "Cell to Singularity - Evolution Never Ends",
+   "owners": "1,000,000 .. 2,000,000",
+   "positive": 26008,
+   "price_cents": "0",
+   "reviews": 29106
+  },
+  "99900": {
+   "average_minutes": 1717,
+   "ccu": 267,
+   "median_minutes": 124,
+   "name": "Spiral Knights",
+   "owners": "2,000,000 .. 5,000,000",
+   "positive": 20377,
+   "price_cents": "0",
+   "reviews": 24298
+  }
+ },
+ "tag_members": {
+  "Card Game": [
+   "1046930",
+   "1092790",
+   "1102190",
+   "1188930",
+   "1189490",
+   "1256670",
+   "1282730",
+   "1284410",
+   "1322100",
+   "1325310",
+   "1328530",
+   "1329440",
+   "1329460",
+   "1332090",
+   "1333350",
+   "1334390",
+   "1335230",
+   "1336290",
+   "1336490",
+   "1337840",
+   "1337890",
+   "1338030",
+   "1339310",
+   "1340400",
+   "1341440",
+   "1342270",
+   "1343350",
+   "1344210",
+   "1348690",
+   "1349540",
+   "1350850",
+   "1352890",
+   "1355440",
+   "1356810",
+   "1533420",
+   "1557740",
+   "1731410",
+   "2322420",
+   "2379780",
+   "2423290",
+   "2437330",
+   "2483700",
+   "2784470",
+   "282800",
+   "286160",
+   "3049140",
+   "3070070",
+   "3117820",
+   "3174460",
+   "3239710",
+   "3249730",
+   "3725480",
+   "3810590",
+   "3839890",
+   "3988230",
+   "4083130",
+   "4102770",
+   "4137380",
+   "4321920",
+   "4402530",
+   "4487360",
+   "4601260",
+   "4604010",
+   "4660470",
+   "4661070",
+   "470220",
+   "4793910",
+   "4842090",
+   "489520",
+   "5017820",
+   "5168130",
+   "5433930",
+   "544810",
+   "5497020",
+   "5497060",
+   "5578730",
+   "5582130",
+   "5584920",
+   "5586340",
+   "5588250",
+   "5589750",
+   "5603920",
+   "5615130",
+   "583950",
+   "601510",
+   "601840",
+   "646570",
+   "780290",
+   "973760"
+  ],
+  "Deckbuilding": [
+   "1046930",
+   "1092790",
+   "1102190",
+   "1188930",
+   "1189490",
+   "1256670",
+   "1282730",
+   "1284210",
+   "1284410",
+   "1296610",
+   "1296830",
+   "1322100",
+   "1328530",
+   "1332090",
+   "1332470",
+   "1336290",
+   "1337840",
+   "1338030",
+   "1340400",
+   "1343350",
+   "1344210",
+   "1348690",
+   "1349540",
+   "1352890",
+   "1356810",
+   "1557740",
+   "1731410",
+   "1970220",
+   "2103140",
+   "2379780",
+   "2423290",
+   "2437330",
+   "2483700",
+   "2784470",
+   "3008180",
+   "3078120",
+   "3174460",
+   "3249730",
+   "3725480",
+   "3802500",
+   "3810590",
+   "3832200",
+   "3839890",
+   "3856990",
+   "4083130",
+   "4102770",
+   "4137380",
+   "4201720",
+   "4268590",
+   "4289450",
+   "4321920",
+   "4402530",
+   "4487360",
+   "4601260",
+   "4613340",
+   "4660470",
+   "4739500",
+   "4780870",
+   "4842090",
+   "489520",
+   "4930190",
+   "4967490",
+   "4975050",
+   "5074650",
+   "5161560",
+   "544810",
+   "5497060",
+   "5584920",
+   "5615130",
+   "583950",
+   "601510",
+   "601840",
+   "646570",
+   "780290",
+   "973760"
+  ],
+  "Dungeon Crawler": [
+   "113200",
+   "1145350",
+   "1145360",
+   "1154030",
+   "1171690",
+   "1184370",
+   "1217060",
+   "1313140",
+   "1321010",
+   "1322520",
+   "1324340",
+   "1331510",
+   "1331650",
+   "1332340",
+   "1334470",
+   "1334500",
+   "1335830",
+   "1342100",
+   "1342220",
+   "1342490",
+   "1342630",
+   "1346460",
+   "1347630",
+   "1347970",
+   "1348300",
+   "1352560",
+   "1354540",
+   "1356040",
+   "1621690",
+   "1637320",
+   "1672970",
+   "1731410",
+   "1799840",
+   "1940340",
+   "1943950",
+   "1966720",
+   "200710",
+   "2124120",
+   "2181930",
+   "2186680",
+   "219990",
+   "2344520",
+   "238960",
+   "2407270",
+   "2423290",
+   "2437330",
+   "247080",
+   "250900",
+   "262060",
+   "2672700",
+   "2784470",
+   "2810320",
+   "2881650",
+   "2894950",
+   "304050",
+   "311690",
+   "3166920",
+   "3301490",
+   "3319680",
+   "3333850",
+   "3379780",
+   "3441590",
+   "3662680",
+   "3692030",
+   "3738090",
+   "3739580",
+   "3920400",
+   "4170680",
+   "4193010",
+   "424370",
+   "4250370",
+   "434650",
+   "445980",
+   "4660470",
+   "475150",
+   "4798730",
+   "4835780",
+   "4880210",
+   "493900",
+   "4973650",
+   "5028850",
+   "5135740",
+   "5417190",
+   "5515070",
+   "5528530",
+   "5533350",
+   "5559390",
+   "5565650",
+   "5596460",
+   "5614640",
+   "606150",
+   "625960",
+   "627690",
+   "646570",
+   "673880",
+   "780290",
+   "788100",
+   "871460",
+   "881100",
+   "894020",
+   "899770",
+   "99900"
+  ],
+  "Idler": [
+   "1147690",
+   "1191740",
+   "1206560",
+   "1258080",
+   "1267910",
+   "1318690",
+   "1322730",
+   "1333350",
+   "1335240",
+   "1339000",
+   "1349540",
+   "1351500",
+   "1353300",
+   "1369320",
+   "1397920",
+   "1454400",
+   "1468260",
+   "1476970",
+   "1970220",
+   "1999360",
+   "2113850",
+   "2532550",
+   "2666510",
+   "2818110",
+   "3107330",
+   "313340",
+   "3146520",
+   "3218350",
+   "3476280",
+   "3536530",
+   "3835550",
+   "3855570",
+   "3938920",
+   "3944520",
+   "3946460",
+   "4021100",
+   "4170680",
+   "4188070",
+   "4193010",
+   "4280390",
+   "4281800",
+   "4330500",
+   "4335520",
+   "4349140",
+   "4364650",
+   "4390080",
+   "4390480",
+   "4397220",
+   "4487360",
+   "4557840",
+   "4558350",
+   "4572260",
+   "4574120",
+   "4574820",
+   "4590150",
+   "459820",
+   "4622190",
+   "4639740",
+   "4640230",
+   "4641190",
+   "4644730",
+   "4665590",
+   "4763980",
+   "4767130",
+   "4780870",
+   "4835780",
+   "4899750",
+   "4915740",
+   "4927420",
+   "4932820",
+   "4948250",
+   "4955970",
+   "4970630",
+   "5011370",
+   "5040220",
+   "5080410",
+   "5102300",
+   "5109460",
+   "5115080",
+   "5135440",
+   "5135740",
+   "5385570",
+   "5434890",
+   "5482800",
+   "5497020",
+   "5549620",
+   "5553910",
+   "5556830",
+   "5557980",
+   "5560720",
+   "5567360",
+   "5569910",
+   "5578650",
+   "5583410",
+   "5601460",
+   "5601800",
+   "5603920",
+   "627690",
+   "977400"
+  ]
+ },
+ "tag_releases": {
+  "Card Game": [
+   "5563190",
+   "4832340",
+   "5382880",
+   "5423650",
+   "4951760",
+   "5591670",
+   "4750590",
+   "5533070",
+   "5499400",
+   "4596180",
+   "5125720",
+   "5155640",
+   "5633950",
+   "5583980",
+   "5402930",
+   "4966170",
+   "5574810",
+   "4413290",
+   "3994230",
+   "4653530",
+   "5528270",
+   "5255300",
+   "5496590",
+   "3931980",
+   "4933730",
+   "5573060",
+   "4122580",
+   "5573580",
+   "2116060",
+   "5589670",
+   "5623410",
+   "3744110",
+   "5370790",
+   "5285090",
+   "3099830",
+   "5534130",
+   "5389560",
+   "4999030",
+   "5070770",
+   "5393780",
+   "5176610",
+   "4843920",
+   "857650",
+   "4612030",
+   "5588810",
+   "5623810",
+   "4532470",
+   "5190040",
+   "5553130",
+   "5607540"
+  ],
+  "Deckbuilding": [
+   "2971390",
+   "5423650",
+   "3724030",
+   "1410040",
+   "5591670",
+   "4750590",
+   "4596180",
+   "5125720",
+   "5155640",
+   "5633950",
+   "5583980",
+   "4667510",
+   "4920120",
+   "3769010",
+   "4156300",
+   "4693120",
+   "5255300",
+   "3931980",
+   "5552890",
+   "5573060",
+   "2932650",
+   "4122580",
+   "5630590",
+   "5573580",
+   "2116060",
+   "5285090",
+   "3099830",
+   "5534130",
+   "4999030",
+   "4843920",
+   "857650",
+   "4264440",
+   "5554890",
+   "5599590",
+   "5623810",
+   "4532470",
+   "5190040",
+   "3840100",
+   "5576120",
+   "4631120",
+   "5008370",
+   "4874970",
+   "5058790",
+   "5171720",
+   "4554950",
+   "4971700",
+   "5603700",
+   "5615530",
+   "4819010",
+   "4955350"
+  ],
+  "Dungeon Crawler": [
+   "5578430",
+   "5382880",
+   "4573500",
+   "5624580",
+   "2189260",
+   "3381860",
+   "5273550",
+   "5138850",
+   "5639130",
+   "4466080",
+   "3940940",
+   "5449650",
+   "4807210",
+   "5585140",
+   "5507200",
+   "3833200",
+   "3594970",
+   "3065870",
+   "5285090",
+   "5625860",
+   "5324080",
+   "5371380",
+   "4192470",
+   "5639750",
+   "4334290",
+   "5046870",
+   "5259860",
+   "4956750",
+   "4904120",
+   "4631120",
+   "4885090",
+   "4874970",
+   "4654240",
+   "4618750",
+   "4136150",
+   "5616730",
+   "4528660",
+   "5626190",
+   "4965960",
+   "5352940",
+   "3850090",
+   "4258930",
+   "5514200",
+   "5417560",
+   "5559550",
+   "5139780",
+   "5628870",
+   "5365780",
+   "5528530",
+   "4459420"
+  ],
+  "Idler": [
+   "4596350",
+   "5513630",
+   "4591450",
+   "1959420",
+   "5576040",
+   "5140630",
+   "5551170",
+   "4898690",
+   "4021110",
+   "5499400",
+   "4941590",
+   "5619430",
+   "5125400",
+   "3498670",
+   "4930070",
+   "5524760",
+   "5639130",
+   "5635360",
+   "5580360",
+   "5511860",
+   "5499580",
+   "4966170",
+   "2648940",
+   "5478190",
+   "5472620",
+   "5422140",
+   "5539480",
+   "5335860",
+   "5561280",
+   "5276630",
+   "5280900",
+   "4214860",
+   "4693120",
+   "5381380",
+   "5577970",
+   "5069580",
+   "4536530",
+   "5579400",
+   "4738100",
+   "5579170",
+   "5585140",
+   "3833200",
+   "4352900",
+   "5114950",
+   "4834260",
+   "5553360",
+   "3764760",
+   "5460650",
+   "5069840",
+   "4348810"
+  ]
+ },
+ "tag_totals": {
+  "Card Game": 4901,
+  "Deckbuilding": 3487,
+  "Dungeon Crawler": 4886,
+  "Idler": 5307
+ },
+ "top_played": [
+  {
+   "appid": "730",
+   "last_week_rank": 1,
+   "peak_in_game": 1107559,
+   "rank": 1
+  },
+  {
+   "appid": "570",
+   "last_week_rank": 2,
+   "peak_in_game": 881822,
+   "rank": 2
+  },
+  {
+   "appid": "578080",
+   "last_week_rank": 3,
+   "peak_in_game": 860812,
+   "rank": 3
+  },
+  {
+   "appid": "431960",
+   "last_week_rank": 4,
+   "peak_in_game": 110718,
+   "rank": 4
+  },
+  {
+   "appid": "4262460",
+   "last_week_rank": 5,
+   "peak_in_game": 411581,
+   "rank": 5
+  },
+  {
+   "appid": "1422450",
+   "last_week_rank": 6,
+   "peak_in_game": 194846,
+   "rank": 6
+  },
+  {
+   "appid": "2694490",
+   "last_week_rank": 106,
+   "peak_in_game": 573331,
+   "rank": 7
+  },
+  {
+   "appid": "1172470",
+   "last_week_rank": 7,
+   "peak_in_game": 212896,
+   "rank": 8
+  },
+  {
+   "appid": "2868840",
+   "last_week_rank": 8,
+   "peak_in_game": 121592,
+   "rank": 9
+  },
+  {
+   "appid": "4150720",
+   "last_week_rank": -1,
+   "peak_in_game": 100232,
+   "rank": 10
+  },
+  {
+   "appid": "1030300",
+   "last_week_rank": 76,
+   "peak_in_game": 253276,
+   "rank": 11
+  },
+  {
+   "appid": "230410",
+   "last_week_rank": 21,
+   "peak_in_game": 110580,
+   "rank": 12
+  },
+  {
+   "appid": "236390",
+   "last_week_rank": 11,
+   "peak_in_game": 79527,
+   "rank": 13
+  },
+  {
+   "appid": "359550",
+   "last_week_rank": 9,
+   "peak_in_game": 78344,
+   "rank": 14
+  },
+  {
+   "appid": "1938090",
+   "last_week_rank": 10,
+   "peak_in_game": 79092,
+   "rank": 15
+  },
+  {
+   "appid": "3240220",
+   "last_week_rank": 12,
+   "peak_in_game": 102652,
+   "rank": 16
+  },
+  {
+   "appid": "381210",
+   "last_week_rank": 16,
+   "peak_in_game": 56897,
+   "rank": 17
+  },
+  {
+   "appid": "1973530",
+   "last_week_rank": 18,
+   "peak_in_game": 83408,
+   "rank": 18
+  },
+  {
+   "appid": "2767030",
+   "last_week_rank": 17,
+   "peak_in_game": 78179,
+   "rank": 19
+  },
+  {
+   "appid": "322170",
+   "last_week_rank": 15,
+   "peak_in_game": 52659,
+   "rank": 20
+  },
+  {
+   "appid": "2357570",
+   "last_week_rank": 19,
+   "peak_in_game": 56621,
+   "rank": 21
+  },
+  {
+   "appid": "1091500",
+   "last_week_rank": 13,
+   "peak_in_game": 68163,
+   "rank": 22
+  },
+  {
+   "appid": "1174180",
+   "last_week_rank": 14,
+   "peak_in_game": 69550,
+   "rank": 23
+  },
+  {
+   "appid": "553850",
+   "last_week_rank": 37,
+   "peak_in_game": 45305,
+   "rank": 24
+  },
+  {
+   "appid": "252490",
+   "last_week_rank": 20,
+   "peak_in_game": 124762,
+   "rank": 25
+  },
+  {
+   "appid": "440",
+   "last_week_rank": 30,
+   "peak_in_game": 114203,
+   "rank": 26
+  },
+  {
+   "appid": "250900",
+   "last_week_rank": 23,
+   "peak_in_game": 36517,
+   "rank": 27
+  },
+  {
+   "appid": "3065170",
+   "last_week_rank": -1,
+   "peak_in_game": 60686,
+   "rank": 28
+  },
+  {
+   "appid": "413150",
+   "last_week_rank": 25,
+   "peak_in_game": 63701,
+   "rank": 29
+  },
+  {
+   "appid": "271590",
+   "last_week_rank": 24,
+   "peak_in_game": 75463,
+   "rank": 30
+  },
+  {
+   "appid": "105600",
+   "last_week_rank": 28,
+   "peak_in_game": 33315,
+   "rank": 31
+  },
+  {
+   "appid": "227300",
+   "last_week_rank": 27,
+   "peak_in_game": 41918,
+   "rank": 32
+  },
+  {
+   "appid": "438100",
+   "last_week_rank": 31,
+   "peak_in_game": 57236,
+   "rank": 33
+  },
+  {
+   "appid": "4080220",
+   "last_week_rank": 29,
+   "peak_in_game": 58868,
+   "rank": 34
+  },
+  {
+   "appid": "2507950",
+   "last_week_rank": 32,
+   "peak_in_game": 97605,
+   "rank": 35
+  },
+  {
+   "appid": "4115450",
+   "last_week_rank": 22,
+   "peak_in_game": 67982,
+   "rank": 36
+  },
+  {
+   "appid": "550",
+   "last_week_rank": 34,
+   "peak_in_game": 28190,
+   "rank": 37
+  },
+  {
+   "appid": "2807960",
+   "last_week_rank": 35,
+   "peak_in_game": 30941,
+   "rank": 38
+  },
+  {
+   "appid": "108600",
+   "last_week_rank": 50,
+   "peak_in_game": 43620,
+   "rank": 39
+  },
+  {
+   "appid": "3241660",
+   "last_week_rank": 38,
+   "peak_in_game": 27507,
+   "rank": 40
+  },
+  {
+   "appid": "3393110",
+   "last_week_rank": 33,
+   "peak_in_game": 85661,
+   "rank": 41
+  },
+  {
+   "appid": "322330",
+   "last_week_rank": 36,
+   "peak_in_game": 48275,
+   "rank": 42
+  },
+  {
+   "appid": "1808500",
+   "last_week_rank": 46,
+   "peak_in_game": 46407,
+   "rank": 43
+  },
+  {
+   "appid": "394360",
+   "last_week_rank": 40,
+   "peak_in_game": 43183,
+   "rank": 44
+  },
+  {
+   "appid": "284160",
+   "last_week_rank": 41,
+   "peak_in_game": 25174,
+   "rank": 45
+  },
+  {
+   "appid": "1203220",
+   "last_week_rank": 44,
+   "peak_in_game": 56521,
+   "rank": 46
+  },
+  {
+   "appid": "3419430",
+   "last_week_rank": 39,
+   "peak_in_game": 219024,
+   "rank": 47
+  },
+  {
+   "appid": "2272360",
+   "last_week_rank": 26,
+   "peak_in_game": 33663,
+   "rank": 48
+  },
+  {
+   "appid": "252950",
+   "last_week_rank": 47,
+   "peak_in_game": 28406,
+   "rank": 49
+  },
+  {
+   "appid": "1086940",
+   "last_week_rank": 45,
+   "peak_in_game": 38407,
+   "rank": 50
+  },
+  {
+   "appid": "1867240",
+   "last_week_rank": 42,
+   "peak_in_game": 45906,
+   "rank": 51
+  },
+  {
+   "appid": "1665460",
+   "last_week_rank": 52,
+   "peak_in_game": 22095,
+   "rank": 52
+  },
+  {
+   "appid": "2246340",
+   "last_week_rank": 84,
+   "peak_in_game": 27901,
+   "rank": 53
+  },
+  {
+   "appid": "1449850",
+   "last_week_rank": 43,
+   "peak_in_game": 21922,
+   "rank": 54
+  },
+  {
+   "appid": "4348910",
+   "last_week_rank": 54,
+   "peak_in_game": 50838,
+   "rank": 55
+  },
+  {
+   "appid": "4000",
+   "last_week_rank": 49,
+   "peak_in_game": 30444,
+   "rank": 56
+  },
+  {
+   "appid": "1905180",
+   "last_week_rank": 56,
+   "peak_in_game": 31582,
+   "rank": 57
+  },
+  {
+   "appid": "1623730",
+   "last_week_rank": 77,
+   "peak_in_game": 41979,
+   "rank": 58
+  },
+  {
+   "appid": "3065800",
+   "last_week_rank": -1,
+   "peak_in_game": 29632,
+   "rank": 59
+  },
+  {
+   "appid": "3405690",
+   "last_week_rank": 58,
+   "peak_in_game": 22118,
+   "rank": 60
+  },
+  {
+   "appid": "2483190",
+   "last_week_rank": 55,
+   "peak_in_game": 19183,
+   "rank": 61
+  },
+  {
+   "appid": "489830",
+   "last_week_rank": 57,
+   "peak_in_game": 28625,
+   "rank": 62
+  },
+  {
+   "appid": "292030",
+   "last_week_rank": 70,
+   "peak_in_game": 25673,
+   "rank": 63
+  },
+  {
+   "appid": "204450",
+   "last_week_rank": -1,
+   "peak_in_game": 10281,
+   "rank": 64
+  },
+  {
+   "appid": "1364780",
+   "last_week_rank": 69,
+   "peak_in_game": 30148,
+   "rank": 65
+  },
+  {
+   "appid": "1222670",
+   "last_week_rank": 59,
+   "peak_in_game": 27021,
+   "rank": 66
+  },
+  {
+   "appid": "4530370",
+   "last_week_rank": 63,
+   "peak_in_game": 55396,
+   "rank": 67
+  },
+  {
+   "appid": "1245620",
+   "last_week_rank": 65,
+   "peak_in_game": 26248,
+   "rank": 68
+  },
+  {
+   "appid": "291550",
+   "last_week_rank": 74,
+   "peak_in_game": 14126,
+   "rank": 69
+  },
+  {
+   "appid": "1366800",
+   "last_week_rank": 62,
+   "peak_in_game": 42209,
+   "rank": 70
+  },
+  {
+   "appid": "4126040",
+   "last_week_rank": 73,
+   "peak_in_game": 29145,
+   "rank": 71
+  },
+  {
+   "appid": "892970",
+   "last_week_rank": 61,
+   "peak_in_game": 34500,
+   "rank": 72
+  },
+  {
+   "appid": "289070",
+   "last_week_rank": 68,
+   "peak_in_game": 34110,
+   "rank": 73
+  },
+  {
+   "appid": "552990",
+   "last_week_rank": 51,
+   "peak_in_game": 31621,
+   "rank": 74
+  },
+  {
+   "appid": "960090",
+   "last_week_rank": 48,
+   "peak_in_game": 12730,
+   "rank": 75
+  },
+  {
+   "appid": "739630",
+   "last_week_rank": 95,
+   "peak_in_game": 18405,
+   "rank": 76
+  },
+  {
+   "appid": "1281930",
+   "last_week_rank": 72,
+   "peak_in_game": 23596,
+   "rank": 77
+  },
+  {
+   "appid": "261550",
+   "last_week_rank": 91,
+   "peak_in_game": 34594,
+   "rank": 78
+  },
+  {
+   "appid": "3513350",
+   "last_week_rank": 85,
+   "peak_in_game": 10386,
+   "rank": 79
+  },
+  {
+   "appid": "221100",
+   "last_week_rank": 80,
+   "peak_in_game": 43718,
+   "rank": 80
+  },
+  {
+   "appid": "1361210",
+   "last_week_rank": 164,
+   "peak_in_game": 20073,
+   "rank": 81
+  },
+  {
+   "appid": "294100",
+   "last_week_rank": 71,
+   "peak_in_game": 30991,
+   "rank": 82
+  },
+  {
+   "appid": "3678970",
+   "last_week_rank": 64,
+   "peak_in_game": 64784,
+   "rank": 83
+  },
+  {
+   "appid": "4162040",
+   "last_week_rank": 67,
+   "peak_in_game": 11459,
+   "rank": 84
+  },
+  {
+   "appid": "244210",
+   "last_week_rank": 78,
+   "peak_in_game": 13942,
+   "rank": 85
+  },
+  {
+   "appid": "1144200",
+   "last_week_rank": 66,
+   "peak_in_game": 14459,
+   "rank": 86
+  },
+  {
+   "appid": "2300320",
+   "last_week_rank": 83,
+   "peak_in_game": 34504,
+   "rank": 87
+  },
+  {
+   "appid": "594650",
+   "last_week_rank": 93,
+   "peak_in_game": 28911,
+   "rank": 88
+  },
+  {
+   "appid": "367520",
+   "last_week_rank": 129,
+   "peak_in_game": 16303,
+   "rank": 89
+  },
+  {
+   "appid": "1304930",
+   "last_week_rank": 125,
+   "peak_in_game": 16948,
+   "rank": 90
+  },
+  {
+   "appid": "1426210",
+   "last_week_rank": 53,
+   "peak_in_game": 34128,
+   "rank": 91
+  },
+  {
+   "appid": "1818450",
+   "last_week_rank": 116,
+   "peak_in_game": 39858,
+   "rank": 92
+  },
+  {
+   "appid": "813780",
+   "last_week_rank": 86,
+   "peak_in_game": 21664,
+   "rank": 93
+  },
+  {
+   "appid": "1142710",
+   "last_week_rank": 79,
+   "peak_in_game": 24206,
+   "rank": 94
+  },
+  {
+   "appid": "3527290",
+   "last_week_rank": 81,
+   "peak_in_game": 12384,
+   "rank": 95
+  },
+  {
+   "appid": "4019220",
+   "last_week_rank": 105,
+   "peak_in_game": 16456,
+   "rank": 96
+  },
+  {
+   "appid": "714010",
+   "last_week_rank": 87,
+   "peak_in_game": 5681,
+   "rank": 97
+  },
+  {
+   "appid": "251570",
+   "last_week_rank": 98,
+   "peak_in_game": 24531,
+   "rank": 98
+  },
+  {
+   "appid": "2073620",
+   "last_week_rank": 94,
+   "peak_in_game": 23404,
+   "rank": 99
+  },
+  {
+   "appid": "3224770",
+   "last_week_rank": 90,
+   "peak_in_game": 10625,
+   "rank": 100
+  }
+ ],
+ "upcoming_ids": [
+  "5246700",
+  "3585490",
+  "3216520",
+  "4929280",
+  "4814120",
+  "5489350",
+  "3399660",
+  "4234750",
+  "5589520",
+  "5533400",
+  "4830110",
+  "5497770",
+  "1637460",
+  "4818880",
+  "4415050",
+  "4534960",
+  "4952700",
+  "5337420",
+  "2590240",
+  "5515960",
+  "1426870",
+  "5589330",
+  "4735330",
+  "5375740",
+  "4980620",
+  "3782840",
+  "5441010",
+  "3165740",
+  "5558940",
+  "4893850",
+  "4916420",
+  "5303380",
+  "5563270",
+  "3447800",
+  "4413800",
+  "3137010",
+  "3946330",
+  "5307120",
+  "3633500",
+  "5577160",
+  "4575010",
+  "4029400",
+  "3230960",
+  "5598710",
+  "4247230",
+  "2411680",
+  "4377440",
+  "2845310",
+  "4615580",
+  "5493110"
+ ]
+}
