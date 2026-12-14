@@ -1,0 +1,298 @@
+{
+ "compared_against": "2026-12-13",
+ "counted": 230,
+ "date": "2026-12-14",
+ "days_of_history": 27,
+ "note": "noticed_rate 는 그 태그로 최근 출시된 게임 중 리뷰 50개를 넘긴 비율이다. 낮을수록 들어가기 어려운 시장이다. store_total 은 유저가 단 태그라 스팸이 섞여 있으니 분모로 쓰지 마라.",
+ "settled_giants": [
+  {
+   "name": "Dota 2",
+   "pct_change": null,
+   "reviews": 2849617
+  },
+  {
+   "name": "The Binding of Isaac: Rebirth",
+   "pct_change": null,
+   "reviews": 432895
+  },
+  {
+   "name": "Lethal Company",
+   "pct_change": null,
+   "reviews": 412637
+  },
+  {
+   "name": "R.E.P.O.",
+   "pct_change": 0.0,
+   "reviews": 360181
+  },
+  {
+   "name": "Bloons TD 6",
+   "pct_change": 0.0,
+   "reviews": 357135
+  },
+  {
+   "name": "Deep Rock Galactic",
+   "pct_change": 0.0,
+   "reviews": 307906
+  },
+  {
+   "name": "Hades",
+   "pct_change": null,
+   "reviews": 289124
+  },
+  {
+   "name": "7 Days to Die",
+   "pct_change": null,
+   "reviews": 276946
+  }
+ ],
+ "surging": [],
+ "tag_health": [
+  {
+   "alive": 50,
+   "alive_rate": 79.4,
+   "free_share": 11.9,
+   "median_playtime_minutes": 449,
+   "median_price_cents": 1499,
+   "noticed": 42,
+   "noticed_rate": 66.7,
+   "recent_measured": 63,
+   "store_total": 3689,
+   "tag": "Tower Defense",
+   "top": [
+    {
+     "median_minutes": 1867,
+     "name": "Dota 2",
+     "owners": "200,000,000 .. 500,000,000",
+     "reviews": 2849617
+    },
+    {
+     "median_minutes": 1489,
+     "name": "Bloons TD 6",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 357135
+    },
+    {
+     "median_minutes": 1327,
+     "name": "7 Days to Die",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 276946
+    },
+    {
+     "median_minutes": 3125,
+     "name": "Factorio",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 194856
+    },
+    {
+     "median_minutes": 212,
+     "name": "Counter-Strike",
+     "owners": "20,000,000 .. 50,000,000",
+     "reviews": 171411
+    }
+   ]
+  },
+  {
+   "alive": 90,
+   "alive_rate": 83.3,
+   "free_share": 15.9,
+   "median_playtime_minutes": 672,
+   "median_price_cents": 1999,
+   "noticed": 69,
+   "noticed_rate": 63.9,
+   "recent_measured": 108,
+   "store_total": 6285,
+   "tag": "Turn-Based Tactics",
+   "top": [
+    {
+     "median_minutes": 2211,
+     "name": "Divinity: Original Sin 2 - Definitive Edition",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 182678
+    },
+    {
+     "median_minutes": 369,
+     "name": "Dota Underlords",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 90981
+    },
+    {
+     "median_minutes": 1481,
+     "name": "XCOM 2",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 80775
+    },
+    {
+     "median_minutes": 922,
+     "name": "Mewgenics",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 66648
+    },
+    {
+     "median_minutes": 137,
+     "name": "Minion Masters",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 65369
+    }
+   ]
+  },
+  {
+   "alive": 92,
+   "alive_rate": 80.0,
+   "free_share": 4.1,
+   "median_playtime_minutes": 544,
+   "median_price_cents": 1499,
+   "noticed": 73,
+   "noticed_rate": 63.5,
+   "recent_measured": 115,
+   "store_total": 7225,
+   "tag": "Action Roguelike",
+   "top": [
+    {
+     "median_minutes": 3566,
+     "name": "The Binding of Isaac: Rebirth",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 432895
+    },
+    {
+     "median_minutes": 597,
+     "name": "R.E.P.O.",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 360181
+    },
+    {
+     "median_minutes": 899,
+     "name": "Deep Rock Galactic",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 307906
+    },
+    {
+     "median_minutes": 1062,
+     "name": "Hades",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 289124
+    },
+    {
+     "median_minutes": 1202,
+     "name": "Vampire Survivors",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 254695
+    }
+   ]
+  },
+  {
+   "alive": 39,
+   "alive_rate": 73.6,
+   "free_share": 6.5,
+   "median_playtime_minutes": 543,
+   "median_price_cents": 1499,
+   "noticed": 31,
+   "noticed_rate": 58.5,
+   "recent_measured": 53,
+   "store_total": 4112,
+   "tag": "Time Management",
+   "top": [
+    {
+     "median_minutes": 700,
+     "name": "Lethal Company",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 412637
+    },
+    {
+     "median_minutes": 189,
+     "name": "Content Warning",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 73830
+    },
+    {
+     "median_minutes": 543,
+     "name": "Volcano Princess",
+     "owners": "1,000,000 .. 2,000,000",
+     "reviews": 45598
+    },
+    {
+     "median_minutes": 4163,
+     "name": "Farming Simulator 25",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 43123
+    },
+    {
+     "median_minutes": 641,
+     "name": "Loop Hero",
+     "owners": "1,000,000 .. 2,000,000",
+     "reviews": 33983
+    }
+   ]
+  }
+ ],
+ "thresholds": {
+  "alive_reviews": 10,
+  "min_reviews": 20,
+  "noticed_reviews": 50,
+  "surge_pct": 25.0
+ },
+ "upcoming_watch": [
+  {
+   "name": "4014180",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4014180/"
+  },
+  {
+   "name": "3137010",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/3137010/"
+  },
+  {
+   "name": "3230960",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/3230960/"
+  },
+  {
+   "name": "5515960",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5515960/"
+  },
+  {
+   "name": "5307120",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5307120/"
+  },
+  {
+   "name": "3165740",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/3165740/"
+  },
+  {
+   "name": "5589520",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5589520/"
+  },
+  {
+   "name": "4989850",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4989850/"
+  },
+  {
+   "name": "The Tram",
+   "release_date": "2026년 12월 14일",
+   "store_url": "https://store.steampowered.com/app/4415050/"
+  },
+  {
+   "name": "5448440",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5448440/"
+  },
+  {
+   "name": "3585490",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/3585490/"
+  },
+  {
+   "name": "2590240",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/2590240/"
+  }
+ ],
+ "window": "2026-11-17 ~ 2026-12-14",
+ "young_and_noticed": []
+}
