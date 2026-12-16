@@ -1,6 +1,6 @@
 {
  "compared_against": "2026-12-14",
- "counted": 167,
+ "counted": 155,
  "date": "2026-12-16",
  "days_of_history": 28,
  "note": "noticed_rate 는 그 태그로 최근 출시된 게임 중 리뷰 50개를 넘긴 비율이다. 낮을수록 들어가기 어려운 시장이다. store_total 은 유저가 단 태그라 스팸이 섞여 있으니 분모로 쓰지 마라.",
@@ -8,219 +8,219 @@
   {
    "name": "The Binding of Isaac: Rebirth",
    "pct_change": 0.0,
-   "reviews": 432895
-  },
-  {
-   "name": "Lethal Company",
-   "pct_change": 0.0,
-   "reviews": 412645
+   "reviews": 433009
   },
   {
    "name": "Hades",
    "pct_change": 0.0,
-   "reviews": 289150
+   "reviews": 289172
   },
   {
    "name": "Path of Exile",
    "pct_change": null,
-   "reviews": 251990
-  },
-  {
-   "name": "Path of Exile 2",
-   "pct_change": null,
-   "reviews": 241762
+   "reviews": 252010
   },
   {
    "name": "Slay the Spire",
    "pct_change": null,
-   "reviews": 194232
+   "reviews": 194258
   },
   {
-   "name": "Balatro",
+   "name": "Darkest Dungeon",
    "pct_change": null,
-   "reviews": 164238
+   "reviews": 143167
   },
   {
-   "name": "Escape the Backrooms",
+   "name": "Inscryption",
    "pct_change": null,
-   "reviews": 143211
+   "reviews": 137361
+  },
+  {
+   "name": "Hades II",
+   "pct_change": 0.0,
+   "reviews": 117405
+  },
+  {
+   "name": "Cult of the Lamb",
+   "pct_change": 0.0,
+   "reviews": 115411
   }
  ],
  "surging": [],
  "tag_health": [
   {
-   "alive": 77,
-   "alive_rate": 89.5,
-   "free_share": 11.6,
-   "median_playtime_minutes": 518,
-   "median_price_cents": 1999,
-   "noticed": 69,
-   "noticed_rate": 80.2,
-   "recent_measured": 86,
+   "alive": 65,
+   "alive_rate": 86.7,
+   "free_share": 10.9,
+   "median_playtime_minutes": 424,
+   "median_price_cents": 1599,
+   "noticed": 55,
+   "noticed_rate": 73.3,
+   "recent_measured": 75,
    "store_total": 4893,
    "tag": "Dungeon Crawler",
    "top": [
     {
-     "median_minutes": 2750,
+     "median_minutes": 3417,
      "name": "The Binding of Isaac: Rebirth",
      "owners": "10,000,000 .. 20,000,000",
-     "reviews": 432895
+     "reviews": 433009
     },
     {
-     "median_minutes": 709,
-     "name": "Lethal Company",
-     "owners": "10,000,000 .. 20,000,000",
-     "reviews": 412645
-    },
-    {
-     "median_minutes": 1017,
+     "median_minutes": 977,
      "name": "Hades",
      "owners": "5,000,000 .. 10,000,000",
-     "reviews": 289150
+     "reviews": 289172
     },
     {
-     "median_minutes": 451,
+     "median_minutes": 499,
      "name": "Path of Exile",
      "owners": "20,000,000 .. 50,000,000",
-     "reviews": 251990
+     "reviews": 252010
     },
     {
-     "median_minutes": 2859,
-     "name": "Path of Exile 2",
-     "owners": "20,000,000 .. 50,000,000",
-     "reviews": 241762
+     "median_minutes": 1663,
+     "name": "Slay the Spire",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 194258
+    },
+    {
+     "median_minutes": 664,
+     "name": "Darkest Dungeon",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 143167
     }
    ]
   },
   {
    "alive": 48,
-   "alive_rate": 88.9,
-   "free_share": 24.4,
-   "median_playtime_minutes": 563,
+   "alive_rate": 92.3,
+   "free_share": 31.6,
+   "median_playtime_minutes": 565,
    "median_price_cents": 1499,
-   "noticed": 41,
-   "noticed_rate": 75.9,
-   "recent_measured": 54,
-   "store_total": 3506,
+   "noticed": 38,
+   "noticed_rate": 73.1,
+   "recent_measured": 52,
+   "store_total": 3510,
    "tag": "Deckbuilding",
    "top": [
     {
-     "median_minutes": 1728,
+     "median_minutes": 1663,
      "name": "Slay the Spire",
      "owners": "5,000,000 .. 10,000,000",
-     "reviews": 194232
+     "reviews": 194258
     },
     {
-     "median_minutes": 1188,
-     "name": "Balatro",
-     "owners": "2,000,000 .. 5,000,000",
-     "reviews": 164238
-    },
-    {
-     "median_minutes": 819,
+     "median_minutes": 806,
      "name": "Inscryption",
      "owners": "2,000,000 .. 5,000,000",
-     "reviews": 137278
+     "reviews": 137361
     },
     {
-     "median_minutes": 795,
+     "median_minutes": 950,
      "name": "Yu-Gi-Oh! Master Duel",
      "owners": "20,000,000 .. 50,000,000",
-     "reviews": 104197
+     "reviews": 104233
     },
     {
-     "median_minutes": 353,
+     "median_minutes": 409,
      "name": "Dota Underlords",
      "owners": "10,000,000 .. 20,000,000",
-     "reviews": 90983
+     "reviews": 90984
+    },
+    {
+     "median_minutes": 178,
+     "name": "Minion Masters",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 65368
     }
    ]
   },
   {
-   "alive": 45,
-   "alive_rate": 72.6,
-   "free_share": 43.8,
-   "median_playtime_minutes": 399,
-   "median_price_cents": 499,
-   "noticed": 32,
-   "noticed_rate": 51.6,
-   "recent_measured": 62,
-   "store_total": 5354,
+   "alive": 49,
+   "alive_rate": 73.1,
+   "free_share": 47.5,
+   "median_playtime_minutes": 405,
+   "median_price_cents": 699,
+   "noticed": 40,
+   "noticed_rate": 59.7,
+   "recent_measured": 67,
+   "store_total": 5359,
    "tag": "Idler",
    "top": [
     {
-     "median_minutes": 4349,
+     "median_minutes": 5172,
      "name": "Cookie Clicker",
      "owners": "2,000,000 .. 5,000,000",
-     "reviews": 89732
+     "reviews": 89755
     },
     {
-     "median_minutes": 528,
+     "median_minutes": 621,
      "name": "Clicker Heroes",
      "owners": "5,000,000 .. 10,000,000",
-     "reviews": 62247
+     "reviews": 62249
     },
     {
-     "median_minutes": 418,
+     "median_minutes": 405,
      "name": "AdVenture Capitalist",
      "owners": "2,000,000 .. 5,000,000",
-     "reviews": 61128
+     "reviews": 61153
     },
     {
-     "median_minutes": 439,
-     "name": "WEBFISHING",
-     "owners": "1,000,000 .. 2,000,000",
-     "reviews": 57482
-    },
-    {
-     "median_minutes": 549,
+     "median_minutes": 766,
      "name": "WorldBox - God Simulator",
      "owners": "1,000,000 .. 2,000,000",
-     "reviews": 52617
+     "reviews": 52631
+    },
+    {
+     "median_minutes": 79,
+     "name": "IdleOn - The Incremental MMO",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 30567
     }
    ]
   },
   {
-   "alive": 48,
-   "alive_rate": 67.6,
-   "free_share": 53.3,
-   "median_playtime_minutes": 384,
-   "median_price_cents": 499,
+   "alive": 47,
+   "alive_rate": 66.2,
+   "free_share": 56.7,
+   "median_playtime_minutes": 420,
+   "median_price_cents": 599,
    "noticed": 30,
    "noticed_rate": 42.3,
    "recent_measured": 71,
-   "store_total": 6778,
+   "store_total": 6784,
    "tag": "Incremental",
    "top": [
     {
-     "median_minutes": 4349,
+     "median_minutes": 5172,
      "name": "Cookie Clicker",
      "owners": "2,000,000 .. 5,000,000",
-     "reviews": 89732
+     "reviews": 89755
     },
     {
-     "median_minutes": 528,
+     "median_minutes": 621,
      "name": "Clicker Heroes",
      "owners": "5,000,000 .. 10,000,000",
-     "reviews": 62247
+     "reviews": 62249
     },
     {
-     "median_minutes": 418,
+     "median_minutes": 405,
      "name": "AdVenture Capitalist",
      "owners": "2,000,000 .. 5,000,000",
-     "reviews": 61128
+     "reviews": 61153
     },
     {
-     "median_minutes": 384,
+     "median_minutes": 420,
      "name": "Shakes and Fidget",
      "owners": "1,000,000 .. 2,000,000",
-     "reviews": 36990
+     "reviews": 36989
     },
     {
-     "median_minutes": 66,
+     "median_minutes": 79,
      "name": "IdleOn - The Incremental MMO",
      "owners": "2,000,000 .. 5,000,000",
-     "reviews": 30563
+     "reviews": 30567
     }
    ]
   }
@@ -233,14 +233,9 @@
  },
  "upcoming_watch": [
   {
-   "name": "4830110",
+   "name": "4935330",
    "release_date": "",
-   "store_url": "https://store.steampowered.com/app/4830110/"
-  },
-  {
-   "name": "5628110",
-   "release_date": "",
-   "store_url": "https://store.steampowered.com/app/5628110/"
+   "store_url": "https://store.steampowered.com/app/4935330/"
   },
   {
    "name": "1637460",
@@ -248,19 +243,9 @@
    "store_url": "https://store.steampowered.com/app/1637460/"
   },
   {
-   "name": "5346440",
+   "name": "2411680",
    "release_date": "",
-   "store_url": "https://store.steampowered.com/app/5346440/"
-  },
-  {
-   "name": "5199350",
-   "release_date": "",
-   "store_url": "https://store.steampowered.com/app/5199350/"
-  },
-  {
-   "name": "4522670",
-   "release_date": "",
-   "store_url": "https://store.steampowered.com/app/4522670/"
+   "store_url": "https://store.steampowered.com/app/2411680/"
   },
   {
    "name": "5589520",
@@ -268,29 +253,44 @@
    "store_url": "https://store.steampowered.com/app/5589520/"
   },
   {
-   "name": "4575010",
+   "name": "4856230",
    "release_date": "",
-   "store_url": "https://store.steampowered.com/app/4575010/"
+   "store_url": "https://store.steampowered.com/app/4856230/"
   },
   {
-   "name": "3230960",
+   "name": "5489350",
    "release_date": "",
-   "store_url": "https://store.steampowered.com/app/3230960/"
+   "store_url": "https://store.steampowered.com/app/5489350/"
   },
   {
-   "name": "5558940",
+   "name": "4014180",
    "release_date": "",
-   "store_url": "https://store.steampowered.com/app/5558940/"
+   "store_url": "https://store.steampowered.com/app/4014180/"
   },
   {
-   "name": "5614750",
+   "name": "5563200",
    "release_date": "",
-   "store_url": "https://store.steampowered.com/app/5614750/"
+   "store_url": "https://store.steampowered.com/app/5563200/"
   },
   {
-   "name": "2411680",
+   "name": "5456650",
    "release_date": "",
-   "store_url": "https://store.steampowered.com/app/2411680/"
+   "store_url": "https://store.steampowered.com/app/5456650/"
+  },
+  {
+   "name": "4172060",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4172060/"
+  },
+  {
+   "name": "5628110",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5628110/"
+  },
+  {
+   "name": "5448440",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5448440/"
   }
  ],
  "window": "2026-11-17 ~ 2026-12-16",
@@ -306,14 +306,14 @@
    ],
    "is_free": false,
    "is_new_release": false,
-   "median_minutes": 1189,
+   "median_minutes": 1017,
    "name": "Queen's Domain",
    "owners": "200,000 .. 500,000",
    "pct_change": null,
    "players": null,
    "positive_rate": 96.4,
    "price": "₩ 18,000",
-   "reviews": 17738,
+   "reviews": 17996,
    "reviews_gained": null,
    "store_url": "https://store.steampowered.com/app/1799840/"
   },
@@ -328,7 +328,7 @@
    ],
    "is_free": false,
    "is_new_release": false,
-   "median_minutes": 3498,
+   "median_minutes": 6332,
    "name": "Melvor Idle 2: A RuneScape Adventure",
    "owners": "200,000 .. 500,000",
    "pct_change": null,
@@ -359,6 +359,27 @@
    "reviews": 144,
    "reviews_gained": null,
    "store_url": "https://store.steampowered.com/app/1970220/"
+  },
+  {
+   "appid": "1959420",
+   "days_since_release": 5,
+   "genres": [
+    "액션",
+    "어드벤처",
+    "무료 플레이"
+   ],
+   "is_free": true,
+   "is_new_release": false,
+   "median_minutes": 0,
+   "name": "Tugboat's Boneventure",
+   "owners": "0 .. 20,000",
+   "pct_change": null,
+   "players": null,
+   "positive_rate": 96.0,
+   "price": "",
+   "reviews": 125,
+   "reviews_gained": null,
+   "store_url": "https://store.steampowered.com/app/1959420/"
   },
   {
    "appid": "5578650",
