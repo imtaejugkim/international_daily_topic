@@ -1,0 +1,38 @@
+{
+ "counter": "오늘 브리프는 신뢰도가 낮다. 태그 표본이 작거나 오염돼 있고(Survival 93%, Roguelite 5개), surging은 비어 있으며, upcoming_watch는 앱 ID만 있고 이름·출시일이 없다. young_and_noticed 두 개 중 ROB RUN(무료 MMO, 리뷰 18만, 긍정 49.8%)은 재현 가능한 사례가 아니라 제외했다. Dawn Apart도 미집계 때문에 증가 속도를 모른다.",
+ "date": "2026-12-17",
+ "direction": "",
+ "genres": [
+  {
+   "note": "표본 18개로 작다. 상위 목록이 Slay the Spire·Balatro 등 오래된 게임이라 '최근 출시' 집계가 맞는지 의심된다. 열려 있어 보이나 단정 불가.",
+   "numbers": "최근 측정 18개 중 14개가 리뷰 50개 돌파 (77.8%)",
+   "price": "중앙 ₩15,990 · 중앙 플레이 약 15시간",
+   "tag": "Roguelike Deckbuilder",
+   "verdict": "unclear"
+  },
+  {
+   "note": "93%는 비현실적으로 높다. 상위가 PUBG·Rust·Wallpaper Engine이라 태그/표본이 오염된 것으로 보인다. 신뢰하지 마라.",
+   "numbers": "최근 측정 398개 중 370개가 리뷰 50개 돌파 (93.0%)",
+   "price": "중앙 ₩19,990 · 중앙 플레이 약 7시간",
+   "tag": "Survival",
+   "verdict": "unclear"
+  },
+  {
+   "note": "표본 5개, 그중 GTA IV·FlatOut 2가 있다. 이 태그는 판정할 수 없다.",
+   "numbers": "측정 5개 중 4개 돌파 (80%)",
+   "price": "중앙 ₩19,990 · 중앙 플레이 약 4시간",
+   "tag": "Roguelite",
+   "verdict": "unclear"
+  }
+ ],
+ "watch": [
+  {
+   "facts": "₩21,500 · 출시 29일 · 리뷰 279 (긍정 65.2%) · 중앙 플레이 약 3시간",
+   "genre_odds": "자동화/콜로니 계열 성공률은 오늘 데이터에 없음 (확인 못 함)",
+   "name": "Dawn Apart (돈 어파트)",
+   "url": "https://store.steampowered.com/app/1866300/",
+   "what": "우주 식민지 + 공장 자동화 샌드박스. 파괴 가능한 환경에서 채굴·자동화·방어를 하는 얼리 액세스 게임 (검색으로 확인).",
+   "why": "출시 29일에 리뷰 279개. 소유자 추정은 0~2만이라 작은 팀이 리뷰 50개를 크게 넘긴 사례다. 다만 일별 증가량은 어제 데이터가 비어 있어 확인 못 함."
+  }
+ ]
+}
