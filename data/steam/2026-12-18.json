@@ -1,0 +1,1975 @@
+{
+ "collected_at": "2026-12-18T13:06:50+09:00",
+ "date": "2026-12-18",
+ "featured": {
+  "coming_soon": [
+   {
+    "appid": "5304670",
+    "name": "Cosmic Story Demo"
+   },
+   {
+    "appid": "3896060",
+    "name": "Sea of Conquest: Pirate War"
+   },
+   {
+    "appid": "5681890",
+    "name": "Lumi Demo"
+   },
+   {
+    "appid": "5237210",
+    "name": "Tamer Survivors"
+   },
+   {
+    "appid": "5052200",
+    "name": "Never Stop Climbing"
+   },
+   {
+    "appid": "4959710",
+    "name": "Duck Shoot Demo"
+   },
+   {
+    "appid": "5513860",
+    "name": "The Fall Demo"
+   },
+   {
+    "appid": "5476140",
+    "name": "KALAT"
+   },
+   {
+    "appid": "3896560",
+    "name": "BLOODSONG: ECLIPSED!"
+   },
+   {
+    "appid": "5274950",
+    "name": "AeternoBlade II : Infinity TH-Golden Blossom"
+   }
+  ],
+  "new_releases": [
+   {
+    "appid": "5484800",
+    "name": "HOMELESS 1999"
+   },
+   {
+    "appid": "4702750",
+    "name": "Tuxedo"
+   },
+   {
+    "appid": "4381530",
+    "name": "Space Slinger"
+   },
+   {
+    "appid": "5422920",
+    "name": "World of Two Worlds"
+   },
+   {
+    "appid": "5608650",
+    "name": "我在异界当祭品"
+   },
+   {
+    "appid": "3651540",
+    "name": "회사원의 엿보기"
+   },
+   {
+    "appid": "5312840",
+    "name": "회사원의 엿보기 - Soundtrack"
+   },
+   {
+    "appid": "5312660",
+    "name": "회사원의 엿보기 - Artbook"
+   },
+   {
+    "appid": "4702440",
+    "name": "Sunder"
+   },
+   {
+    "appid": "5111250",
+    "name": "Rapid Fire Girls - 동물 귀 -"
+   },
+   {
+    "appid": "804280",
+    "name": "Starwake"
+   },
+   {
+    "appid": "5261300",
+    "name": "Wind and Cannon"
+   },
+   {
+    "appid": "4637120",
+    "name": "Age of Magellan: Sail the entire Planet"
+   },
+   {
+    "appid": "5642660",
+    "name": "큐피드의 화살"
+   },
+   {
+    "appid": "3213350",
+    "name": "Brownie's Adventure: The Final Resolution"
+   },
+   {
+    "appid": "4442220",
+    "name": "The Altar Boy Adventures"
+   },
+   {
+    "appid": "5582790",
+    "name": "Competition"
+   },
+   {
+    "appid": "3074570",
+    "name": "Keena the VoidSlayer"
+   },
+   {
+    "appid": "5150270",
+    "name": "Deal Me In"
+   },
+   {
+    "appid": "4971340",
+    "name": "Wardwell"
+   },
+   {
+    "appid": "4606910",
+    "name": "Archa"
+   },
+   {
+    "appid": "5581730",
+    "name": "Phantom Shapes"
+   },
+   {
+    "appid": "5116420",
+    "name": "Dirty Derby"
+   },
+   {
+    "appid": "5614600",
+    "name": "Pull the Weeds"
+   },
+   {
+    "appid": "4424050",
+    "name": "Throw a Barrel Down a Hill"
+   },
+   {
+    "appid": "5534500",
+    "name": "Corvy"
+   },
+   {
+    "appid": "5605960",
+    "name": "The Artisan of Glimmith - Lunar Lights"
+   },
+   {
+    "appid": "5448020",
+    "name": "The End of Magic"
+   },
+   {
+    "appid": "5488050",
+    "name": "Burning Mountain and Sea: Kunlun Mirror Array"
+   },
+   {
+    "appid": "4909910",
+    "name": "Monotony Idle"
+   }
+  ],
+  "specials": [
+   {
+    "appid": "1245620",
+    "name": "ELDEN RING"
+   },
+   {
+    "appid": "1086940",
+    "name": "Baldur's Gate 3"
+   },
+   {
+    "appid": "2358720",
+    "name": "검은 신화: 오공"
+   },
+   {
+    "appid": "814380",
+    "name": "Sekiro™: Shadows Die Twice - GOTY Edition"
+   },
+   {
+    "appid": "1091500",
+    "name": "Cyberpunk 2077"
+   },
+   {
+    "appid": "3321460",
+    "name": "붉은사막 Enhanced"
+   },
+   {
+    "appid": "413150",
+    "name": "Stardew Valley"
+   },
+   {
+    "appid": "4530370",
+    "name": "Football Manager 27"
+   },
+   {
+    "appid": "1903340",
+    "name": "클레르 옵스퀴르: 33 원정대"
+   },
+   {
+    "appid": "3357650",
+    "name": "PRAGMATA"
+   }
+  ],
+  "top_sellers": [
+   {
+    "appid": "5684650",
+    "name": "DJMAX RESPECT V - V STAGE PACK"
+   },
+   {
+    "appid": "24542",
+    "name": "DELUXE EDITION - DJMAX RESPECT V"
+   },
+   {
+    "appid": "4435490",
+    "name": "Call of Duty®: Modern Warfare® 4"
+   },
+   {
+    "appid": "1245620",
+    "name": "ELDEN RING"
+   },
+   {
+    "appid": "3651540",
+    "name": "회사원의 엿보기"
+   },
+   {
+    "appid": "4530370",
+    "name": "Football Manager 27"
+   },
+   {
+    "appid": "110168",
+    "name": "V STAGE EDITION - DJMAX RESPECT V"
+   },
+   {
+    "appid": "1086940",
+    "name": "Baldur's Gate 3"
+   },
+   {
+    "appid": "2358720",
+    "name": "검은 신화: 오공"
+   },
+   {
+    "appid": "5533390",
+    "name": "프리스타일 풋볼 2 : 월드 클래스 4 - 선수 패스"
+   }
+  ]
+ },
+ "new_release_ids": [
+  "5476140",
+  "5604510",
+  "5484800",
+  "4134940",
+  "5662380",
+  "5374100",
+  "5662290",
+  "4702750",
+  "5004800",
+  "4381530",
+  "5183150",
+  "5234240",
+  "5422920",
+  "5415150",
+  "5608650",
+  "4707190",
+  "5476890",
+  "4702440",
+  "804280",
+  "4939750",
+  "5577210",
+  "5261300",
+  "5048000",
+  "4637120",
+  "5475760",
+  "4787480",
+  "3213350",
+  "5442200",
+  "4442220",
+  "5582790",
+  "5640040",
+  "5420270",
+  "3074570",
+  "4041410",
+  "5150270",
+  "4971340",
+  "5531080",
+  "4309460",
+  "5070060",
+  "4606910",
+  "5581730",
+  "5116420",
+  "5614600",
+  "4424050",
+  "4663170",
+  "5560320",
+  "3230210",
+  "5231350",
+  "5659520",
+  "5448020",
+  "5488050",
+  "5049520",
+  "4909910",
+  "5633010",
+  "5480410",
+  "5033600",
+  "4856230",
+  "5066440",
+  "5455490",
+  "5521190",
+  "5265330",
+  "5407780",
+  "5503120",
+  "4430290",
+  "5450980",
+  "5190820",
+  "5646220",
+  "5346440",
+  "4849900",
+  "4522670",
+  "5277580",
+  "4145560",
+  "5650170",
+  "5563200",
+  "5624320",
+  "5356430",
+  "5438330",
+  "4597910",
+  "4075210",
+  "5682110",
+  "5044050",
+  "4877120",
+  "5557460",
+  "5077600",
+  "5623770",
+  "2826540",
+  "5652040",
+  "3393780",
+  "5244330",
+  "5527970",
+  "5655870",
+  "4989850",
+  "4014180",
+  "5519180",
+  "5300110",
+  "4034390",
+  "2480840",
+  "3369440",
+  "5526680",
+  "5562740"
+ ],
+ "players": {
+  "1030300": 32894,
+  "105600": 20673,
+  "108600": 28849,
+  "1086940": 30241,
+  "1091500": 36824,
+  "1142710": 13770,
+  "1144200": 6770,
+  "1172470": 55882,
+  "1174180": 33151,
+  "1203220": 9957,
+  "1222670": 18997,
+  "1245620": 18727,
+  "1281930": 12729,
+  "1304930": 9137,
+  "1329410": 4434,
+  "1364780": 12503,
+  "1366800": 29035,
+  "1449850": 10538,
+  "1623730": 39395,
+  "1665460": 13709,
+  "1808500": 28130,
+  "1818450": 7777,
+  "1867240": 25351,
+  "1903340": 3156,
+  "1905180": 14096,
+  "1938090": 61321,
+  "1973530": 41581,
+  "2073620": 9679,
+  "2073850": 11852,
+  "221100": 20174,
+  "2246340": 17117,
+  "2272360": 13805,
+  "227300": 10427,
+  "2300320": 9578,
+  "230410": 66641,
+  "2357570": 44360,
+  "2358720": 5223,
+  "236390": 44676,
+  "2399830": 22704,
+  "244210": 5538,
+  "2483190": 8757,
+  "2507950": 29742,
+  "250900": 21535,
+  "251570": 13959,
+  "252490": 57877,
+  "252950": 18991,
+  "261550": 19403,
+  "2694490": 319918,
+  "271590": 25697,
+  "2767030": 68189,
+  "2807960": 15912,
+  "284160": 14023,
+  "2868840": 66205,
+  "289070": 20052,
+  "291550": 10125,
+  "292030": 11227,
+  "294100": 20300,
+  "3074570": 2,
+  "3213350": 1,
+  "322170": 30969,
+  "322330": 18110,
+  "3230210": 1,
+  "3240220": 41027,
+  "3241660": 14978,
+  "3321460": 8999,
+  "3357650": 1169,
+  "3393110": 59017,
+  "3405690": 11291,
+  "3419430": 188958,
+  "3513350": 4568,
+  "3527290": 9341,
+  "359550": 68140,
+  "3651540": 3358,
+  "365670": 12019,
+  "367520": 10268,
+  "3678970": 41438,
+  "381210": 34184,
+  "3932890": 14483,
+  "394360": 18785,
+  "4000": 17229,
+  "4041410": 1,
+  "4080220": 23027,
+  "4115450": 15616,
+  "4126040": 13061,
+  "413150": 38928,
+  "4134940": 7,
+  "4145560": 0,
+  "4150720": 17599,
+  "4162040": 5613,
+  "4262460": 172687,
+  "4309460": 0,
+  "431960": 63312,
+  "4348910": 22326,
+  "438100": 45838,
+  "4381530": 4,
+  "440": 89418,
+  "4424050": 3,
+  "4430290": 5,
+  "4435490": 0,
+  "4442220": 0,
+  "4522670": 324,
+  "4530370": 20682,
+  "4606910": 0,
+  "4637120": 1,
+  "4663170": 0,
+  "4702440": 0,
+  "4702750": 0,
+  "4707190": 393,
+  "4787480": 6,
+  "4849900": 0,
+  "4856230": 14,
+  "489830": 20365,
+  "4909910": 3,
+  "4939750": 1,
+  "4971340": 0,
+  "5004800": 0,
+  "5033600": 0,
+  "5048000": 0,
+  "5049520": 0,
+  "5066440": 0,
+  "5070060": 0,
+  "5111250": 0,
+  "5116420": 1,
+  "5150270": 0,
+  "5183150": 2,
+  "5190820": 18,
+  "5231350": 0,
+  "5234240": 0,
+  "5246700": 10448,
+  "5261300": 2,
+  "5265330": 0,
+  "5277580": 2,
+  "5312660": 0,
+  "5312840": 0,
+  "534380": 8354,
+  "5346440": 179,
+  "5374100": 0,
+  "5407780": 0,
+  "5415150": 0,
+  "5420270": 0,
+  "5422920": 0,
+  "5442200": 3,
+  "5448020": 0,
+  "5450980": 2,
+  "5455490": 0,
+  "5475760": 2,
+  "5476140": 0,
+  "5476890": 0,
+  "5480410": 2,
+  "5484800": 1,
+  "5488050": 0,
+  "550": 30795,
+  "5503120": 1,
+  "5521190": 0,
+  "5531080": 0,
+  "5533390": 0,
+  "5534500": 1,
+  "553850": 33947,
+  "5560320": 2,
+  "5563200": 14,
+  "5577210": 0,
+  "5581730": 0,
+  "5582790": 0,
+  "5604510": 0,
+  "5605960": 0,
+  "5608650": 0,
+  "5614600": 0,
+  "5633010": 0,
+  "5640040": 0,
+  "5642660": 10,
+  "5646220": 0,
+  "5650170": 0,
+  "5659520": 2,
+  "5662290": 0,
+  "5662380": 0,
+  "5684650": 0,
+  "570": 359624,
+  "578080": 170275,
+  "590830": 4650,
+  "594650": 8189,
+  "714010": 2887,
+  "730": 472928,
+  "739630": 9753,
+  "804280": 0,
+  "813780": 14063,
+  "814380": 2833,
+  "892970": 19258,
+  "960090": 9042
+ },
+ "reviews": {
+  "10": {
+   "average_minutes": 9959,
+   "ccu": 12967,
+   "median_minutes": 156,
+   "name": "Counter-Strike",
+   "owners": "20,000,000 .. 50,000,000",
+   "positive": 166260,
+   "price_cents": "999",
+   "reviews": 171450
+  },
+  "1465460": {
+   "average_minutes": 999,
+   "ccu": 537,
+   "median_minutes": 520,
+   "name": "Infection Free Zone",
+   "owners": "500,000 .. 1,000,000",
+   "positive": 13858,
+   "price_cents": "2499",
+   "reviews": 17120
+  },
+  "1540920": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Neonverse Defenders",
+   "owners": "0 .. 20,000",
+   "positive": 6,
+   "price_cents": "749",
+   "reviews": 6
+  },
+  "1552140": {
+   "average_minutes": 27,
+   "ccu": 1,
+   "median_minutes": 27,
+   "name": "Suzukuri Dungeon: Karin in the Mountain",
+   "owners": "20,000 .. 50,000",
+   "positive": 109,
+   "price_cents": "2499",
+   "reviews": 145
+  },
+  "1555310": {
+   "average_minutes": 14,
+   "ccu": 0,
+   "median_minutes": 14,
+   "name": "Castle Constructor",
+   "owners": "0 .. 20,000",
+   "positive": 57,
+   "price_cents": "1199",
+   "reviews": 71
+  },
+  "1566690": {
+   "average_minutes": 1322,
+   "ccu": 56,
+   "median_minutes": 700,
+   "name": "Outpost: Infinity Siege",
+   "owners": "200,000 .. 500,000",
+   "positive": 7629,
+   "price_cents": "1249",
+   "reviews": 11691
+  },
+  "1570450": {
+   "average_minutes": 0,
+   "ccu": 1,
+   "median_minutes": 0,
+   "name": "Artificial Extinction 2",
+   "owners": "20,000 .. 50,000",
+   "positive": 96,
+   "price_cents": "1399",
+   "reviews": 123
+  },
+  "1570760": {
+   "average_minutes": 322,
+   "ccu": 0,
+   "median_minutes": 322,
+   "name": "Variables 2",
+   "owners": "50,000 .. 100,000",
+   "positive": 381,
+   "price_cents": "299",
+   "reviews": 421
+  },
+  "1571190": {
+   "average_minutes": 0,
+   "ccu": 39,
+   "median_minutes": 0,
+   "name": "Royal Revolt II",
+   "owners": "50,000 .. 100,000",
+   "positive": 338,
+   "price_cents": "0",
+   "reviews": 437
+  },
+  "1637320": {
+   "average_minutes": 1625,
+   "ccu": 898,
+   "median_minutes": 324,
+   "name": "Dome Keeper",
+   "owners": "2,000,000 .. 5,000,000",
+   "positive": 18170,
+   "price_cents": "1799",
+   "reviews": 19641
+  },
+  "201790": {
+   "average_minutes": 645,
+   "ccu": 15,
+   "median_minutes": 329,
+   "name": "Orcs Must Die! 2",
+   "owners": "2,000,000 .. 5,000,000",
+   "positive": 11921,
+   "price_cents": "1499",
+   "reviews": 12957
+  },
+  "2055450": {
+   "average_minutes": 0,
+   "ccu": 1,
+   "median_minutes": 0,
+   "name": "Command & Control: Spec Ops (Remastered)",
+   "owners": "0 .. 20,000",
+   "positive": 5,
+   "price_cents": "299",
+   "reviews": 5
+  },
+  "2239150": {
+   "average_minutes": 573,
+   "ccu": 387,
+   "median_minutes": 265,
+   "name": "Thronefall",
+   "owners": "1,000,000 .. 2,000,000",
+   "positive": 22612,
+   "price_cents": "1299",
+   "reviews": 23565
+  },
+  "236110": {
+   "average_minutes": 1530,
+   "ccu": 264,
+   "median_minutes": 204,
+   "name": "Dungeon Defenders II",
+   "owners": "2,000,000 .. 5,000,000",
+   "positive": 17152,
+   "price_cents": "0",
+   "reviews": 22215
+  },
+  "2396130": {
+   "average_minutes": 0,
+   "ccu": 1,
+   "median_minutes": 0,
+   "name": "Australia Did It: End-of-the-World Railway Defense Business",
+   "owners": "20,000 .. 50,000",
+   "positive": 39,
+   "price_cents": "1499",
+   "reviews": 49
+  },
+  "246420": {
+   "average_minutes": 925,
+   "ccu": 607,
+   "median_minutes": 778,
+   "name": "Kingdom Rush  - Tower Defense",
+   "owners": "2,000,000 .. 5,000,000",
+   "positive": 17226,
+   "price_cents": "999",
+   "reviews": 17693
+  },
+  "248390": {
+   "average_minutes": 2361,
+   "ccu": 656,
+   "median_minutes": 1073,
+   "name": "Craft The World",
+   "owners": "500,000 .. 1,000,000",
+   "positive": 13480,
+   "price_cents": "1899",
+   "reviews": 15209
+  },
+  "251570": {
+   "average_minutes": 7741,
+   "ccu": 23470,
+   "median_minutes": 1594,
+   "name": "7 Days to Die",
+   "owners": "5,000,000 .. 10,000,000",
+   "positive": 241532,
+   "price_cents": "2474",
+   "reviews": 277023
+  },
+  "2526880": {
+   "average_minutes": 0,
+   "ccu": 1,
+   "median_minutes": 0,
+   "name": "Defender Bros",
+   "owners": "0 .. 20,000",
+   "positive": 72,
+   "price_cents": "1199",
+   "reviews": 83
+  },
+  "3010690": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Abyssal Station",
+   "owners": "0 .. 20,000",
+   "positive": 0,
+   "price_cents": "1499",
+   "reviews": 0
+  },
+  "306020": {
+   "average_minutes": 1274,
+   "ccu": 120,
+   "median_minutes": 895,
+   "name": "Bloons TD 5",
+   "owners": "1,000,000 .. 2,000,000",
+   "positive": 10287,
+   "price_cents": "999",
+   "reviews": 10862
+  },
+  "313340": {
+   "average_minutes": 829,
+   "ccu": 61,
+   "median_minutes": 132,
+   "name": "Mountain",
+   "owners": "1,000,000 .. 2,000,000",
+   "positive": 11494,
+   "price_cents": "99",
+   "reviews": 12935
+  },
+  "3590": {
+   "average_minutes": 1757,
+   "ccu": 3587,
+   "median_minutes": 661,
+   "name": "Plants vs. Zombies GOTY Edition",
+   "owners": "2,000,000 .. 5,000,000",
+   "positive": 142278,
+   "price_cents": "499",
+   "reviews": 145656
+  },
+  "368230": {
+   "average_minutes": 342,
+   "ccu": 59,
+   "median_minutes": 203,
+   "name": "Kingdom: Classic",
+   "owners": "2,000,000 .. 5,000,000",
+   "positive": 20719,
+   "price_cents": "0",
+   "reviews": 22865
+  },
+  "40970": {
+   "average_minutes": 971,
+   "ccu": 480,
+   "median_minutes": 185,
+   "name": "Stronghold Crusader HD (2012)",
+   "owners": "1,000,000 .. 2,000,000",
+   "positive": 17285,
+   "price_cents": "999",
+   "reviews": 17718
+  },
+  "410900": {
+   "average_minutes": 1025,
+   "ccu": 343,
+   "median_minutes": 435,
+   "name": "Forts",
+   "owners": "500,000 .. 1,000,000",
+   "positive": 19965,
+   "price_cents": "1499",
+   "reviews": 21510
+  },
+  "4178540": {
+   "average_minutes": 0,
+   "ccu": 5,
+   "median_minutes": 0,
+   "name": "END US",
+   "owners": "0 .. 20,000",
+   "positive": 21,
+   "price_cents": "1199",
+   "reviews": 32
+  },
+  "4220070": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Comrade, Secrets Escape!",
+   "owners": "0 .. 20,000",
+   "positive": 19,
+   "price_cents": "999",
+   "reviews": 22
+  },
+  "427520": {
+   "average_minutes": 14082,
+   "ccu": 15364,
+   "median_minutes": 2589,
+   "name": "Factorio",
+   "owners": "5,000,000 .. 10,000,000",
+   "positive": 190230,
+   "price_cents": "3500",
+   "reviews": 194993
+  },
+  "444640": {
+   "average_minutes": 779,
+   "ccu": 226,
+   "median_minutes": 150,
+   "name": "Bloons TD Battles",
+   "owners": "1,000,000 .. 2,000,000",
+   "positive": 26588,
+   "price_cents": "0",
+   "reviews": 29324
+  },
+  "458710": {
+   "average_minutes": 1258,
+   "ccu": 470,
+   "median_minutes": 901,
+   "name": "Kingdom Rush Frontiers - Tower Defense",
+   "owners": "500,000 .. 1,000,000",
+   "positive": 10250,
+   "price_cents": "999",
+   "reviews": 10615
+  },
+  "469600": {
+   "average_minutes": 3307,
+   "ccu": 553,
+   "median_minutes": 617,
+   "name": "Legion TD 2 - Multiplayer Tower Defense",
+   "owners": "1,000,000 .. 2,000,000",
+   "positive": 11077,
+   "price_cents": "2499",
+   "reviews": 12789
+  },
+  "489520": {
+   "average_minutes": 1056,
+   "ccu": 246,
+   "median_minutes": 146,
+   "name": "Minion Masters",
+   "owners": "5,000,000 .. 10,000,000",
+   "positive": 58433,
+   "price_cents": "0",
+   "reviews": 65371
+  },
+  "493900": {
+   "average_minutes": 914,
+   "ccu": 48,
+   "median_minutes": 294,
+   "name": "Dungeons 3",
+   "owners": "1,000,000 .. 2,000,000",
+   "positive": 11901,
+   "price_cents": "2999",
+   "reviews": 12685
+  },
+  "5547610": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Survivor Town",
+   "owners": "0 .. 20,000",
+   "positive": 110,
+   "price_cents": "499",
+   "reviews": 110
+  },
+  "5553910": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "ExcessiveFirepower",
+   "owners": "0 .. 20,000",
+   "positive": 7,
+   "price_cents": "719",
+   "reviews": 8
+  },
+  "5567360": {
+   "average_minutes": 0,
+   "ccu": 14,
+   "median_minutes": 0,
+   "name": "Summonforge: Idle RPG",
+   "owners": "0 .. 20,000",
+   "positive": 22,
+   "price_cents": "0",
+   "reviews": 30
+  },
+  "5578700": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Nobody Watching",
+   "owners": "0 .. 20,000",
+   "positive": 3,
+   "price_cents": "0",
+   "reviews": 4
+  },
+  "5581480": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Heroes of the Forgotten Land",
+   "owners": "0 .. 20,000",
+   "positive": 3,
+   "price_cents": "399",
+   "reviews": 3
+  },
+  "5591660": {
+   "average_minutes": 0,
+   "ccu": 0,
+   "median_minutes": 0,
+   "name": "Final Kastle",
+   "owners": "0 .. 20,000",
+   "positive": 0,
+   "price_cents": "999",
+   "reviews": 0
+  },
+  "569480": {
+   "average_minutes": 838,
+   "ccu": 356,
+   "median_minutes": 421,
+   "name": "Kingdoms and Castles",
+   "owners": "1,000,000 .. 2,000,000",
+   "positive": 28652,
+   "price_cents": "999",
+   "reviews": 30624
+  },
+  "570": {
+   "average_minutes": 65958,
+   "ccu": 767282,
+   "median_minutes": 2401,
+   "name": "Dota 2",
+   "owners": "200,000,000 .. 500,000,000",
+   "positive": 2289046,
+   "price_cents": "0",
+   "reviews": 2850947
+  },
+  "644930": {
+   "average_minutes": 6608,
+   "ccu": 2553,
+   "median_minutes": 1589,
+   "name": "They Are Billions",
+   "owners": "2,000,000 .. 5,000,000",
+   "positive": 39601,
+   "price_cents": "2249",
+   "reviews": 46547
+  },
+  "65800": {
+   "average_minutes": 2481,
+   "ccu": 134,
+   "median_minutes": 710,
+   "name": "Dungeon Defenders",
+   "owners": "1,000,000 .. 2,000,000",
+   "positive": 11432,
+   "price_cents": "1499",
+   "reviews": 12290
+  },
+  "669330": {
+   "average_minutes": 3990,
+   "ccu": 1652,
+   "median_minutes": 868,
+   "name": "Mechabellum",
+   "owners": "1,000,000 .. 2,000,000",
+   "positive": 15752,
+   "price_cents": "749",
+   "reviews": 18703
+  },
+  "688420": {
+   "average_minutes": 597,
+   "ccu": 71,
+   "median_minutes": 285,
+   "name": "Bad North: Jotunn Edition",
+   "owners": "500,000 .. 1,000,000",
+   "positive": 11878,
+   "price_cents": "299",
+   "reviews": 12668
+  },
+  "701160": {
+   "average_minutes": 1370,
+   "ccu": 2904,
+   "median_minutes": 720,
+   "name": "Kingdom Two Crowns",
+   "owners": "2,000,000 .. 5,000,000",
+   "positive": 30454,
+   "price_cents": "399",
+   "reviews": 33838
+  },
+  "780310": {
+   "average_minutes": 1334,
+   "ccu": 1063,
+   "median_minutes": 727,
+   "name": "The Riftbreaker",
+   "owners": "1,000,000 .. 2,000,000",
+   "positive": 20422,
+   "price_cents": "749",
+   "reviews": 22514
+  },
+  "858820": {
+   "average_minutes": 866,
+   "ccu": 85,
+   "median_minutes": 492,
+   "name": "Tribes of Midgard",
+   "owners": "2,000,000 .. 5,000,000",
+   "positive": 13400,
+   "price_cents": "499",
+   "reviews": 17531
+  },
+  "960090": {
+   "average_minutes": 4237,
+   "ccu": 10499,
+   "median_minutes": 1337,
+   "name": "Bloons TD 6",
+   "owners": "5,000,000 .. 10,000,000",
+   "positive": 347478,
+   "price_cents": "489",
+   "reviews": 357355
+  }
+ },
+ "tag_members": {
+  "Action Roguelike": [],
+  "Auto Battler": [],
+  "Tower Defense": [
+   "10",
+   "1465460",
+   "1540920",
+   "1552140",
+   "1555310",
+   "1566690",
+   "1570450",
+   "1570760",
+   "1571190",
+   "1637320",
+   "201790",
+   "2055450",
+   "2239150",
+   "236110",
+   "2396130",
+   "246420",
+   "248390",
+   "251570",
+   "2526880",
+   "3010690",
+   "306020",
+   "313340",
+   "3590",
+   "368230",
+   "40970",
+   "410900",
+   "4178540",
+   "4220070",
+   "427520",
+   "444640",
+   "458710",
+   "469600",
+   "489520",
+   "493900",
+   "5547610",
+   "5553910",
+   "5567360",
+   "5578700",
+   "5581480",
+   "5591660",
+   "569480",
+   "570",
+   "644930",
+   "65800",
+   "669330",
+   "688420",
+   "701160",
+   "780310",
+   "858820",
+   "960090"
+  ],
+  "Turn-Based Tactics": []
+ },
+ "tag_releases": {
+  "Action Roguelike": [
+   "4381530",
+   "5261300",
+   "5623770",
+   "3393780",
+   "5362260",
+   "5647880",
+   "2423280",
+   "5590990",
+   "5663500",
+   "5503480",
+   "5641410",
+   "1872870",
+   "5630540",
+   "5663190",
+   "1077460",
+   "4234750",
+   "5007320",
+   "5475220",
+   "5400270",
+   "5068550",
+   "5630450",
+   "5169450",
+   "5121490",
+   "4134240",
+   "5491580",
+   "4977470",
+   "5581690",
+   "2864660",
+   "5616260",
+   "5097660",
+   "4754300",
+   "5067810",
+   "3373610",
+   "5013780",
+   "2711210",
+   "4616970",
+   "5439210",
+   "2920990",
+   "5118650",
+   "3954930",
+   "5450550",
+   "4460050",
+   "5546570",
+   "4463630",
+   "5606290",
+   "4101300",
+   "5582000",
+   "4150110",
+   "5606700",
+   "4256930"
+  ],
+  "Auto Battler": [
+   "5503120",
+   "4535810",
+   "5537500",
+   "5054210",
+   "5007320",
+   "5659420",
+   "5174820",
+   "5498810",
+   "5658960",
+   "5556890",
+   "5120270",
+   "5118650",
+   "4916420",
+   "4464400",
+   "5450820",
+   "5650680",
+   "5583160",
+   "5019200",
+   "4897290",
+   "5616350",
+   "4313350",
+   "4663670",
+   "5627370",
+   "5190290",
+   "5303380",
+   "5375270",
+   "5650750",
+   "5694330",
+   "4867690",
+   "5568730",
+   "4152680",
+   "5495370",
+   "4898690",
+   "5640750",
+   "5499400",
+   "5255290",
+   "4549240",
+   "4994640",
+   "5639130",
+   "2593060",
+   "5252060",
+   "5076460",
+   "5094230",
+   "5577970",
+   "3164960",
+   "5585140",
+   "3833200",
+   "4704420",
+   "2116060",
+   "5220120"
+  ],
+  "Tower Defense": [
+   "5662380",
+   "5374100",
+   "2826540",
+   "5526680",
+   "5362260",
+   "5174820",
+   "5498810",
+   "5658960",
+   "5467510",
+   "5616260",
+   "4753720",
+   "4878650",
+   "2711210",
+   "5374140",
+   "4602390",
+   "5530830",
+   "5256110",
+   "3405230",
+   "5648780",
+   "5587990",
+   "5583160",
+   "5645390",
+   "5019200",
+   "4897290",
+   "4690580",
+   "4663670",
+   "5639390",
+   "5063170",
+   "5035770",
+   "5499150",
+   "5627370",
+   "5542930",
+   "5497770",
+   "5375740",
+   "5650750",
+   "3954570",
+   "4867690",
+   "5568730",
+   "5419080",
+   "1426870",
+   "4042610",
+   "5576470",
+   "5616060",
+   "5523510",
+   "4898690",
+   "5499400",
+   "5255290",
+   "2451080",
+   "5565330",
+   "4457900"
+  ],
+  "Turn-Based Tactics": [
+   "5608650",
+   "5476890",
+   "804280",
+   "5563200",
+   "4382760",
+   "4290690",
+   "5483290",
+   "5482660",
+   "5166930",
+   "4916510",
+   "4876600",
+   "5659420",
+   "5538800",
+   "5665880",
+   "5049900",
+   "5627550",
+   "5400300",
+   "5546650",
+   "5579270",
+   "4464400",
+   "5450820",
+   "5472740",
+   "5650680",
+   "5715010",
+   "3466250",
+   "4513660",
+   "3702190",
+   "5401340",
+   "5039570",
+   "5397070",
+   "5641980",
+   "5481490",
+   "5604700",
+   "5259970",
+   "2064310",
+   "4609270",
+   "4682090",
+   "4683730",
+   "4226410",
+   "5620200",
+   "5142730",
+   "5625200",
+   "5590270",
+   "5602330",
+   "5404620",
+   "5426820",
+   "5636150",
+   "4294030",
+   "4832340",
+   "2971390"
+  ]
+ },
+ "tag_totals": {
+  "Action Roguelike": 7281,
+  "Auto Battler": 2113,
+  "Tower Defense": 3722,
+  "Turn-Based Tactics": 6318
+ },
+ "top_played": [
+  {
+   "appid": "730",
+   "last_week_rank": 1,
+   "peak_in_game": 1178163,
+   "rank": 1
+  },
+  {
+   "appid": "570",
+   "last_week_rank": 2,
+   "peak_in_game": 769697,
+   "rank": 2
+  },
+  {
+   "appid": "578080",
+   "last_week_rank": 3,
+   "peak_in_game": 824845,
+   "rank": 3
+  },
+  {
+   "appid": "2694490",
+   "last_week_rank": 57,
+   "peak_in_game": 524868,
+   "rank": 4
+  },
+  {
+   "appid": "431960",
+   "last_week_rank": 4,
+   "peak_in_game": 106180,
+   "rank": 5
+  },
+  {
+   "appid": "4262460",
+   "last_week_rank": 5,
+   "peak_in_game": 368985,
+   "rank": 6
+  },
+  {
+   "appid": "1422450",
+   "last_week_rank": 6,
+   "peak_in_game": 182991,
+   "rank": 7
+  },
+  {
+   "appid": "1172470",
+   "last_week_rank": 7,
+   "peak_in_game": 191504,
+   "rank": 8
+  },
+  {
+   "appid": "2868840",
+   "last_week_rank": 9,
+   "peak_in_game": 108059,
+   "rank": 9
+  },
+  {
+   "appid": "236390",
+   "last_week_rank": 13,
+   "peak_in_game": 97588,
+   "rank": 10
+  },
+  {
+   "appid": "359550",
+   "last_week_rank": 12,
+   "peak_in_game": 78314,
+   "rank": 11
+  },
+  {
+   "appid": "230410",
+   "last_week_rank": 10,
+   "peak_in_game": 85094,
+   "rank": 12
+  },
+  {
+   "appid": "1938090",
+   "last_week_rank": 14,
+   "peak_in_game": 66572,
+   "rank": 13
+  },
+  {
+   "appid": "2767030",
+   "last_week_rank": 19,
+   "peak_in_game": 69753,
+   "rank": 14
+  },
+  {
+   "appid": "1973530",
+   "last_week_rank": 11,
+   "peak_in_game": 79313,
+   "rank": 15
+  },
+  {
+   "appid": "381210",
+   "last_week_rank": 15,
+   "peak_in_game": 48845,
+   "rank": 16
+  },
+  {
+   "appid": "322170",
+   "last_week_rank": 20,
+   "peak_in_game": 49767,
+   "rank": 17
+  },
+  {
+   "appid": "3240220",
+   "last_week_rank": 17,
+   "peak_in_game": 96298,
+   "rank": 18
+  },
+  {
+   "appid": "2357570",
+   "last_week_rank": 16,
+   "peak_in_game": 50341,
+   "rank": 19
+  },
+  {
+   "appid": "553850",
+   "last_week_rank": 22,
+   "peak_in_game": 46675,
+   "rank": 20
+  },
+  {
+   "appid": "4150720",
+   "last_week_rank": 8,
+   "peak_in_game": 39718,
+   "rank": 21
+  },
+  {
+   "appid": "1030300",
+   "last_week_rank": 46,
+   "peak_in_game": 53964,
+   "rank": 22
+  },
+  {
+   "appid": "252490",
+   "last_week_rank": 24,
+   "peak_in_game": 111016,
+   "rank": 23
+  },
+  {
+   "appid": "440",
+   "last_week_rank": 23,
+   "peak_in_game": 119528,
+   "rank": 24
+  },
+  {
+   "appid": "1091500",
+   "last_week_rank": 18,
+   "peak_in_game": 50865,
+   "rank": 25
+  },
+  {
+   "appid": "1174180",
+   "last_week_rank": 21,
+   "peak_in_game": 54277,
+   "rank": 26
+  },
+  {
+   "appid": "250900",
+   "last_week_rank": 25,
+   "peak_in_game": 33348,
+   "rank": 27
+  },
+  {
+   "appid": "413150",
+   "last_week_rank": 26,
+   "peak_in_game": 60369,
+   "rank": 28
+  },
+  {
+   "appid": "105600",
+   "last_week_rank": 29,
+   "peak_in_game": 30819,
+   "rank": 29
+  },
+  {
+   "appid": "438100",
+   "last_week_rank": 28,
+   "peak_in_game": 52966,
+   "rank": 30
+  },
+  {
+   "appid": "271590",
+   "last_week_rank": 27,
+   "peak_in_game": 66372,
+   "rank": 31
+  },
+  {
+   "appid": "284160",
+   "last_week_rank": 50,
+   "peak_in_game": 31118,
+   "rank": 32
+  },
+  {
+   "appid": "227300",
+   "last_week_rank": 31,
+   "peak_in_game": 40099,
+   "rank": 33
+  },
+  {
+   "appid": "4080220",
+   "last_week_rank": 30,
+   "peak_in_game": 53603,
+   "rank": 34
+  },
+  {
+   "appid": "1623730",
+   "last_week_rank": 71,
+   "peak_in_game": 67422,
+   "rank": 35
+  },
+  {
+   "appid": "2507950",
+   "last_week_rank": 32,
+   "peak_in_game": 80504,
+   "rank": 36
+  },
+  {
+   "appid": "550",
+   "last_week_rank": 35,
+   "peak_in_game": 26812,
+   "rank": 37
+  },
+  {
+   "appid": "3393110",
+   "last_week_rank": 36,
+   "peak_in_game": 95113,
+   "rank": 38
+  },
+  {
+   "appid": "3241660",
+   "last_week_rank": 43,
+   "peak_in_game": 27238,
+   "rank": 39
+  },
+  {
+   "appid": "108600",
+   "last_week_rank": 37,
+   "peak_in_game": 40359,
+   "rank": 40
+  },
+  {
+   "appid": "2807960",
+   "last_week_rank": 34,
+   "peak_in_game": 23145,
+   "rank": 41
+  },
+  {
+   "appid": "322330",
+   "last_week_rank": 39,
+   "peak_in_game": 40793,
+   "rank": 42
+  },
+  {
+   "appid": "252950",
+   "last_week_rank": 47,
+   "peak_in_game": 29420,
+   "rank": 43
+  },
+  {
+   "appid": "1808500",
+   "last_week_rank": 38,
+   "peak_in_game": 40104,
+   "rank": 44
+  },
+  {
+   "appid": "4115450",
+   "last_week_rank": 33,
+   "peak_in_game": 50798,
+   "rank": 45
+  },
+  {
+   "appid": "1086940",
+   "last_week_rank": 45,
+   "peak_in_game": 36468,
+   "rank": 46
+  },
+  {
+   "appid": "394360",
+   "last_week_rank": 49,
+   "peak_in_game": 36003,
+   "rank": 47
+  },
+  {
+   "appid": "1203220",
+   "last_week_rank": 41,
+   "peak_in_game": 52010,
+   "rank": 48
+  },
+  {
+   "appid": "4000",
+   "last_week_rank": 54,
+   "peak_in_game": 27938,
+   "rank": 49
+  },
+  {
+   "appid": "1364780",
+   "last_week_rank": 64,
+   "peak_in_game": 39551,
+   "rank": 50
+  },
+  {
+   "appid": "1665460",
+   "last_week_rank": 51,
+   "peak_in_game": 25071,
+   "rank": 51
+  },
+  {
+   "appid": "1449850",
+   "last_week_rank": 48,
+   "peak_in_game": 18921,
+   "rank": 52
+  },
+  {
+   "appid": "1867240",
+   "last_week_rank": 52,
+   "peak_in_game": 37458,
+   "rank": 53
+  },
+  {
+   "appid": "2246340",
+   "last_week_rank": 76,
+   "peak_in_game": 38242,
+   "rank": 54
+  },
+  {
+   "appid": "3419430",
+   "last_week_rank": 42,
+   "peak_in_game": 211267,
+   "rank": 55
+  },
+  {
+   "appid": "4348910",
+   "last_week_rank": 63,
+   "peak_in_game": 46164,
+   "rank": 56
+  },
+  {
+   "appid": "1905180",
+   "last_week_rank": 56,
+   "peak_in_game": 30055,
+   "rank": 57
+  },
+  {
+   "appid": "2483190",
+   "last_week_rank": 60,
+   "peak_in_game": 21141,
+   "rank": 58
+  },
+  {
+   "appid": "292030",
+   "last_week_rank": 75,
+   "peak_in_game": 25397,
+   "rank": 59
+  },
+  {
+   "appid": "489830",
+   "last_week_rank": 55,
+   "peak_in_game": 26834,
+   "rank": 60
+  },
+  {
+   "appid": "4530370",
+   "last_week_rank": 58,
+   "peak_in_game": 55844,
+   "rank": 61
+  },
+  {
+   "appid": "1222670",
+   "last_week_rank": 61,
+   "peak_in_game": 25295,
+   "rank": 62
+  },
+  {
+   "appid": "3405690",
+   "last_week_rank": 59,
+   "peak_in_game": 19014,
+   "rank": 63
+  },
+  {
+   "appid": "1245620",
+   "last_week_rank": 65,
+   "peak_in_game": 24342,
+   "rank": 64
+  },
+  {
+   "appid": "261550",
+   "last_week_rank": 85,
+   "peak_in_game": 40959,
+   "rank": 65
+  },
+  {
+   "appid": "291550",
+   "last_week_rank": 66,
+   "peak_in_game": 13813,
+   "rank": 66
+  },
+  {
+   "appid": "1366800",
+   "last_week_rank": 62,
+   "peak_in_game": 41659,
+   "rank": 67
+  },
+  {
+   "appid": "2272360",
+   "last_week_rank": 40,
+   "peak_in_game": 21283,
+   "rank": 68
+  },
+  {
+   "appid": "289070",
+   "last_week_rank": 74,
+   "peak_in_game": 30691,
+   "rank": 69
+  },
+  {
+   "appid": "221100",
+   "last_week_rank": 80,
+   "peak_in_game": 42382,
+   "rank": 70
+  },
+  {
+   "appid": "892970",
+   "last_week_rank": 68,
+   "peak_in_game": 29664,
+   "rank": 71
+  },
+  {
+   "appid": "1281930",
+   "last_week_rank": 79,
+   "peak_in_game": 22370,
+   "rank": 72
+  },
+  {
+   "appid": "4126040",
+   "last_week_rank": 73,
+   "peak_in_game": 18213,
+   "rank": 73
+  },
+  {
+   "appid": "294100",
+   "last_week_rank": 78,
+   "peak_in_game": 28149,
+   "rank": 74
+  },
+  {
+   "appid": "2399830",
+   "last_week_rank": 114,
+   "peak_in_game": 31953,
+   "rank": 75
+  },
+  {
+   "appid": "960090",
+   "last_week_rank": 69,
+   "peak_in_game": 10546,
+   "rank": 76
+  },
+  {
+   "appid": "367520",
+   "last_week_rank": 92,
+   "peak_in_game": 17006,
+   "rank": 77
+  },
+  {
+   "appid": "3513350",
+   "last_week_rank": 86,
+   "peak_in_game": 7109,
+   "rank": 78
+  },
+  {
+   "appid": "739630",
+   "last_week_rank": 72,
+   "peak_in_game": 13868,
+   "rank": 79
+  },
+  {
+   "appid": "594650",
+   "last_week_rank": 81,
+   "peak_in_game": 28585,
+   "rank": 80
+  },
+  {
+   "appid": "244210",
+   "last_week_rank": 87,
+   "peak_in_game": 12674,
+   "rank": 81
+  },
+  {
+   "appid": "2300320",
+   "last_week_rank": 83,
+   "peak_in_game": 33417,
+   "rank": 82
+  },
+  {
+   "appid": "3678970",
+   "last_week_rank": 67,
+   "peak_in_game": 52936,
+   "rank": 83
+  },
+  {
+   "appid": "1818450",
+   "last_week_rank": 89,
+   "peak_in_game": 36977,
+   "rank": 84
+  },
+  {
+   "appid": "2073850",
+   "last_week_rank": 100,
+   "peak_in_game": 14701,
+   "rank": 85
+  },
+  {
+   "appid": "4162040",
+   "last_week_rank": 77,
+   "peak_in_game": 7524,
+   "rank": 86
+  },
+  {
+   "appid": "813780",
+   "last_week_rank": 90,
+   "peak_in_game": 19783,
+   "rank": 87
+  },
+  {
+   "appid": "1142710",
+   "last_week_rank": 88,
+   "peak_in_game": 21514,
+   "rank": 88
+  },
+  {
+   "appid": "590830",
+   "last_week_rank": -1,
+   "peak_in_game": 6890,
+   "rank": 89
+  },
+  {
+   "appid": "714010",
+   "last_week_rank": 93,
+   "peak_in_game": 5532,
+   "rank": 90
+  },
+  {
+   "appid": "3527290",
+   "last_week_rank": 99,
+   "peak_in_game": 11124,
+   "rank": 91
+  },
+  {
+   "appid": "1304930",
+   "last_week_rank": 82,
+   "peak_in_game": 14482,
+   "rank": 92
+  },
+  {
+   "appid": "251570",
+   "last_week_rank": 96,
+   "peak_in_game": 23585,
+   "rank": 93
+  },
+  {
+   "appid": "2073620",
+   "last_week_rank": 97,
+   "peak_in_game": 22196,
+   "rank": 94
+  },
+  {
+   "appid": "3932890",
+   "last_week_rank": 109,
+   "peak_in_game": 30780,
+   "rank": 95
+  },
+  {
+   "appid": "5246700",
+   "last_week_rank": -1,
+   "peak_in_game": 13330,
+   "rank": 96
+  },
+  {
+   "appid": "1329410",
+   "last_week_rank": 110,
+   "peak_in_game": 12007,
+   "rank": 97
+  },
+  {
+   "appid": "1144200",
+   "last_week_rank": 91,
+   "peak_in_game": 9609,
+   "rank": 98
+  },
+  {
+   "appid": "534380",
+   "last_week_rank": 187,
+   "peak_in_game": 22481,
+   "rank": 99
+  },
+  {
+   "appid": "365670",
+   "last_week_rank": 107,
+   "peak_in_game": 17302,
+   "rank": 100
+  }
+ ],
+ "upcoming_ids": [
+  "5489350",
+  "3399660",
+  "4814120",
+  "5628110",
+  "4935330",
+  "4735330",
+  "1637460",
+  "5558940",
+  "5577160",
+  "4828800",
+  "5456650",
+  "4466430",
+  "5288270",
+  "5288740",
+  "2590240",
+  "4166900",
+  "4239590",
+  "4772980",
+  "5072600",
+  "4502660",
+  "4914960",
+  "5672650",
+  "5183520",
+  "4172060",
+  "3155670",
+  "4388120",
+  "3907570",
+  "3764180",
+  "3230960",
+  "5507440",
+  "5526900",
+  "5099520",
+  "5497210",
+  "5049920",
+  "3558670",
+  "5392270",
+  "5241040",
+  "4413800",
+  "5184500",
+  "4433460",
+  "5128700",
+  "4245560",
+  "4733080",
+  "4029400",
+  "5522040",
+  "5442120",
+  "388860",
+  "4134160",
+  "4661960",
+  "2558300"
+ ]
+}
