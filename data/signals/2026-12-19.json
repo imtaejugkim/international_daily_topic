@@ -1,0 +1,80 @@
+{
+ "compared_against": "2026-12-18",
+ "counted": 0,
+ "date": "2026-12-19",
+ "days_of_history": 31,
+ "note": "noticed_rate 는 그 태그로 최근 출시된 게임 중 리뷰 50개를 넘긴 비율이다. 낮을수록 들어가기 어려운 시장이다. store_total 은 유저가 단 태그라 스팸이 섞여 있으니 분모로 쓰지 마라.",
+ "settled_giants": [],
+ "surging": [],
+ "tag_health": [],
+ "thresholds": {
+  "alive_reviews": 10,
+  "min_reviews": 20,
+  "noticed_reviews": 50,
+  "surge_pct": 25.0
+ },
+ "upcoming_watch": [
+  {
+   "name": "5659500",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5659500/"
+  },
+  {
+   "name": "5128700",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5128700/"
+  },
+  {
+   "name": "3230960",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/3230960/"
+  },
+  {
+   "name": "388860",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/388860/"
+  },
+  {
+   "name": "3907570",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/3907570/"
+  },
+  {
+   "name": "4466430",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4466430/"
+  },
+  {
+   "name": "3764180",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/3764180/"
+  },
+  {
+   "name": "5288740",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5288740/"
+  },
+  {
+   "name": "2590240",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/2590240/"
+  },
+  {
+   "name": "4377440",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4377440/"
+  },
+  {
+   "name": "4843520",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4843520/"
+  },
+  {
+   "name": "5183520",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5183520/"
+  }
+ ],
+ "window": "2026-11-17 ~ 2026-12-19",
+ "young_and_noticed": []
+}
