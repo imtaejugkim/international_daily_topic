@@ -1,0 +1,210 @@
+{
+ "compared_against": "2026-12-21",
+ "counted": 109,
+ "date": "2026-12-22",
+ "days_of_history": 34,
+ "note": "noticed_rate 는 그 태그로 최근 출시된 게임 중 리뷰 50개를 넘긴 비율이다. 낮을수록 들어가기 어려운 시장이다. store_total 은 유저가 단 태그라 스팸이 섞여 있으니 분모로 쓰지 마라.",
+ "settled_giants": [
+  {
+   "name": "Palworld",
+   "pct_change": null,
+   "reviews": 433604
+  },
+  {
+   "name": "Schedule I",
+   "pct_change": null,
+   "reviews": 297480
+  },
+  {
+   "name": "Satisfactory",
+   "pct_change": null,
+   "reviews": 240895
+  },
+  {
+   "name": "Factorio",
+   "pct_change": null,
+   "reviews": 195087
+  },
+  {
+   "name": "Divinity: Original Sin 2 - Definitive Edition",
+   "pct_change": null,
+   "reviews": 182868
+  },
+  {
+   "name": "Yu-Gi-Oh! Master Duel",
+   "pct_change": null,
+   "reviews": 104362
+  },
+  {
+   "name": "Dota Underlords",
+   "pct_change": null,
+   "reviews": 90985
+  },
+  {
+   "name": "Dyson Sphere Program",
+   "pct_change": null,
+   "reviews": 84424
+  }
+ ],
+ "surging": [],
+ "tag_health": [
+  {
+   "alive": 49,
+   "alive_rate": 92.5,
+   "free_share": 7.1,
+   "median_playtime_minutes": 924,
+   "median_price_cents": 1049,
+   "noticed": 42,
+   "noticed_rate": 79.2,
+   "recent_measured": 53,
+   "store_total": 2902,
+   "tag": "Automation",
+   "top": [
+    {
+     "median_minutes": 2807,
+     "name": "Palworld",
+     "owners": "50,000,000 .. 100,000,000",
+     "reviews": 433604
+    },
+    {
+     "median_minutes": 1200,
+     "name": "Schedule I",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 297480
+    },
+    {
+     "median_minutes": 2144,
+     "name": "Satisfactory",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 240895
+    },
+    {
+     "median_minutes": 3487,
+     "name": "Factorio",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 195087
+    },
+    {
+     "median_minutes": 329,
+     "name": "Dota Underlords",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 90985
+    }
+   ]
+  },
+  {
+   "alive": 68,
+   "alive_rate": 90.7,
+   "free_share": 13.8,
+   "median_playtime_minutes": 673,
+   "median_price_cents": 799,
+   "noticed": 58,
+   "noticed_rate": 77.3,
+   "recent_measured": 75,
+   "store_total": 6340,
+   "tag": "Turn-Based Tactics",
+   "top": [
+    {
+     "median_minutes": 2122,
+     "name": "Divinity: Original Sin 2 - Definitive Edition",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 182868
+    },
+    {
+     "median_minutes": 549,
+     "name": "Yu-Gi-Oh! Master Duel",
+     "owners": "20,000,000 .. 50,000,000",
+     "reviews": 104362
+    },
+    {
+     "median_minutes": 329,
+     "name": "Dota Underlords",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 90985
+    },
+    {
+     "median_minutes": 1427,
+     "name": "XCOM 2",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 80827
+    },
+    {
+     "median_minutes": 1254,
+     "name": "Mewgenics",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 66954
+    }
+   ]
+  }
+ ],
+ "thresholds": {
+  "alive_reviews": 10,
+  "min_reviews": 20,
+  "noticed_reviews": 50,
+  "surge_pct": 25.0
+ },
+ "upcoming_watch": [
+  {
+   "name": "4814120",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4814120/"
+  },
+  {
+   "name": "4735330",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4735330/"
+  },
+  {
+   "name": "2411680",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/2411680/"
+  },
+  {
+   "name": "3893230",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/3893230/"
+  },
+  {
+   "name": "2590240",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/2590240/"
+  },
+  {
+   "name": "5664800",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5664800/"
+  },
+  {
+   "name": "4413800",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4413800/"
+  },
+  {
+   "name": "3760980",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/3760980/"
+  },
+  {
+   "name": "4239590",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4239590/"
+  },
+  {
+   "name": "5099520",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5099520/"
+  },
+  {
+   "name": "재의 원정",
+   "release_date": "2026년 12월 22일",
+   "store_url": "https://store.steampowered.com/app/5659500/"
+  },
+  {
+   "name": "Amanita",
+   "release_date": "2026년 12월 22일",
+   "store_url": "https://store.steampowered.com/app/3880050/"
+  }
+ ],
+ "window": "2026-11-17 ~ 2026-12-22",
+ "young_and_noticed": []
+}
