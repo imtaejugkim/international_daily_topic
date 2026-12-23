@@ -1,0 +1,276 @@
+{
+ "compared_against": "2026-12-22",
+ "counted": 101,
+ "date": "2026-12-23",
+ "days_of_history": 35,
+ "note": "noticed_rate 는 그 태그로 최근 출시된 게임 중 리뷰 50개를 넘긴 비율이다. 낮을수록 들어가기 어려운 시장이다. store_total 은 유저가 단 태그라 스팸이 섞여 있으니 분모로 쓰지 마라.",
+ "settled_giants": [
+  {
+   "name": "Undertale",
+   "pct_change": null,
+   "reviews": 316817
+  },
+  {
+   "name": "Vampire Survivors",
+   "pct_change": null,
+   "reviews": 254961
+  },
+  {
+   "name": "Risk of Rain 2",
+   "pct_change": null,
+   "reviews": 244174
+  },
+  {
+   "name": "Slay the Spire",
+   "pct_change": null,
+   "reviews": 194482
+  },
+  {
+   "name": "Balatro",
+   "pct_change": null,
+   "reviews": 164583
+  },
+  {
+   "name": "Inscryption",
+   "pct_change": null,
+   "reviews": 137866
+  },
+  {
+   "name": "DELTARUNE",
+   "pct_change": null,
+   "reviews": 134275
+  },
+  {
+   "name": "NieR:Automata",
+   "pct_change": null,
+   "reviews": 117315
+  }
+ ],
+ "surging": [],
+ "tag_health": [
+  {
+   "alive": 47,
+   "alive_rate": 97.9,
+   "free_share": 25.6,
+   "median_playtime_minutes": 642,
+   "median_price_cents": 899,
+   "noticed": 43,
+   "noticed_rate": 89.6,
+   "recent_measured": 48,
+   "store_total": 3545,
+   "tag": "Deckbuilding",
+   "top": [
+    {
+     "median_minutes": 1494,
+     "name": "Slay the Spire",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 194482
+    },
+    {
+     "median_minutes": 1352,
+     "name": "Balatro",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 164583
+    },
+    {
+     "median_minutes": 704,
+     "name": "Inscryption",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 137866
+    },
+    {
+     "median_minutes": 580,
+     "name": "Yu-Gi-Oh! Master Duel",
+     "owners": "20,000,000 .. 50,000,000",
+     "reviews": 104382
+    },
+    {
+     "median_minutes": 339,
+     "name": "Dota Underlords",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 90988
+    }
+   ]
+  },
+  {
+   "alive": 47,
+   "alive_rate": 90.4,
+   "free_share": 4.8,
+   "median_playtime_minutes": 404,
+   "median_price_cents": 629,
+   "noticed": 42,
+   "noticed_rate": 80.8,
+   "recent_measured": 52,
+   "store_total": 6345,
+   "tag": "Bullet Hell",
+   "top": [
+    {
+     "median_minutes": 317,
+     "name": "Undertale",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 316817
+    },
+    {
+     "median_minutes": 1069,
+     "name": "Vampire Survivors",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 254961
+    },
+    {
+     "median_minutes": 1219,
+     "name": "Risk of Rain 2",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 244174
+    },
+    {
+     "median_minutes": 1190,
+     "name": "DELTARUNE",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 134275
+    },
+    {
+     "median_minutes": 908,
+     "name": "NieR:Automata",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 117315
+    }
+   ]
+  },
+  {
+   "alive": 56,
+   "alive_rate": 94.9,
+   "free_share": 24.4,
+   "median_playtime_minutes": 580,
+   "median_price_cents": 624,
+   "noticed": 45,
+   "noticed_rate": 76.3,
+   "recent_measured": 59,
+   "store_total": 4980,
+   "tag": "Card Game",
+   "top": [
+    {
+     "median_minutes": 1494,
+     "name": "Slay the Spire",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 194482
+    },
+    {
+     "median_minutes": 1352,
+     "name": "Balatro",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 164583
+    },
+    {
+     "median_minutes": 704,
+     "name": "Inscryption",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 137866
+    },
+    {
+     "median_minutes": 580,
+     "name": "Yu-Gi-Oh! Master Duel",
+     "owners": "20,000,000 .. 50,000,000",
+     "reviews": 104382
+    },
+    {
+     "median_minutes": 339,
+     "name": "Dota Underlords",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 90988
+    }
+   ]
+  }
+ ],
+ "thresholds": {
+  "alive_reviews": 10,
+  "min_reviews": 20,
+  "noticed_reviews": 50,
+  "surge_pct": 25.0
+ },
+ "upcoming_watch": [
+  {
+   "name": "4942400",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4942400/"
+  },
+  {
+   "name": "3764180",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/3764180/"
+  },
+  {
+   "name": "4172060",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4172060/"
+  },
+  {
+   "name": "Hit Snooze",
+   "release_date": "2026년 12월 23일",
+   "store_url": "https://store.steampowered.com/app/5405870/"
+  },
+  {
+   "name": "4986590",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4986590/"
+  },
+  {
+   "name": "4021290",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4021290/"
+  },
+  {
+   "name": "4029400",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4029400/"
+  },
+  {
+   "name": "4466430",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4466430/"
+  },
+  {
+   "name": "4377440",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4377440/"
+  },
+  {
+   "name": "3230960",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/3230960/"
+  },
+  {
+   "name": "5274480",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5274480/"
+  },
+  {
+   "name": "5184500",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5184500/"
+  }
+ ],
+ "window": "2026-11-17 ~ 2026-12-23",
+ "young_and_noticed": [
+  {
+   "appid": "1970220",
+   "days_since_release": 21,
+   "genres": [
+    "어드벤처",
+    "인디",
+    "RPG"
+   ],
+   "is_free": false,
+   "is_new_release": false,
+   "median_minutes": 0,
+   "name": "Walk Hero",
+   "owners": "0 .. 20,000",
+   "pct_change": null,
+   "players": null,
+   "positive_rate": 89.8,
+   "price": "₩ 7,220",
+   "reviews": 166,
+   "reviews_gained": null,
+   "store_url": "https://store.steampowered.com/app/1970220/"
+  }
+ ]
+}
