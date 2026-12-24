@@ -1,0 +1,291 @@
+{
+ "compared_against": "2026-12-23",
+ "counted": 60,
+ "date": "2026-12-24",
+ "days_of_history": 36,
+ "note": "noticed_rate 는 그 태그로 최근 출시된 게임 중 리뷰 50개를 넘긴 비율이다. 낮을수록 들어가기 어려운 시장이다. store_total 은 유저가 단 태그라 스팸이 섞여 있으니 분모로 쓰지 마라.",
+ "settled_giants": [
+  {
+   "name": "Slay the Spire",
+   "pct_change": 0.0,
+   "reviews": 194531
+  },
+  {
+   "name": "Balatro",
+   "pct_change": 0.0,
+   "reviews": 164643
+  },
+  {
+   "name": "Cookie Clicker",
+   "pct_change": null,
+   "reviews": 89921
+  },
+  {
+   "name": "Clicker Heroes",
+   "pct_change": null,
+   "reviews": 62252
+  },
+  {
+   "name": "AdVenture Capitalist",
+   "pct_change": null,
+   "reviews": 61285
+  },
+  {
+   "name": "WEBFISHING",
+   "pct_change": null,
+   "reviews": 57496
+  },
+  {
+   "name": "WorldBox - God Simulator",
+   "pct_change": null,
+   "reviews": 52740
+  }
+ ],
+ "surging": [],
+ "tag_health": [
+  {
+   "alive": 17,
+   "alive_rate": 94.4,
+   "free_share": 0.0,
+   "median_playtime_minutes": 709,
+   "median_price_cents": 999,
+   "noticed": 14,
+   "noticed_rate": 77.8,
+   "recent_measured": 18,
+   "store_total": 1266,
+   "tag": "Roguelike Deckbuilder",
+   "top": [
+    {
+     "median_minutes": 1601,
+     "name": "Slay the Spire",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 194531
+    },
+    {
+     "median_minutes": 1295,
+     "name": "Balatro",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 164643
+    },
+    {
+     "median_minutes": 364,
+     "name": "ROUNDS",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 36495
+    },
+    {
+     "median_minutes": 464,
+     "name": "9 Kings",
+     "owners": "500,000 .. 1,000,000",
+     "reviews": 25278
+    },
+    {
+     "median_minutes": 723,
+     "name": "Monster Train",
+     "owners": "500,000 .. 1,000,000",
+     "reviews": 20017
+    }
+   ]
+  },
+  {
+   "alive": 45,
+   "alive_rate": 80.4,
+   "free_share": 43.2,
+   "median_playtime_minutes": 424,
+   "median_price_cents": 349,
+   "noticed": 37,
+   "noticed_rate": 66.1,
+   "recent_measured": 56,
+   "store_total": 5463,
+   "tag": "Idler",
+   "top": [
+    {
+     "median_minutes": 7067,
+     "name": "Cookie Clicker",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 89921
+    },
+    {
+     "median_minutes": 558,
+     "name": "Clicker Heroes",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 62252
+    },
+    {
+     "median_minutes": 341,
+     "name": "AdVenture Capitalist",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 61285
+    },
+    {
+     "median_minutes": 489,
+     "name": "WEBFISHING",
+     "owners": "1,000,000 .. 2,000,000",
+     "reviews": 57496
+    },
+    {
+     "median_minutes": 524,
+     "name": "WorldBox - God Simulator",
+     "owners": "1,000,000 .. 2,000,000",
+     "reviews": 52740
+    }
+   ]
+  },
+  {
+   "alive": 2,
+   "alive_rate": 100.0,
+   "free_share": 0.0,
+   "median_playtime_minutes": 123,
+   "median_price_cents": 199,
+   "noticed": 1,
+   "noticed_rate": 50.0,
+   "recent_measured": 2,
+   "store_total": 10081,
+   "tag": "Roguelite",
+   "top": [
+    {
+     "median_minutes": 123,
+     "name": "FlatOut 2",
+     "owners": "1,000,000 .. 2,000,000",
+     "reviews": 19968
+    }
+   ]
+  }
+ ],
+ "thresholds": {
+  "alive_reviews": 10,
+  "min_reviews": 20,
+  "noticed_reviews": 50,
+  "surge_pct": 25.0
+ },
+ "upcoming_watch": [
+  {
+   "name": "4986590",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4986590/"
+  },
+  {
+   "name": "5456650",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5456650/"
+  },
+  {
+   "name": "4219000",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4219000/"
+  },
+  {
+   "name": "4735330",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4735330/"
+  },
+  {
+   "name": "Boom and Bust: A Minister's Dilemma",
+   "release_date": "2026년 12월 15일",
+   "store_url": "https://store.steampowered.com/app/5783200/"
+  },
+  {
+   "name": "2155070",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/2155070/"
+  },
+  {
+   "name": "4814120",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4814120/"
+  },
+  {
+   "name": "5484670",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5484670/"
+  },
+  {
+   "name": "Caspian's Quest",
+   "release_date": "출시 예정",
+   "store_url": "https://store.steampowered.com/app/4466430/"
+  },
+  {
+   "name": "4908860",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4908860/"
+  },
+  {
+   "name": "4600910",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4600910/"
+  },
+  {
+   "name": "4959040",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4959040/"
+  }
+ ],
+ "window": "2026-11-17 ~ 2026-12-24",
+ "young_and_noticed": [
+  {
+   "appid": "1959420",
+   "days_since_release": 13,
+   "genres": [
+    "액션",
+    "어드벤처",
+    "무료 플레이"
+   ],
+   "is_free": true,
+   "is_new_release": false,
+   "median_minutes": 0,
+   "name": "Tugboat's Boneventure",
+   "owners": "20,000 .. 50,000",
+   "pct_change": null,
+   "players": null,
+   "positive_rate": 95.4,
+   "price": "",
+   "reviews": 348,
+   "reviews_gained": null,
+   "store_url": "https://store.steampowered.com/app/1959420/"
+  },
+  {
+   "appid": "1970220",
+   "days_since_release": 22,
+   "genres": [
+    "어드벤처",
+    "인디",
+    "RPG"
+   ],
+   "is_free": false,
+   "is_new_release": false,
+   "median_minutes": 0,
+   "name": "Walk Hero",
+   "owners": "0 .. 20,000",
+   "pct_change": 0.0,
+   "players": null,
+   "positive_rate": 89.8,
+   "price": "₩ 7,220",
+   "reviews": 166,
+   "reviews_gained": 0,
+   "store_url": "https://store.steampowered.com/app/1970220/"
+  },
+  {
+   "appid": "5578650",
+   "days_since_release": 27,
+   "genres": [
+    "캐주얼",
+    "인디",
+    "대규모 멀티플레이어",
+    "RPG",
+    "무료 플레이"
+   ],
+   "is_free": true,
+   "is_new_release": false,
+   "median_minutes": 0,
+   "name": "Lumanto",
+   "owners": "0 .. 20,000",
+   "pct_change": null,
+   "players": null,
+   "positive_rate": 77.8,
+   "price": "",
+   "reviews": 81,
+   "reviews_gained": null,
+   "store_url": "https://store.steampowered.com/app/5578650/"
+  }
+ ]
+}
