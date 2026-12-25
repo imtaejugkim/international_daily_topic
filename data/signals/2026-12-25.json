@@ -1,0 +1,80 @@
+{
+ "compared_against": "2026-12-24",
+ "counted": 0,
+ "date": "2026-12-25",
+ "days_of_history": 37,
+ "note": "noticed_rate 는 그 태그로 최근 출시된 게임 중 리뷰 50개를 넘긴 비율이다. 낮을수록 들어가기 어려운 시장이다. store_total 은 유저가 단 태그라 스팸이 섞여 있으니 분모로 쓰지 마라.",
+ "settled_giants": [],
+ "surging": [],
+ "tag_health": [],
+ "thresholds": {
+  "alive_reviews": 10,
+  "min_reviews": 20,
+  "noticed_reviews": 50,
+  "surge_pct": 25.0
+ },
+ "upcoming_watch": [
+  {
+   "name": "3764180",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/3764180/"
+  },
+  {
+   "name": "5303230",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5303230/"
+  },
+  {
+   "name": "5625470",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5625470/"
+  },
+  {
+   "name": "1637460",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/1637460/"
+  },
+  {
+   "name": "Cartomancy",
+   "release_date": "2026년 12월 24일",
+   "store_url": "https://store.steampowered.com/app/3079730/"
+  },
+  {
+   "name": "4651180",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4651180/"
+  },
+  {
+   "name": "4260840",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4260840/"
+  },
+  {
+   "name": "5288740",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5288740/"
+  },
+  {
+   "name": "Destroy The Datacenter",
+   "release_date": "2026년 12월 24일",
+   "store_url": "https://store.steampowered.com/app/5665460/"
+  },
+  {
+   "name": "5565450",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5565450/"
+  },
+  {
+   "name": "5617150",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5617150/"
+  },
+  {
+   "name": "5796660",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5796660/"
+  }
+ ],
+ "window": "2026-11-17 ~ 2026-12-25",
+ "young_and_noticed": []
+}
