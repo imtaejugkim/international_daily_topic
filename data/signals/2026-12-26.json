@@ -1,0 +1,340 @@
+{
+ "compared_against": "2026-12-25",
+ "counted": 112,
+ "date": "2026-12-26",
+ "days_of_history": 38,
+ "note": "noticed_rate 는 그 태그로 최근 출시된 게임 중 리뷰 50개를 넘긴 비율이다. 낮을수록 들어가기 어려운 시장이다. store_total 은 유저가 단 태그라 스팸이 섞여 있으니 분모로 쓰지 마라.",
+ "settled_giants": [
+  {
+   "name": "Undertale",
+   "pct_change": null,
+   "reviews": 317179
+  },
+  {
+   "name": "Schedule I",
+   "pct_change": null,
+   "reviews": 297943
+  },
+  {
+   "name": "Risk of Rain 2",
+   "pct_change": null,
+   "reviews": 244306
+  },
+  {
+   "name": "Satisfactory",
+   "pct_change": null,
+   "reviews": 241117
+  },
+  {
+   "name": "Cuphead",
+   "pct_change": null,
+   "reviews": 203458
+  },
+  {
+   "name": "Factorio",
+   "pct_change": null,
+   "reviews": 195236
+  },
+  {
+   "name": "ASTRONEER",
+   "pct_change": null,
+   "reviews": 121181
+  },
+  {
+   "name": "NieR:Automata",
+   "pct_change": null,
+   "reviews": 117391
+  }
+ ],
+ "surging": [],
+ "tag_health": [
+  {
+   "alive": 48,
+   "alive_rate": 92.3,
+   "free_share": 7.5,
+   "median_playtime_minutes": 849,
+   "median_price_cents": 999,
+   "noticed": 40,
+   "noticed_rate": 76.9,
+   "recent_measured": 52,
+   "store_total": 2939,
+   "tag": "Automation",
+   "top": [
+    {
+     "median_minutes": 1219,
+     "name": "Schedule I",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 297943
+    },
+    {
+     "median_minutes": 2247,
+     "name": "Satisfactory",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 241117
+    },
+    {
+     "median_minutes": 3039,
+     "name": "Factorio",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 195236
+    },
+    {
+     "median_minutes": 849,
+     "name": "ASTRONEER",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 121181
+    },
+    {
+     "median_minutes": 454,
+     "name": "Dota Underlords",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 90989
+    }
+   ]
+  },
+  {
+   "alive": 54,
+   "alive_rate": 88.5,
+   "free_share": 11.1,
+   "median_playtime_minutes": 357,
+   "median_price_cents": 599,
+   "noticed": 45,
+   "noticed_rate": 73.8,
+   "recent_measured": 61,
+   "store_total": 6363,
+   "tag": "Bullet Hell",
+   "top": [
+    {
+     "median_minutes": 357,
+     "name": "Undertale",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 317179
+    },
+    {
+     "median_minutes": 1035,
+     "name": "Risk of Rain 2",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 244306
+    },
+    {
+     "median_minutes": 356,
+     "name": "Cuphead",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 203458
+    },
+    {
+     "median_minutes": 809,
+     "name": "NieR:Automata",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 117391
+    },
+    {
+     "median_minutes": 865,
+     "name": "Brotato",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 117110
+    }
+   ]
+  },
+  {
+   "alive": 23,
+   "alive_rate": 79.3,
+   "free_share": 17.6,
+   "median_playtime_minutes": 454,
+   "median_price_cents": 799,
+   "noticed": 17,
+   "noticed_rate": 58.6,
+   "recent_measured": 29,
+   "store_total": 2153,
+   "tag": "Auto Battler",
+   "top": [
+    {
+     "median_minutes": 454,
+     "name": "Dota Underlords",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 90989
+    },
+    {
+     "median_minutes": 2675,
+     "name": "Microsoft Flight Simulator (2020) 40th Anniversary Edition",
+     "owners": "1,000,000 .. 2,000,000",
+     "reviews": 70931
+    },
+    {
+     "median_minutes": 200,
+     "name": "Minion Masters",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 65380
+    },
+    {
+     "median_minutes": 490,
+     "name": "9 Kings",
+     "owners": "500,000 .. 1,000,000",
+     "reviews": 25304
+    },
+    {
+     "median_minutes": 313,
+     "name": "Thronefall",
+     "owners": "1,000,000 .. 2,000,000",
+     "reviews": 23610
+    }
+   ]
+  }
+ ],
+ "thresholds": {
+  "alive_reviews": 10,
+  "min_reviews": 20,
+  "noticed_reviews": 50,
+  "surge_pct": 25.0
+ },
+ "upcoming_watch": [
+  {
+   "name": "3751230",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/3751230/"
+  },
+  {
+   "name": "5787260",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5787260/"
+  },
+  {
+   "name": "2402470",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/2402470/"
+  },
+  {
+   "name": "5686500",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5686500/"
+  },
+  {
+   "name": "2590240",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/2590240/"
+  },
+  {
+   "name": "4959040",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4959040/"
+  },
+  {
+   "name": "2715540",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/2715540/"
+  },
+  {
+   "name": "5674030",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5674030/"
+  },
+  {
+   "name": "5678890",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5678890/"
+  },
+  {
+   "name": "4735330",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4735330/"
+  },
+  {
+   "name": "4029400",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4029400/"
+  },
+  {
+   "name": "5456650",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5456650/"
+  }
+ ],
+ "window": "2026-11-17 ~ 2026-12-26",
+ "young_and_noticed": [
+  {
+   "appid": "1866300",
+   "days_since_release": 38,
+   "genres": [
+    "시뮬레이션",
+    "전략"
+   ],
+   "is_free": false,
+   "is_new_release": false,
+   "median_minutes": 0,
+   "name": "Dawn Apart",
+   "owners": "0 .. 20,000",
+   "pct_change": null,
+   "players": null,
+   "positive_rate": 65.1,
+   "price": "₩ 21,500",
+   "reviews": 281,
+   "reviews_gained": null,
+   "store_url": "https://store.steampowered.com/app/1866300/"
+  },
+  {
+   "appid": "1970220",
+   "days_since_release": 24,
+   "genres": [
+    "어드벤처",
+    "인디",
+    "RPG"
+   ],
+   "is_free": false,
+   "is_new_release": false,
+   "median_minutes": 0,
+   "name": "Walk Hero",
+   "owners": "0 .. 20,000",
+   "pct_change": null,
+   "players": null,
+   "positive_rate": 89.9,
+   "price": "₩ 7,220",
+   "reviews": 168,
+   "reviews_gained": null,
+   "store_url": "https://store.steampowered.com/app/1970220/"
+  },
+  {
+   "appid": "5578650",
+   "days_since_release": 29,
+   "genres": [
+    "캐주얼",
+    "인디",
+    "대규모 멀티플레이어",
+    "RPG",
+    "무료 플레이"
+   ],
+   "is_free": true,
+   "is_new_release": false,
+   "median_minutes": 0,
+   "name": "Lumanto",
+   "owners": "0 .. 20,000",
+   "pct_change": null,
+   "players": null,
+   "positive_rate": 77.8,
+   "price": "",
+   "reviews": 81,
+   "reviews_gained": null,
+   "store_url": "https://store.steampowered.com/app/5578650/"
+  },
+  {
+   "appid": "5554860",
+   "days_since_release": 22,
+   "genres": [
+    "어드벤처",
+    "인디",
+    "RPG"
+   ],
+   "is_free": false,
+   "is_new_release": false,
+   "median_minutes": 0,
+   "name": "Seoul Zombie City",
+   "owners": "0 .. 20,000",
+   "pct_change": null,
+   "players": null,
+   "positive_rate": 98.4,
+   "price": "₩ 4,410",
+   "reviews": 62,
+   "reviews_gained": null,
+   "store_url": "https://store.steampowered.com/app/5554860/"
+  }
+ ]
+}
