@@ -1,0 +1,254 @@
+{
+ "compared_against": "2026-12-26",
+ "counted": 105,
+ "date": "2026-12-27",
+ "days_of_history": 39,
+ "note": "noticed_rate 는 그 태그로 최근 출시된 게임 중 리뷰 50개를 넘긴 비율이다. 낮을수록 들어가기 어려운 시장이다. store_total 은 유저가 단 태그라 스팸이 섞여 있으니 분모로 쓰지 마라.",
+ "settled_giants": [
+  {
+   "name": "The Binding of Isaac: Rebirth",
+   "pct_change": null,
+   "reviews": 434963
+  },
+  {
+   "name": "Lethal Company",
+   "pct_change": null,
+   "reviews": 412746
+  },
+  {
+   "name": "Path of Exile 2",
+   "pct_change": null,
+   "reviews": 259312
+  },
+  {
+   "name": "Path of Exile",
+   "pct_change": null,
+   "reviews": 252152
+  },
+  {
+   "name": "Slay the Spire",
+   "pct_change": null,
+   "reviews": 194651
+  },
+  {
+   "name": "Balatro",
+   "pct_change": null,
+   "reviews": 164732
+  },
+  {
+   "name": "Escape the Backrooms",
+   "pct_change": null,
+   "reviews": 144315
+  },
+  {
+   "name": "Darkest Dungeon",
+   "pct_change": null,
+   "reviews": 143358
+  }
+ ],
+ "surging": [],
+ "tag_health": [
+  {
+   "alive": 38,
+   "alive_rate": 97.4,
+   "free_share": 28.6,
+   "median_playtime_minutes": 441,
+   "median_price_cents": 899,
+   "noticed": 35,
+   "noticed_rate": 89.7,
+   "recent_measured": 39,
+   "store_total": 3563,
+   "tag": "Deckbuilding",
+   "top": [
+    {
+     "median_minutes": 1444,
+     "name": "Slay the Spire",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 194651
+    },
+    {
+     "median_minutes": 1327,
+     "name": "Balatro",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 164732
+    },
+    {
+     "median_minutes": 820,
+     "name": "Yu-Gi-Oh! Master Duel",
+     "owners": "20,000,000 .. 50,000,000",
+     "reviews": 104444
+    },
+    {
+     "median_minutes": 409,
+     "name": "Dota Underlords",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 90989
+    },
+    {
+     "median_minutes": 180,
+     "name": "Minion Masters",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 65380
+    }
+   ]
+  },
+  {
+   "alive": 77,
+   "alive_rate": 89.5,
+   "free_share": 12.3,
+   "median_playtime_minutes": 370,
+   "median_price_cents": 699,
+   "noticed": 73,
+   "noticed_rate": 84.9,
+   "recent_measured": 86,
+   "store_total": 4980,
+   "tag": "Dungeon Crawler",
+   "top": [
+    {
+     "median_minutes": 1886,
+     "name": "The Binding of Isaac: Rebirth",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 434963
+    },
+    {
+     "median_minutes": 712,
+     "name": "Lethal Company",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 412746
+    },
+    {
+     "median_minutes": 2431,
+     "name": "Path of Exile 2",
+     "owners": "20,000,000 .. 50,000,000",
+     "reviews": 259312
+    },
+    {
+     "median_minutes": 561,
+     "name": "Path of Exile",
+     "owners": "20,000,000 .. 50,000,000",
+     "reviews": 252152
+    },
+    {
+     "median_minutes": 1444,
+     "name": "Slay the Spire",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 194651
+    }
+   ]
+  }
+ ],
+ "thresholds": {
+  "alive_reviews": 10,
+  "min_reviews": 20,
+  "noticed_reviews": 50,
+  "surge_pct": 25.0
+ },
+ "upcoming_watch": [
+  {
+   "name": "5633780",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5633780/"
+  },
+  {
+   "name": "5660540",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5660540/"
+  },
+  {
+   "name": "3959230",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/3959230/"
+  },
+  {
+   "name": "4482970",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4482970/"
+  },
+  {
+   "name": "4982050",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4982050/"
+  },
+  {
+   "name": "5604610",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5604610/"
+  },
+  {
+   "name": "4260840",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4260840/"
+  },
+  {
+   "name": "1637460",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/1637460/"
+  },
+  {
+   "name": "5678890",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5678890/"
+  },
+  {
+   "name": "1846700",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/1846700/"
+  },
+  {
+   "name": "1376880",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/1376880/"
+  },
+  {
+   "name": "3954480",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/3954480/"
+  }
+ ],
+ "window": "2026-11-17 ~ 2026-12-27",
+ "young_and_noticed": [
+  {
+   "appid": "1799840",
+   "days_since_release": 58,
+   "genres": [
+    "액션",
+    "어드벤처",
+    "인디",
+    "RPG"
+   ],
+   "is_free": false,
+   "is_new_release": false,
+   "median_minutes": 683,
+   "name": "Queen's Domain",
+   "owners": "500,000 .. 1,000,000",
+   "pct_change": null,
+   "players": null,
+   "positive_rate": 96.2,
+   "price": "₩ 18,000",
+   "reviews": 20318,
+   "reviews_gained": null,
+   "store_url": "https://store.steampowered.com/app/1799840/"
+  },
+  {
+   "appid": "1970220",
+   "days_since_release": 25,
+   "genres": [
+    "어드벤처",
+    "인디",
+    "RPG"
+   ],
+   "is_free": false,
+   "is_new_release": false,
+   "median_minutes": 0,
+   "name": "Walk Hero",
+   "owners": "0 .. 20,000",
+   "pct_change": 1.8,
+   "players": null,
+   "positive_rate": 90.1,
+   "price": "₩ 7,220",
+   "reviews": 171,
+   "reviews_gained": 3,
+   "store_url": "https://store.steampowered.com/app/1970220/"
+  }
+ ]
+}
