@@ -1,0 +1,279 @@
+{
+ "compared_against": "2026-12-27",
+ "counted": 400,
+ "date": "2026-12-28",
+ "days_of_history": 40,
+ "note": "noticed_rate 는 그 태그로 최근 출시된 게임 중 리뷰 50개를 넘긴 비율이다. 낮을수록 들어가기 어려운 시장이다. store_total 은 유저가 단 태그라 스팸이 섞여 있으니 분모로 쓰지 마라.",
+ "settled_giants": [
+  {
+   "name": "PUBG: BATTLEGROUNDS",
+   "pct_change": null,
+   "reviews": 2738997
+  },
+  {
+   "name": "Terraria",
+   "pct_change": null,
+   "reviews": 1257511
+  },
+  {
+   "name": "Rust",
+   "pct_change": null,
+   "reviews": 1193312
+  },
+  {
+   "name": "Apex Legends",
+   "pct_change": null,
+   "reviews": 1086152
+  },
+  {
+   "name": "Wallpaper Engine",
+   "pct_change": null,
+   "reviews": 964761
+  },
+  {
+   "name": "Left 4 Dead 2",
+   "pct_change": null,
+   "reviews": 832369
+  },
+  {
+   "name": "Dead by Daylight",
+   "pct_change": null,
+   "reviews": 681633
+  },
+  {
+   "name": "ARK: Survival Evolved",
+   "pct_change": null,
+   "reviews": 591836
+  }
+ ],
+ "surging": [],
+ "tag_health": [
+  {
+   "alive": 363,
+   "alive_rate": 96.0,
+   "free_share": 18.5,
+   "median_playtime_minutes": 436,
+   "median_price_cents": 719,
+   "noticed": 351,
+   "noticed_rate": 92.9,
+   "recent_measured": 378,
+   "store_total": 10372,
+   "tag": "Survival",
+   "top": [
+    {
+     "median_minutes": 5085,
+     "name": "PUBG: BATTLEGROUNDS",
+     "owners": "100,000,000 .. 200,000,000",
+     "reviews": 2738997
+    },
+    {
+     "median_minutes": 1921,
+     "name": "Terraria",
+     "owners": "20,000,000 .. 50,000,000",
+     "reviews": 1257511
+    },
+    {
+     "median_minutes": 2996,
+     "name": "Rust",
+     "owners": "50,000,000 .. 100,000,000",
+     "reviews": 1193312
+    },
+    {
+     "median_minutes": 1016,
+     "name": "Apex Legends",
+     "owners": "100,000,000 .. 200,000,000",
+     "reviews": 1086152
+    },
+    {
+     "median_minutes": 1134,
+     "name": "Wallpaper Engine",
+     "owners": "20,000,000 .. 50,000,000",
+     "reviews": 964761
+    }
+   ]
+  },
+  {
+   "alive": 55,
+   "alive_rate": 55.6,
+   "free_share": 44.4,
+   "median_playtime_minutes": 273,
+   "median_price_cents": 399,
+   "noticed": 36,
+   "noticed_rate": 36.4,
+   "recent_measured": 99,
+   "store_total": 6942,
+   "tag": "Incremental",
+   "top": [
+    {
+     "median_minutes": 5134,
+     "name": "Cookie Clicker",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 89989
+    },
+    {
+     "median_minutes": 650,
+     "name": "Clicker Heroes",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 62254
+    },
+    {
+     "median_minutes": 273,
+     "name": "AdVenture Capitalist",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 61330
+    },
+    {
+     "median_minutes": 155,
+     "name": "VPet-Simulator",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 52824
+    },
+    {
+     "median_minutes": 560,
+     "name": "Shakes and Fidget",
+     "owners": "1,000,000 .. 2,000,000",
+     "reviews": 36993
+    }
+   ]
+  }
+ ],
+ "thresholds": {
+  "alive_reviews": 10,
+  "min_reviews": 20,
+  "noticed_reviews": 50,
+  "surge_pct": 25.0
+ },
+ "upcoming_watch": [
+  {
+   "name": "4956700",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4956700/"
+  },
+  {
+   "name": "Brink of Broken",
+   "release_date": "2026년 12월 27일",
+   "store_url": "https://store.steampowered.com/app/3661680/"
+  },
+  {
+   "name": "5604610",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5604610/"
+  },
+  {
+   "name": "2590240",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/2590240/"
+  },
+  {
+   "name": "CURSECADE: Pachinko Roguelite",
+   "release_date": "2026년 12월 27일",
+   "store_url": "https://store.steampowered.com/app/4982050/"
+  },
+  {
+   "name": "3939120",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/3939120/"
+  },
+  {
+   "name": "2155070",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/2155070/"
+  },
+  {
+   "name": "Frontier Carnage",
+   "release_date": "2026년 12월 28일",
+   "store_url": "https://store.steampowered.com/app/5698280/"
+  },
+  {
+   "name": "3751230",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/3751230/"
+  },
+  {
+   "name": "1637460",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/1637460/"
+  },
+  {
+   "name": "3764180",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/3764180/"
+  },
+  {
+   "name": "5283140",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5283140/"
+  }
+ ],
+ "window": "2026-11-17 ~ 2026-12-28",
+ "young_and_noticed": [
+  {
+   "appid": "4262460",
+   "days_since_release": 54,
+   "genres": [
+    "액션",
+    "대규모 멀티플레이어",
+    "RPG",
+    "시뮬레이션",
+    "무료 플레이",
+    "앞서 해보기"
+   ],
+   "is_free": true,
+   "is_new_release": false,
+   "median_minutes": 337,
+   "name": "ROB RUN",
+   "owners": "10,000,000 .. 20,000,000",
+   "pct_change": null,
+   "players": 170900,
+   "positive_rate": 49.6,
+   "price": "",
+   "reviews": 205700,
+   "reviews_gained": null,
+   "store_url": "https://store.steampowered.com/app/4262460/"
+  },
+  {
+   "appid": "1970220",
+   "days_since_release": 26,
+   "genres": [
+    "어드벤처",
+    "인디",
+    "RPG"
+   ],
+   "is_free": false,
+   "is_new_release": false,
+   "median_minutes": 18,
+   "name": "Walk Hero",
+   "owners": "0 .. 20,000",
+   "pct_change": 1.2,
+   "players": null,
+   "positive_rate": 89.6,
+   "price": "₩ 7,220",
+   "reviews": 173,
+   "reviews_gained": 2,
+   "store_url": "https://store.steampowered.com/app/1970220/"
+  },
+  {
+   "appid": "5578650",
+   "days_since_release": 31,
+   "genres": [
+    "캐주얼",
+    "인디",
+    "대규모 멀티플레이어",
+    "RPG",
+    "무료 플레이"
+   ],
+   "is_free": true,
+   "is_new_release": false,
+   "median_minutes": 0,
+   "name": "Lumanto",
+   "owners": "0 .. 20,000",
+   "pct_change": null,
+   "players": null,
+   "positive_rate": 78.0,
+   "price": "",
+   "reviews": 82,
+   "reviews_gained": null,
+   "store_url": "https://store.steampowered.com/app/5578650/"
+  }
+ ]
+}

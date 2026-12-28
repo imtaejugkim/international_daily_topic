@@ -710,6 +710,25 @@
   "price_krw": 2112000,
   "release_date": "2022년 1월 14일"
  },
+ "1621690": {
+  "coming_soon": false,
+  "developers": [
+   "Pugstorm"
+  ],
+  "fetched": "2026-12-28",
+  "genres": [
+   "액션",
+   "어드벤처",
+   "인디",
+   "RPG",
+   "시뮬레이션"
+  ],
+  "is_free": false,
+  "name": "Core Keeper",
+  "price": "₩ 12,900",
+  "price_krw": 1290000,
+  "release_date": "2024년 8월 27일"
+ },
  "1623730": {
   "categories": [
    "싱글 플레이어",
@@ -2423,6 +2442,22 @@
   "price_krw": 335000,
   "release_date": "2026년 12월 10일"
  },
+ "2836310": {
+  "coming_soon": false,
+  "developers": [
+   "Datyus Cassio"
+  ],
+  "fetched": "2026-12-28",
+  "genres": [
+   "액션",
+   "전략"
+  ],
+  "is_free": false,
+  "name": "Refrega",
+  "price": "₩ 8,900",
+  "price_krw": 890000,
+  "release_date": "2026년 12월 27일"
+ },
  "284160": {
   "categories": [
    "싱글 플레이어",
@@ -3230,6 +3265,24 @@
   "name": "Geometry Dash",
   "price": "₩ 5,600",
   "release_date": "2014년 12월 22일"
+ },
+ "3222720": {
+  "coming_soon": false,
+  "developers": [
+   "Hornbill Studio"
+  ],
+  "fetched": "2026-12-28",
+  "genres": [
+   "액션",
+   "어드벤처",
+   "인디",
+   "RPG"
+  ],
+  "is_free": false,
+  "name": "Dawn of the Abyss",
+  "price": "₩ 14,850",
+  "price_krw": 1485000,
+  "release_date": "2026년 12월 27일"
  },
  "322330": {
   "categories": [
@@ -4285,6 +4338,22 @@
   "price_krw": null,
   "release_date": "2026년 12월 20일"
  },
+ "3661680": {
+  "coming_soon": true,
+  "developers": [
+   "Hairy Skull Games LLC"
+  ],
+  "fetched": "2026-12-28",
+  "genres": [
+   "인디",
+   "RPG"
+  ],
+  "is_free": false,
+  "name": "Brink of Broken",
+  "price": "",
+  "price_krw": null,
+  "release_date": "2026년 12월 27일"
+ },
  "3662260": {
   "coming_soon": true,
   "developers": [
@@ -4318,6 +4387,23 @@
   "price": "₩ 9,450",
   "price_krw": 945000,
   "release_date": "2026년 12월 13일"
+ },
+ "3673110": {
+  "coming_soon": false,
+  "developers": [
+   "vauro"
+  ],
+  "fetched": "2026-12-28",
+  "genres": [
+   "액션",
+   "인디",
+   "시뮬레이션"
+  ],
+  "is_free": false,
+  "name": "FUNROOMS",
+  "price": "₩ 1,990",
+  "price_krw": 199000,
+  "release_date": "2026년 12월 27일"
  },
  "367520": {
   "coming_soon": false,
@@ -5946,6 +6032,24 @@
   "price_krw": 560000,
   "release_date": "2026년 12월 8일"
  },
+ "4154290": {
+  "coming_soon": true,
+  "developers": [
+   "QorSoft"
+  ],
+  "fetched": "2026-12-28",
+  "genres": [
+   "캐주얼",
+   "시뮬레이션",
+   "전략",
+   "앞서 해보기"
+  ],
+  "is_free": false,
+  "name": "REC in Peace",
+  "price": "",
+  "price_krw": null,
+  "release_date": "2026년 12월 27일"
+ },
  "4155330": {
   "coming_soon": false,
   "developers": [
@@ -6262,6 +6366,21 @@
   "price": "",
   "price_krw": null,
   "release_date": "2026년 11월 19일"
+ },
+ "4228670": {
+  "coming_soon": true,
+  "developers": [
+   " 搾乳紳士同盟"
+  ],
+  "fetched": "2026-12-28",
+  "genres": [
+   "RPG"
+  ],
+  "is_free": false,
+  "name": "天空街のエウディア",
+  "price": "",
+  "price_krw": null,
+  "release_date": "2026년 12월 28일"
  },
  "4232910": {
   "coming_soon": false,
@@ -6731,6 +6850,23 @@
   "price": "₩ 7,870",
   "price_krw": 787000,
   "release_date": "2026년 11월 26일"
+ },
+ "4309990": {
+  "coming_soon": false,
+  "developers": [
+   "ReaskGames"
+  ],
+  "fetched": "2026-12-28",
+  "genres": [
+   "액션",
+   "어드벤처",
+   "인디"
+  ],
+  "is_free": false,
+  "name": "Grinnel",
+  "price": "₩ 5,450",
+  "price_krw": 545000,
+  "release_date": "2026년 12월 27일"
  },
  "4312310": {
   "coming_soon": false,
@@ -8519,6 +8655,23 @@
   "price": "₩ 2,250",
   "price_krw": 225000,
   "release_date": "2026년 12월 12일"
+ },
+ "4591530": {
+  "coming_soon": true,
+  "developers": [
+   "Gumou"
+  ],
+  "fetched": "2026-12-28",
+  "genres": [
+   "캐주얼",
+   "시뮬레이션",
+   "전략"
+  ],
+  "is_free": false,
+  "name": "Star Colony",
+  "price": "",
+  "price_krw": null,
+  "release_date": "2026년 12월 27일"
  },
  "4596350": {
   "coming_soon": false,
@@ -10317,6 +10470,23 @@
   "price_krw": 378000,
   "release_date": "2026년 12월 25일"
  },
+ "4812600": {
+  "coming_soon": false,
+  "developers": [
+   "FLYING CAT INC."
+  ],
+  "fetched": "2026-12-28",
+  "genres": [
+   "인디",
+   "RPG",
+   "전략"
+  ],
+  "is_free": false,
+  "name": "Pawns into the Dark",
+  "price": "₩ 6,630",
+  "price_krw": 663000,
+  "release_date": "2026년 12월 27일"
+ },
  "4815320": {
   "coming_soon": true,
   "developers": [
@@ -10466,6 +10636,23 @@
   "price": "₩ 6,840",
   "price_krw": 684000,
   "release_date": "2026년 12월 11일"
+ },
+ "4825220": {
+  "coming_soon": false,
+  "developers": [
+   "LEI YAT MING"
+  ],
+  "fetched": "2026-12-28",
+  "genres": [
+   "액션",
+   "어드벤처",
+   "인디"
+  ],
+  "is_free": false,
+  "name": "Theseus' Cycle",
+  "price": "₩ 4,450",
+  "price_krw": 445000,
+  "release_date": "2026년 12월 27일"
  },
  "4828080": {
   "coming_soon": false,
@@ -11328,6 +11515,21 @@
   "price": "",
   "price_krw": null,
   "release_date": "2026년 12월 16일"
+ },
+ "4914290": {
+  "coming_soon": false,
+  "developers": [
+   "OKE.X.Suki"
+  ],
+  "fetched": "2026-12-28",
+  "genres": [
+   "RPG"
+  ],
+  "is_free": false,
+  "name": "Exclusive Training of Female Officer",
+  "price": "₩ 8,400",
+  "price_krw": 840000,
+  "release_date": "2026년 12월 27일"
  },
  "4916020": {
   "coming_soon": false,
@@ -12243,6 +12445,23 @@
   "price_krw": 1360000,
   "release_date": "2026년 12월 15일"
  },
+ "4982050": {
+  "coming_soon": true,
+  "developers": [
+   "Cow Horse Studio"
+  ],
+  "fetched": "2026-12-28",
+  "genres": [
+   "캐주얼",
+   "인디",
+   "전략"
+  ],
+  "is_free": false,
+  "name": "CURSECADE: Pachinko Roguelite",
+  "price": "",
+  "price_krw": null,
+  "release_date": "2026년 12월 27일"
+ },
  "4984210": {
   "coming_soon": false,
   "developers": [
@@ -13084,6 +13303,23 @@
   "price": "₩ 5,890",
   "price_krw": 589000,
   "release_date": "2026년 11월 21일"
+ },
+ "5049610": {
+  "coming_soon": false,
+  "developers": [
+   "Khan Group Studio"
+  ],
+  "fetched": "2026-12-28",
+  "genres": [
+   "액션",
+   "캐주얼",
+   "인디"
+  ],
+  "is_free": false,
+  "name": "The Varitav",
+  "price": "₩ 4,760",
+  "price_krw": 476000,
+  "release_date": "2026년 12월 27일"
  },
  "5052200": {
   "coming_soon": true,
@@ -16657,6 +16893,22 @@
   "price_krw": 480000,
   "release_date": "2026년 11월 19일"
  },
+ "5282060": {
+  "coming_soon": false,
+  "developers": [
+   "Kairosoft Co.,Ltd"
+  ],
+  "fetched": "2026-12-28",
+  "genres": [
+   "캐주얼",
+   "시뮬레이션"
+  ],
+  "is_free": false,
+  "name": "패션몰 스토리 (Fashion Mall Story)",
+  "price": "₩ 13,050",
+  "price_krw": 1305000,
+  "release_date": "2026년 12월 27일"
+ },
  "5284880": {
   "coming_soon": false,
   "developers": [
@@ -17120,6 +17372,23 @@
   "price": "₩ 10,230",
   "price_krw": 1023000,
   "release_date": "2026년 12월 25일"
+ },
+ "5321580": {
+  "coming_soon": false,
+  "developers": [
+   "soyukke"
+  ],
+  "fetched": "2026-12-28",
+  "genres": [
+   "액션",
+   "인디",
+   "전략"
+  ],
+  "is_free": false,
+  "name": "Trolley Problem Is Not Problem",
+  "price": "₩ 6,960",
+  "price_krw": 696000,
+  "release_date": "2026년 12월 27일"
  },
  "5322090": {
   "coming_soon": false,
@@ -17735,6 +18004,22 @@
   "price": "₩ 12,890",
   "price_krw": 1289000,
   "release_date": "2026년 12월 3일"
+ },
+ "5354980": {
+  "coming_soon": false,
+  "developers": [
+   "熬夜修仙工作室"
+  ],
+  "fetched": "2026-12-28",
+  "genres": [
+   "어드벤처",
+   "인디"
+  ],
+  "is_free": false,
+  "name": "晚安热线",
+  "price": "₩ 2,570",
+  "price_krw": 257000,
+  "release_date": "2026년 12월 27일"
  },
  "5355650": {
   "coming_soon": false,
@@ -22545,6 +22830,22 @@
   "price_krw": 225000,
   "release_date": "2026년 11월 22일"
  },
+ "5521920": {
+  "coming_soon": true,
+  "developers": [
+   "Velron Games"
+  ],
+  "fetched": "2026-12-28",
+  "genres": [
+   "캐주얼",
+   "인디"
+  ],
+  "is_free": false,
+  "name": "Sift Happens: Idle Beach Treasure",
+  "price": "",
+  "price_krw": null,
+  "release_date": "2026년 12월 27일"
+ },
  "5522780": {
   "coming_soon": false,
   "developers": [
@@ -23478,6 +23779,23 @@
   "price_krw": null,
   "release_date": "출시 예정"
  },
+ "5539370": {
+  "coming_soon": false,
+  "developers": [
+   "Beechworks LTD"
+  ],
+  "fetched": "2026-12-28",
+  "genres": [
+   "캐주얼",
+   "인디",
+   "시뮬레이션"
+  ],
+  "is_free": false,
+  "name": "Bankside",
+  "price": "₩ 7,160",
+  "price_krw": 716000,
+  "release_date": "2026년 12월 27일"
+ },
  "5539980": {
   "coming_soon": false,
   "developers": [
@@ -24131,6 +24449,21 @@
   "price_krw": null,
   "release_date": "출시 예정"
  },
+ "5556410": {
+  "coming_soon": false,
+  "developers": [
+   "NIRYPH"
+  ],
+  "fetched": "2026-12-28",
+  "genres": [
+   "시뮬레이션"
+  ],
+  "is_free": false,
+  "name": "Taxi: On Duty – A Taxi Simulator",
+  "price": "₩ 6,460",
+  "price_krw": 646000,
+  "release_date": "2026년 12월 27일"
+ },
  "5556610": {
   "coming_soon": true,
   "developers": [
@@ -24728,6 +25061,22 @@
   "price_krw": 493000,
   "release_date": "2026년 12월 3일"
  },
+ "5568970": {
+  "coming_soon": false,
+  "developers": [
+   "Krazel Games"
+  ],
+  "fetched": "2026-12-28",
+  "genres": [
+   "캐주얼",
+   "인디"
+  ],
+  "is_free": false,
+  "name": "Quiet Stacks",
+  "price": "₩ 6,700",
+  "price_krw": 670000,
+  "release_date": "2026년 12월 27일"
+ },
  "5569210": {
   "coming_soon": false,
   "developers": [
@@ -24903,6 +25252,25 @@
   "price": "₩ 5,600",
   "price_krw": 560000,
   "release_date": "2026년 12월 21일"
+ },
+ "5575500": {
+  "coming_soon": true,
+  "developers": [
+   "SGGame"
+  ],
+  "fetched": "2026-12-28",
+  "genres": [
+   "액션",
+   "인디",
+   "시뮬레이션",
+   "전략",
+   "앞서 해보기"
+  ],
+  "is_free": false,
+  "name": "Warship Arsenal",
+  "price": "",
+  "price_krw": null,
+  "release_date": "출시 예정"
  },
  "5575750": {
   "coming_soon": false,
@@ -26470,6 +26838,23 @@
   "price": "₩ 5,460",
   "price_krw": 546000,
   "release_date": "2026년 12월 14일"
+ },
+ "5611750": {
+  "coming_soon": false,
+  "developers": [
+   "Veltkamp Game Studios"
+  ],
+  "fetched": "2026-12-28",
+  "genres": [
+   "캐주얼",
+   "시뮬레이션",
+   "전략"
+  ],
+  "is_free": false,
+  "name": "Royal Pawn Chess",
+  "price": "₩ 4,200",
+  "price_krw": 420000,
+  "release_date": "2026년 12월 27일"
  },
  "5611830": {
   "coming_soon": false,
@@ -28305,6 +28690,22 @@
   "price_krw": 201000,
   "release_date": "2026년 12월 20일"
  },
+ "5659210": {
+  "coming_soon": false,
+  "developers": [
+   "马上回家打游戏"
+  ],
+  "fetched": "2026-12-28",
+  "genres": [
+   "RPG",
+   "무료 플레이"
+  ],
+  "is_free": true,
+  "name": "国序总署：调查部",
+  "price": "",
+  "price_krw": null,
+  "release_date": "2026년 12월 27일"
+ },
  "5659500": {
   "coming_soon": true,
   "developers": [
@@ -28711,6 +29112,23 @@
   "price": "₩ 2,040",
   "price_krw": 204000,
   "release_date": "2026년 12월 20일"
+ },
+ "5673570": {
+  "coming_soon": false,
+  "developers": [
+   "YuAn_Games"
+  ],
+  "fetched": "2026-12-28",
+  "genres": [
+   "액션",
+   "인디",
+   "전략"
+  ],
+  "is_free": false,
+  "name": "이과의 문과침공",
+  "price": "₩ 1,950",
+  "price_krw": 195000,
+  "release_date": "2026년 12월 27일"
  },
  "5673600": {
   "coming_soon": true,
@@ -29206,6 +29624,39 @@
   "price_krw": 285000,
   "release_date": "2026년 12월 23일"
  },
+ "5698280": {
+  "coming_soon": true,
+  "developers": [
+   "Serhat Arslan"
+  ],
+  "fetched": "2026-12-28",
+  "genres": [
+   "액션",
+   "캐주얼",
+   "인디"
+  ],
+  "is_free": false,
+  "name": "Frontier Carnage",
+  "price": "",
+  "price_krw": null,
+  "release_date": "2026년 12월 28일"
+ },
+ "5699470": {
+  "coming_soon": false,
+  "developers": [
+   "ModestHouse"
+  ],
+  "fetched": "2026-12-28",
+  "genres": [
+   "캐주얼",
+   "인디"
+  ],
+  "is_free": false,
+  "name": "Animal Folk",
+  "price": "₩ 3,820",
+  "price_krw": 382000,
+  "release_date": "2026년 12월 27일"
+ },
  "570": {
   "categories": [
    "멀티플레이어",
@@ -29231,6 +29682,23 @@
   "name": "Dota 2",
   "price": "",
   "release_date": "2013년 7월 9일"
+ },
+ "5704650": {
+  "coming_soon": false,
+  "developers": [
+   "Owner Games"
+  ],
+  "fetched": "2026-12-28",
+  "genres": [
+   "인디",
+   "시뮬레이션",
+   "전략"
+  ],
+  "is_free": false,
+  "name": "Cloud Town: AI Data Center Tycoon",
+  "price": "₩ 7,700",
+  "price_krw": 770000,
+  "release_date": "2026년 12월 27일"
  },
  "5707090": {
   "coming_soon": false,
@@ -29315,6 +29783,21 @@
   "price": "₩ 5,360",
   "price_krw": 536000,
   "release_date": "2026년 12월 23일"
+ },
+ "5732400": {
+  "coming_soon": false,
+  "developers": [
+   "Suzume Games"
+  ],
+  "fetched": "2026-12-28",
+  "genres": [
+   "캐주얼"
+  ],
+  "is_free": false,
+  "name": "Dead Friendly",
+  "price": "₩ 3,560",
+  "price_krw": 356000,
+  "release_date": "2026년 12월 27일"
  },
  "5734700": {
   "coming_soon": false,
@@ -29421,6 +29904,23 @@
   "price_krw": 780000,
   "release_date": "2026년 12월 23일"
  },
+ "5764780": {
+  "coming_soon": false,
+  "developers": [
+   "SimZone"
+  ],
+  "fetched": "2026-12-28",
+  "genres": [
+   "인디",
+   "시뮬레이션",
+   "전략"
+  ],
+  "is_free": false,
+  "name": "Fearground: Monster Carnival Tycoon",
+  "price": "₩ 7,700",
+  "price_krw": 770000,
+  "release_date": "2026년 12월 27일"
+ },
  "5765180": {
   "coming_soon": false,
   "developers": [
@@ -29489,6 +29989,23 @@
   "price": "₩ 11,000",
   "price_krw": 1100000,
   "release_date": "2026년 12월 24일"
+ },
+ "5770110": {
+  "coming_soon": true,
+  "developers": [
+   "GameClip Softworks"
+  ],
+  "fetched": "2026-12-28",
+  "genres": [
+   "인디",
+   "유틸리티",
+   "동영상 제작"
+  ],
+  "is_free": false,
+  "name": "GameClip Lab: Video Tagging Software",
+  "price": "",
+  "price_krw": null,
+  "release_date": "2026년 12월 28일"
  },
  "5770260": {
   "coming_soon": true,
@@ -29679,6 +30196,22 @@
   "price_krw": null,
   "release_date": "2026년 12월 15일"
  },
+ "5783910": {
+  "coming_soon": false,
+  "developers": [
+   "Bit Groovy"
+  ],
+  "fetched": "2026-12-28",
+  "genres": [
+   "캐주얼",
+   "인디"
+  ],
+  "is_free": false,
+  "name": "Hanabing! ~Firework Weaver~",
+  "price": "₩ 7,160",
+  "price_krw": 716000,
+  "release_date": "2026년 12월 27일"
+ },
  "5785770": {
   "coming_soon": false,
   "developers": [
@@ -29774,6 +30307,57 @@
   "price": "",
   "price_krw": null,
   "release_date": "2026년 12월 15일"
+ },
+ "5793120": {
+  "coming_soon": false,
+  "developers": [
+   "Twin Shade Games"
+  ],
+  "fetched": "2026-12-28",
+  "genres": [
+   "캐주얼",
+   "인디",
+   "전략",
+   "무료 플레이"
+  ],
+  "is_free": true,
+  "name": "Clone Duel",
+  "price": "",
+  "price_krw": null,
+  "release_date": "2026년 12월 27일"
+ },
+ "5793160": {
+  "coming_soon": false,
+  "developers": [
+   "frutigersports"
+  ],
+  "fetched": "2026-12-28",
+  "genres": [
+   "캐주얼",
+   "인디",
+   "스포츠"
+  ],
+  "is_free": false,
+  "name": "Frutiger Sportsplex",
+  "price": "₩ 8,050",
+  "price_krw": 805000,
+  "release_date": "2026년 12월 27일"
+ },
+ "5793540": {
+  "coming_soon": false,
+  "developers": [
+   "Strangers' Club"
+  ],
+  "fetched": "2026-12-28",
+  "genres": [
+   "인디",
+   "무료 플레이"
+  ],
+  "is_free": true,
+  "name": "LiangYu",
+  "price": "",
+  "price_krw": null,
+  "release_date": "2026년 12월 27일"
  },
  "5795550": {
   "coming_soon": true,
@@ -29938,6 +30522,24 @@
   "price": "",
   "price_krw": null,
   "release_date": "2026년 12월 27일"
+ },
+ "5884760": {
+  "coming_soon": true,
+  "developers": [
+   "MaderKAI"
+  ],
+  "fetched": "2026-12-28",
+  "genres": [
+   "어드벤처",
+   "캐주얼",
+   "RPG",
+   "시뮬레이션"
+  ],
+  "is_free": false,
+  "name": "微光大胃口",
+  "price": "",
+  "price_krw": null,
+  "release_date": "출시 예정"
  },
  "5894520": {
   "coming_soon": true,
