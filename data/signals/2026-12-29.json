@@ -1,0 +1,298 @@
+{
+ "compared_against": "2026-12-28",
+ "counted": 214,
+ "date": "2026-12-29",
+ "days_of_history": 41,
+ "note": "noticed_rate 는 그 태그로 최근 출시된 게임 중 리뷰 50개를 넘긴 비율이다. 낮을수록 들어가기 어려운 시장이다. store_total 은 유저가 단 태그라 스팸이 섞여 있으니 분모로 쓰지 마라.",
+ "settled_giants": [
+  {
+   "name": "Dota 2",
+   "pct_change": null,
+   "reviews": 2857099
+  },
+  {
+   "name": "The Binding of Isaac: Rebirth",
+   "pct_change": null,
+   "reviews": 435439
+  },
+  {
+   "name": "Lethal Company",
+   "pct_change": null,
+   "reviews": 412802
+  },
+  {
+   "name": "R.E.P.O.",
+   "pct_change": 0.1,
+   "reviews": 362142
+  },
+  {
+   "name": "Bloons TD 6",
+   "pct_change": null,
+   "reviews": 357879
+  },
+  {
+   "name": "Hades",
+   "pct_change": null,
+   "reviews": 289740
+  },
+  {
+   "name": "7 Days to Die",
+   "pct_change": 0.0,
+   "reviews": 277312
+  },
+  {
+   "name": "Vampire Survivors",
+   "pct_change": null,
+   "reviews": 255119
+  }
+ ],
+ "surging": [],
+ "tag_health": [
+  {
+   "alive": 76,
+   "alive_rate": 80.0,
+   "free_share": 14.9,
+   "median_playtime_minutes": 738,
+   "median_price_cents": 749,
+   "noticed": 67,
+   "noticed_rate": 70.5,
+   "recent_measured": 95,
+   "store_total": 6381,
+   "tag": "Turn-Based Tactics",
+   "top": [
+    {
+     "median_minutes": 1828,
+     "name": "Divinity: Original Sin 2 - Definitive Edition",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 183100
+    },
+    {
+     "median_minutes": 1471,
+     "name": "Limbus Company",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 136158
+    },
+    {
+     "median_minutes": 806,
+     "name": "Yu-Gi-Oh! Master Duel",
+     "owners": "20,000,000 .. 50,000,000",
+     "reviews": 104496
+    },
+    {
+     "median_minutes": 277,
+     "name": "Dota Underlords",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 90991
+    },
+    {
+     "median_minutes": 1533,
+     "name": "XCOM 2",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 80883
+    }
+   ]
+  },
+  {
+   "alive": 86,
+   "alive_rate": 81.1,
+   "free_share": 8.6,
+   "median_playtime_minutes": 419,
+   "median_price_cents": 624,
+   "noticed": 70,
+   "noticed_rate": 66.0,
+   "recent_measured": 106,
+   "store_total": 7380,
+   "tag": "Action Roguelike",
+   "top": [
+    {
+     "median_minutes": 2200,
+     "name": "The Binding of Isaac: Rebirth",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 435439
+    },
+    {
+     "median_minutes": 617,
+     "name": "R.E.P.O.",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 362142
+    },
+    {
+     "median_minutes": 1039,
+     "name": "Hades",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 289740
+    },
+    {
+     "median_minutes": 1138,
+     "name": "Vampire Survivors",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 255119
+    },
+    {
+     "median_minutes": 166,
+     "name": "Muck",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 185600
+    }
+   ]
+  },
+  {
+   "alive": 49,
+   "alive_rate": 74.2,
+   "free_share": 20.9,
+   "median_playtime_minutes": 401,
+   "median_price_cents": 599,
+   "noticed": 43,
+   "noticed_rate": 65.2,
+   "recent_measured": 66,
+   "store_total": 3762,
+   "tag": "Tower Defense",
+   "top": [
+    {
+     "median_minutes": 2996,
+     "name": "Dota 2",
+     "owners": "200,000,000 .. 500,000,000",
+     "reviews": 2857099
+    },
+    {
+     "median_minutes": 1353,
+     "name": "Bloons TD 6",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 357879
+    },
+    {
+     "median_minutes": 1429,
+     "name": "7 Days to Die",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 277312
+    },
+    {
+     "median_minutes": 3412,
+     "name": "Factorio",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 195366
+    },
+    {
+     "median_minutes": 173,
+     "name": "Counter-Strike",
+     "owners": "20,000,000 .. 50,000,000",
+     "reviews": 171722
+    }
+   ]
+  },
+  {
+   "alive": 44,
+   "alive_rate": 68.8,
+   "free_share": 10.8,
+   "median_playtime_minutes": 485,
+   "median_price_cents": 699,
+   "noticed": 37,
+   "noticed_rate": 57.8,
+   "recent_measured": 64,
+   "store_total": 4194,
+   "tag": "Time Management",
+   "top": [
+    {
+     "median_minutes": 731,
+     "name": "Lethal Company",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 412802
+    },
+    {
+     "median_minutes": 193,
+     "name": "Content Warning",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 73991
+    },
+    {
+     "median_minutes": 485,
+     "name": "Volcano Princess",
+     "owners": "1,000,000 .. 2,000,000",
+     "reviews": 45687
+    },
+    {
+     "median_minutes": 3154,
+     "name": "Farming Simulator 25",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 43596
+    },
+    {
+     "median_minutes": 738,
+     "name": "Loop Hero",
+     "owners": "1,000,000 .. 2,000,000",
+     "reviews": 34006
+    }
+   ]
+  }
+ ],
+ "thresholds": {
+  "alive_reviews": 10,
+  "min_reviews": 20,
+  "noticed_reviews": 50,
+  "surge_pct": 25.0
+ },
+ "upcoming_watch": [
+  {
+   "name": "5806510",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5806510/"
+  },
+  {
+   "name": "Build the Tower: Paris 1889",
+   "release_date": "2026년 12월 29일",
+   "store_url": "https://store.steampowered.com/app/4303740/"
+  },
+  {
+   "name": "5484230",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5484230/"
+  },
+  {
+   "name": "3764180",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/3764180/"
+  },
+  {
+   "name": "5773890",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5773890/"
+  },
+  {
+   "name": "4567180",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4567180/"
+  },
+  {
+   "name": "4260840",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4260840/"
+  },
+  {
+   "name": "3959230",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/3959230/"
+  },
+  {
+   "name": "Reflex Blitz",
+   "release_date": "2026년 12월 29일",
+   "store_url": "https://store.steampowered.com/app/4179320/"
+  },
+  {
+   "name": "Quintward - 마석 오목",
+   "release_date": "2026년 12월 29일",
+   "store_url": "https://store.steampowered.com/app/5816960/"
+  },
+  {
+   "name": "4766400",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4766400/"
+  },
+  {
+   "name": "3751230",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/3751230/"
+  }
+ ],
+ "window": "2026-11-17 ~ 2026-12-29",
+ "young_and_noticed": []
+}
