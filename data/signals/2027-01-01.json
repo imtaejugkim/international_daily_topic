@@ -1,0 +1,424 @@
+{
+ "compared_against": "2026-12-31",
+ "counted": 183,
+ "date": "2027-01-01",
+ "days_of_history": 44,
+ "note": "noticed_rate 는 그 태그로 최근 출시된 게임 중 리뷰 50개를 넘긴 비율이다. 낮을수록 들어가기 어려운 시장이다. store_total 은 유저가 단 태그라 스팸이 섞여 있으니 분모로 쓰지 마라.",
+ "settled_giants": [
+  {
+   "name": "The Binding of Isaac: Rebirth",
+   "pct_change": null,
+   "reviews": 435898
+  },
+  {
+   "name": "Lethal Company",
+   "pct_change": 0.0,
+   "reviews": 412870
+  },
+  {
+   "name": "Hades",
+   "pct_change": 0.0,
+   "reviews": 289941
+  },
+  {
+   "name": "Path of Exile",
+   "pct_change": null,
+   "reviews": 252182
+  },
+  {
+   "name": "Slay the Spire",
+   "pct_change": 0.0,
+   "reviews": 194818
+  },
+  {
+   "name": "Balatro",
+   "pct_change": null,
+   "reviews": 165009
+  },
+  {
+   "name": "Escape the Backrooms",
+   "pct_change": 0.1,
+   "reviews": 144849
+  },
+  {
+   "name": "Darkest Dungeon",
+   "pct_change": null,
+   "reviews": 143431
+  }
+ ],
+ "surging": [],
+ "tag_health": [
+  {
+   "alive": 86,
+   "alive_rate": 81.1,
+   "free_share": 16.9,
+   "median_playtime_minutes": 524,
+   "median_price_cents": 799,
+   "noticed": 77,
+   "noticed_rate": 72.6,
+   "recent_measured": 106,
+   "store_total": 5005,
+   "tag": "Dungeon Crawler",
+   "top": [
+    {
+     "median_minutes": 2006,
+     "name": "The Binding of Isaac: Rebirth",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 435898
+    },
+    {
+     "median_minutes": 755,
+     "name": "Lethal Company",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 412870
+    },
+    {
+     "median_minutes": 1006,
+     "name": "Hades",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 289941
+    },
+    {
+     "median_minutes": 560,
+     "name": "Path of Exile",
+     "owners": "20,000,000 .. 50,000,000",
+     "reviews": 252182
+    },
+    {
+     "median_minutes": 1420,
+     "name": "Slay the Spire",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 194818
+    }
+   ]
+  },
+  {
+   "alive": 54,
+   "alive_rate": 78.3,
+   "free_share": 24.0,
+   "median_playtime_minutes": 593,
+   "median_price_cents": 839,
+   "noticed": 50,
+   "noticed_rate": 72.5,
+   "recent_measured": 69,
+   "store_total": 3580,
+   "tag": "Deckbuilding",
+   "top": [
+    {
+     "median_minutes": 1420,
+     "name": "Slay the Spire",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 194818
+    },
+    {
+     "median_minutes": 1550,
+     "name": "Balatro",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 165009
+    },
+    {
+     "median_minutes": 699,
+     "name": "Inscryption",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 138429
+    },
+    {
+     "median_minutes": 593,
+     "name": "Yu-Gi-Oh! Master Duel",
+     "owners": "20,000,000 .. 50,000,000",
+     "reviews": 104425
+    },
+    {
+     "median_minutes": 341,
+     "name": "Dota Underlords",
+     "owners": "10,000,000 .. 20,000,000",
+     "reviews": 90985
+    }
+   ]
+  },
+  {
+   "alive": 72,
+   "alive_rate": 55.4,
+   "free_share": 51.1,
+   "median_playtime_minutes": 304,
+   "median_price_cents": 499,
+   "noticed": 45,
+   "noticed_rate": 34.6,
+   "recent_measured": 130,
+   "store_total": 5567,
+   "tag": "Idler",
+   "top": [
+    {
+     "median_minutes": 4691,
+     "name": "Cookie Clicker",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 90104
+    },
+    {
+     "median_minutes": 711,
+     "name": "Clicker Heroes",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 62244
+    },
+    {
+     "median_minutes": 250,
+     "name": "AdVenture Capitalist",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 61363
+    },
+    {
+     "median_minutes": 969,
+     "name": "WorldBox - God Simulator",
+     "owners": "1,000,000 .. 2,000,000",
+     "reviews": 52854
+    },
+    {
+     "median_minutes": 128,
+     "name": "IdleOn - The Incremental MMO",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 30546
+    }
+   ]
+  }
+ ],
+ "thresholds": {
+  "alive_reviews": 10,
+  "min_reviews": 20,
+  "noticed_reviews": 50,
+  "surge_pct": 25.0
+ },
+ "upcoming_watch": [
+  {
+   "name": "2769570",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/2769570/"
+  },
+  {
+   "name": "5863400",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5863400/"
+  },
+  {
+   "name": "5072600",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5072600/"
+  },
+  {
+   "name": "1637460",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/1637460/"
+  },
+  {
+   "name": "5818620",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5818620/"
+  },
+  {
+   "name": "5818140",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5818140/"
+  },
+  {
+   "name": "99 NIGHTS IN THE APOCALYPSE",
+   "release_date": "2027년 1월 1일",
+   "store_url": "https://store.steampowered.com/app/4362490/"
+  },
+  {
+   "name": "5655840",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5655840/"
+  },
+  {
+   "name": "5589780",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5589780/"
+  },
+  {
+   "name": "5654130",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5654130/"
+  },
+  {
+   "name": "High Ground",
+   "release_date": "2027년 1월 1일",
+   "store_url": "https://store.steampowered.com/app/5869630/"
+  },
+  {
+   "name": "5577160",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5577160/"
+  }
+ ],
+ "window": "2026-11-17 ~ 2027-01-01",
+ "young_and_noticed": [
+  {
+   "appid": "2116060",
+   "days_since_release": 22,
+   "genres": [
+    "캐주얼",
+    "인디",
+    "전략"
+   ],
+   "is_free": false,
+   "is_new_release": false,
+   "median_minutes": 1308,
+   "name": "Epic Auto Towers",
+   "owners": "50,000 .. 100,000",
+   "pct_change": null,
+   "players": null,
+   "positive_rate": 70.2,
+   "price": "₩ 13,200",
+   "reviews": 793,
+   "reviews_gained": null,
+   "store_url": "https://store.steampowered.com/app/2116060/"
+  },
+  {
+   "appid": "5478190",
+   "days_since_release": 21,
+   "genres": [
+    "인디",
+    "시뮬레이션"
+   ],
+   "is_free": false,
+   "is_new_release": false,
+   "median_minutes": 12,
+   "name": "DeCube",
+   "owners": "20,000 .. 50,000",
+   "pct_change": null,
+   "players": null,
+   "positive_rate": 86.0,
+   "price": "₩ 5,850",
+   "reviews": 428,
+   "reviews_gained": null,
+   "store_url": "https://store.steampowered.com/app/5478190/"
+  },
+  {
+   "appid": "5261400",
+   "days_since_release": 29,
+   "genres": [
+    "액션",
+    "대규모 멀티플레이어",
+    "RPG",
+    "무료 플레이"
+   ],
+   "is_free": true,
+   "is_new_release": false,
+   "median_minutes": 0,
+   "name": "龙之传奇",
+   "owners": "20,000 .. 50,000",
+   "pct_change": null,
+   "players": null,
+   "positive_rate": 93.4,
+   "price": "",
+   "reviews": 152,
+   "reviews_gained": null,
+   "store_url": "https://store.steampowered.com/app/5261400/"
+  },
+  {
+   "appid": "5507200",
+   "days_since_release": 22,
+   "genres": [
+    "액션",
+    "어드벤처",
+    "인디"
+   ],
+   "is_free": false,
+   "is_new_release": false,
+   "median_minutes": 0,
+   "name": "Breeder Protocol",
+   "owners": "0 .. 20,000",
+   "pct_change": null,
+   "players": null,
+   "positive_rate": 96.8,
+   "price": "",
+   "reviews": 126,
+   "reviews_gained": null,
+   "store_url": "https://store.steampowered.com/app/5507200/"
+  },
+  {
+   "appid": "5437770",
+   "days_since_release": 24,
+   "genres": [
+    "액션",
+    "대규모 멀티플레이어",
+    "RPG",
+    "무료 플레이"
+   ],
+   "is_free": true,
+   "is_new_release": false,
+   "median_minutes": 0,
+   "name": "牛来沉默",
+   "owners": "20,000 .. 50,000",
+   "pct_change": null,
+   "players": null,
+   "positive_rate": 95.3,
+   "price": "",
+   "reviews": 106,
+   "reviews_gained": null,
+   "store_url": "https://store.steampowered.com/app/5437770/"
+  },
+  {
+   "appid": "5326060",
+   "days_since_release": 17,
+   "genres": [
+    "캐주얼",
+    "인디",
+    "시뮬레이션",
+    "전략"
+   ],
+   "is_free": false,
+   "is_new_release": false,
+   "median_minutes": 0,
+   "name": "Deforest a Planet",
+   "owners": "0 .. 20,000",
+   "pct_change": null,
+   "players": null,
+   "positive_rate": 68.2,
+   "price": "₩ 4,480",
+   "reviews": 88,
+   "reviews_gained": null,
+   "store_url": "https://store.steampowered.com/app/5326060/"
+  },
+  {
+   "appid": "5416430",
+   "days_since_release": 8,
+   "genres": [
+    "액션",
+    "인디",
+    "RPG"
+   ],
+   "is_free": false,
+   "is_new_release": false,
+   "median_minutes": 4,
+   "name": "The Hero's Legacy",
+   "owners": "0 .. 20,000",
+   "pct_change": null,
+   "players": null,
+   "positive_rate": 78.6,
+   "price": "₩ 10,200",
+   "reviews": 84,
+   "reviews_gained": null,
+   "store_url": "https://store.steampowered.com/app/5416430/"
+  },
+  {
+   "appid": "5524610",
+   "days_since_release": 26,
+   "genres": [
+    "캐주얼",
+    "시뮬레이션"
+   ],
+   "is_free": false,
+   "is_new_release": false,
+   "median_minutes": 80,
+   "name": "Goblin Must Clean",
+   "owners": "0 .. 20,000",
+   "pct_change": null,
+   "players": null,
+   "positive_rate": 70.4,
+   "price": "",
+   "reviews": 81,
+   "reviews_gained": null,
+   "store_url": "https://store.steampowered.com/app/5524610/"
+  }
+ ]
+}
