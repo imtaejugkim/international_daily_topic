@@ -1,0 +1,264 @@
+{
+ "compared_against": "2027-01-01",
+ "counted": 54,
+ "date": "2027-01-02",
+ "days_of_history": 45,
+ "note": "noticed_rate 는 그 태그로 최근 출시된 게임 중 리뷰 50개를 넘긴 비율이다. 낮을수록 들어가기 어려운 시장이다. store_total 은 유저가 단 태그라 스팸이 섞여 있으니 분모로 쓰지 마라.",
+ "settled_giants": [
+  {
+   "name": "Clicker Heroes",
+   "pct_change": 0.0,
+   "reviews": 62246
+  },
+  {
+   "name": "AdVenture Capitalist",
+   "pct_change": 0.0,
+   "reviews": 61374
+  }
+ ],
+ "surging": [],
+ "tag_health": [
+  {
+   "alive": 75,
+   "alive_rate": 59.1,
+   "free_share": 31.4,
+   "median_playtime_minutes": 226,
+   "median_price_cents": 599,
+   "noticed": 35,
+   "noticed_rate": 27.6,
+   "recent_measured": 127,
+   "store_total": 7056,
+   "tag": "Incremental",
+   "top": [
+    {
+     "median_minutes": 741,
+     "name": "Clicker Heroes",
+     "owners": "5,000,000 .. 10,000,000",
+     "reviews": 62246
+    },
+    {
+     "median_minutes": 285,
+     "name": "AdVenture Capitalist",
+     "owners": "2,000,000 .. 5,000,000",
+     "reviews": 61374
+    },
+    {
+     "median_minutes": 421,
+     "name": "Shakes and Fidget",
+     "owners": "1,000,000 .. 2,000,000",
+     "reviews": 36991
+    },
+    {
+     "median_minutes": 226,
+     "name": "Cell to Singularity - Evolution Never Ends",
+     "owners": "1,000,000 .. 2,000,000",
+     "reviews": 29215
+    },
+    {
+     "median_minutes": 148,
+     "name": "Crush Crush",
+     "owners": "1,000,000 .. 2,000,000",
+     "reviews": 28793
+    }
+   ]
+  }
+ ],
+ "thresholds": {
+  "alive_reviews": 10,
+  "min_reviews": 20,
+  "noticed_reviews": 50,
+  "surge_pct": 25.0
+ },
+ "upcoming_watch": [
+  {
+   "name": "5655840",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5655840/"
+  },
+  {
+   "name": "4225250",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4225250/"
+  },
+  {
+   "name": "5434190",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5434190/"
+  },
+  {
+   "name": "暖暖小天地(Cozyland)",
+   "release_date": "2027년 1월 3일",
+   "store_url": "https://store.steampowered.com/app/3328160/"
+  },
+  {
+   "name": "2155070",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/2155070/"
+  },
+  {
+   "name": "5072600",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5072600/"
+  },
+  {
+   "name": "4421670",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4421670/"
+  },
+  {
+   "name": "5605220",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5605220/"
+  },
+  {
+   "name": "4965150",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4965150/"
+  },
+  {
+   "name": "5419580",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5419580/"
+  },
+  {
+   "name": "5818620",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/5818620/"
+  },
+  {
+   "name": "4672770",
+   "release_date": "",
+   "store_url": "https://store.steampowered.com/app/4672770/"
+  }
+ ],
+ "window": "2026-11-17 ~ 2027-01-02",
+ "young_and_noticed": [
+  {
+   "appid": "3498670",
+   "days_since_release": 22,
+   "genres": [
+    "캐주얼",
+    "인디",
+    "시뮬레이션"
+   ],
+   "is_free": false,
+   "is_new_release": false,
+   "median_minutes": 371,
+   "name": "Drink the Ocean",
+   "owners": "0 .. 20,000",
+   "pct_change": null,
+   "players": null,
+   "positive_rate": 77.7,
+   "price": "₩ 7,020",
+   "reviews": 364,
+   "reviews_gained": null,
+   "store_url": "https://store.steampowered.com/app/3498670/"
+  },
+  {
+   "appid": "5639130",
+   "days_since_release": 22,
+   "genres": [
+    "캐주얼",
+    "인디",
+    "RPG",
+    "무료 플레이"
+   ],
+   "is_free": true,
+   "is_new_release": false,
+   "median_minutes": 0,
+   "name": "Dungekon Online",
+   "owners": "20,000 .. 50,000",
+   "pct_change": null,
+   "players": null,
+   "positive_rate": 20.0,
+   "price": "",
+   "reviews": 320,
+   "reviews_gained": null,
+   "store_url": "https://store.steampowered.com/app/5639130/"
+  },
+  {
+   "appid": "1970220",
+   "days_since_release": 31,
+   "genres": [
+    "어드벤처",
+    "인디",
+    "RPG"
+   ],
+   "is_free": false,
+   "is_new_release": false,
+   "median_minutes": 163,
+   "name": "Walk Hero",
+   "owners": "0 .. 20,000",
+   "pct_change": null,
+   "players": null,
+   "positive_rate": 89.6,
+   "price": "₩ 7,220",
+   "reviews": 182,
+   "reviews_gained": null,
+   "store_url": "https://store.steampowered.com/app/1970220/"
+  },
+  {
+   "appid": "4967630",
+   "days_since_release": 18,
+   "genres": [
+    "액션",
+    "캐주얼",
+    "인디"
+   ],
+   "is_free": false,
+   "is_new_release": false,
+   "median_minutes": 185,
+   "name": "Starfall Samurai",
+   "owners": "0 .. 20,000",
+   "pct_change": null,
+   "players": null,
+   "positive_rate": 90.7,
+   "price": "₩ 4,960",
+   "reviews": 75,
+   "reviews_gained": null,
+   "store_url": "https://store.steampowered.com/app/4967630/"
+  },
+  {
+   "appid": "5128700",
+   "days_since_release": 12,
+   "genres": [
+    "캐주얼",
+    "인디",
+    "시뮬레이션"
+   ],
+   "is_free": false,
+   "is_new_release": false,
+   "median_minutes": 85,
+   "name": "JUST SHOVEL IT!",
+   "owners": "0 .. 20,000",
+   "pct_change": null,
+   "players": null,
+   "positive_rate": 77.0,
+   "price": "₩ 9,350",
+   "reviews": 61,
+   "reviews_gained": null,
+   "store_url": "https://store.steampowered.com/app/5128700/"
+  },
+  {
+   "appid": "3928950",
+   "days_since_release": 21,
+   "genres": [
+    "캐주얼",
+    "인디",
+    "시뮬레이션"
+   ],
+   "is_free": false,
+   "is_new_release": false,
+   "median_minutes": 0,
+   "name": "Duckload",
+   "owners": "0 .. 20,000",
+   "pct_change": null,
+   "players": null,
+   "positive_rate": 94.1,
+   "price": "₩ 5,360",
+   "reviews": 51,
+   "reviews_gained": null,
+   "store_url": "https://store.steampowered.com/app/3928950/"
+  }
+ ]
+}
